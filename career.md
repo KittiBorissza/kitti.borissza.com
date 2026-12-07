@@ -96,9 +96,9 @@ Agency work spanning daily brand communications, client service, integrated soci
 - **Dynamo:** editorial feedback on expert pet-care content; specific end-client brand not established for that item.
 - Additional historical briefs or proposal traces include OTP, Praktiker, TENA, McDonald's and data-roaming communications. These are listed as historical project exposure, not confirmed personally delivered client campaigns.
 
-### priSMa / Prisma Digital — Founded, Digital Strategist | May 2014–Jun 2015
+### priSMa / Prisma Digital — Founder / Digital Strategist | May 2014–Jun 2015
 
-Founded priSMa. Contemporary title on the work: Digital Strategist. This is priSMa, not a claim to have founded the wider Prisma agency. Integrated campaign planning and delivery, digital business and product strategy, campaign analytics, client service, creative production, media, developer coordination and reporting. Contributed to building the social media division within the broader agency environment. Historical portfolio describes an eight-person team; team results are not individually attributed.
+Founded and built priSMa, one agency within the HGmedia group of companies, working alongside the group's other portfolio companies. Contemporary title: Digital Strategist. Integrated campaign planning and delivery, digital business and product strategy, campaign analytics, client service, creative production, media, developer coordination and reporting. Historical portfolio describes an eight-person team; team results are not individually attributed.
 
 #### SCA brand portfolio — Libero, Libresse, Zewa
 
@@ -496,9 +496,9 @@ Supported developer adoption and ecosystem growth through hackathons, education,
 
 Programme and event design, workshop facilitation, expert moderation, technology communication and community development across independent assignments, including WAC, Data Science Klub, Data Café and Compass AI & Tech Summit.
 
-### Data Science Klub | Jan 2026–present
+### Data Science Klub | 12 February 2025–present
 
-- Hosts monthly online expert webinars for a Hungarian data science community.
+- Hosts monthly online expert webinars for a Hungarian data science community, from 12 February 2025.
 - Speaker and participant coordination, session preparation, live moderation, Q&A and programme delivery.
 - Observed limits of passive learning and long Q&A formats; developed Data Café as an active-learning complement.
 
@@ -572,7 +572,7 @@ The following inventory distinguishes attendance, representation, campaign suppo
 | Non Fungible Conference | Lisbon, Portugal | Attended |
 | Prague Blockchain Week | Prague, Czechia | Circles Entropy representation |
 | WAC / WAC Factory | Primarily online | Technology fellowship coaching, peer learning and facilitation |
-| Data Science Klub | Online, Hungary | Monthly expert webinar host, 2026 |
+| Data Science Klub | Online, Hungary | Monthly expert webinar host, from 12 February 2025 |
 | Data Café | Online and Budapest, Hungary | Format creator and facilitator, 2026 |
 | Compass AI & Tech Summit | Budapest, Hungary | English Data Stage MC, Oct 2026 |
 
@@ -602,6 +602,7 @@ The list is based on named locations in historical professional records, not a c
 - Positioning, buyer personas, audience research, competitor analysis, segmentation, messaging, integrated marketing strategy, action planning and operational execution.
 - Content calendars and publishing, copywriting, editorial review, creative briefs, design/video/website supplier management, campaign QA, approvals, client reporting and cross-team coordination.
 - Campaign budgeting, channel prioritization, timelines, agency workflows, delivery handoffs, team training and stakeholder management.
+- Trained junior colleagues and interns across roles, including at Karmamedia.
 - New-business/tender support, client service, proposal design and presentation, workshop-based discovery.
 
 ### Technical and growth marketing
