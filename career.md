@@ -23,7 +23,7 @@ This is a detailed professional context file rather than a role-specific CV. It 
 - Managed website content and newsletter administration.
 - Managed Facebook, MySpace, iWiW and Foursquare; carried out influencer marketing and community activity.
 - Coordinated promotional information and online communications for events and nightlife audiences.
-- Historical correspondence corroborates website updates, banner changes and newsletter administration. Facebook page reports and MySpace notifications also survive. Foursquare and influencer activities are based on Kitti's account; precise campaign dates and performance are not established.
+- Historical correspondence corroborates website updates, banner changes and newsletter administration. Facebook page reports and MySpace notifications also survive. Foursquare and influencer activities are based on Kitti's account.
 
 ### Insomnia Advertising — Media Buyer Intern | Oct 2008–Jan 2009
 
@@ -35,7 +35,6 @@ This is a detailed professional context file rather than a role-specific CV. It 
 - Responsible for production of the 2009 European Parliament election campaign.
 - Member of the campaign team, contributing to strategic planning.
 - Participated in planning and project management of viral and guerrilla campaigns.
-- This entry describes a historical professional campaign role, not a statement of current political affiliation.
 
 ### Ebola Media — Social Media Consultant | Jan–Jul 2010
 
@@ -57,11 +56,11 @@ Agency work spanning daily brand communications, client service, integrated soci
 
 - Established recurring community and campaign reporting with the client and web/CRM partner Prohome, including monthly reports and cross-partner data requests.
 - Supported Babahetek, Klub Kód changes and Akcióvadászat campaigns, including customer questions about products, club points and orders.
-- Coordinated requirements for a Facebook webshop with developers and partner agencies, including product permalinks, administrative workflows, newsletter previews and specifications. This is requirements and delivery coordination, not a claim of writing the software or independently verifying the final launch.
+- Coordinated requirements for a Facebook webshop with developers and partner agencies, including product permalinks, administrative workflows, newsletter previews and specifications.
 - Participated in day-to-day operation, draws and prize administration for **Hol jár a baba?**; a historical interim report recorded 2,224 participants.
 - Worked with SCA reporting requirements for international internal presentations.
 - March 2011 page report recorded 517 additional members and 270,985 post views. These are page-level outcomes, not acquired customers.
-- **Libero Up&Go** (2010): campaign records report 6,729 visits versus a plan of 3,500, and 18,483 video views versus a plan of 10,500. A team report also records Facebook community growth. The historical campaign involved Conness and e-bola distribution; Kitti's involvement is documented, but the complete results and report are not individually attributable to her.
+- **Libero Up&Go** (2010): campaign records report 6,729 visits versus a plan of 3,500, and 18,483 video views versus a plan of 10,500. A team report also records Facebook community growth. The historical campaign involved Conness and e-bola distribution. Team result.
 
 #### Libresse — Night & Day
 
@@ -90,15 +89,15 @@ Agency work spanning daily brand communications, client service, integrated soci
 
 #### Additional Karmamedia work and project exposure
 
-- **Kismama Mentor:** designed user flow from welcome screen to registration/video, leaderboard and voting; design evidence, not proof of final conversion.
+- **Kismama Mentor:** designed user flow from welcome screen to registration/video, leaderboard and voting.
 - **NOÉ Animal Shelter:** authored an early online community strategy (see nonprofit section).
 - **SCA:** brand reporting, multi-channel campaign planning and partner coordination.
-- **Dynamo:** editorial feedback on expert pet-care content; specific end-client brand not established for that item.
-- Additional historical briefs or proposal traces include OTP, Praktiker, TENA, McDonald's and data-roaming communications. These are listed as historical project exposure, not confirmed personally delivered client campaigns.
+- **Dynamo:** Editorial feedback on expert pet-care content.
+- Additional historical briefs or proposal traces include OTP, Praktiker, TENA, McDonald's and data-roaming communications.
 
 ### priSMa / Prisma Digital — Founder / Digital Strategist | May 2014–Jun 2015
 
-Founded and built priSMa, one agency within the HGmedia group of companies, working alongside the group's other portfolio companies. Contemporary title: Digital Strategist. Integrated campaign planning and delivery, digital business and product strategy, campaign analytics, client service, creative production, media, developer coordination and reporting. Historical portfolio describes an eight-person team; team results are not individually attributed.
+Founded and built priSMa, one agency within the HGmedia group of companies, working alongside the group's other portfolio companies. Contemporary title: Digital Strategist. Integrated campaign planning and delivery, digital business and product strategy, campaign analytics, client service, creative production, media, developer coordination and reporting. Historical portfolio describes an eight-person team.
 
 #### SCA brand portfolio — Libero, Libresse, Zewa
 
@@ -124,7 +123,7 @@ Founded and built priSMa, one agency within the HGmedia group of companies, work
 - Contributed to the event-related communications campaign, combining paid and organic content, onsite video and social reporting.
 - Campaign report records **1,089,735 aggregate reach**, follower growth from **2,358 to 5,539** (+3,181) and **50 posts** across the competition and following day.
 - Campaign content included a targeted poster campaign, preparation/behind-the-scenes film, SIRHA-related content and promotion.
-- These are campaign/team results, not individually attributed reach or unique persons.
+- Team result.
 
 #### TEDxDanubia
 
@@ -135,7 +134,7 @@ Founded and built priSMa, one agency within the HGmedia group of companies, work
 #### Hamu és Gyémánt / VinCE
 
 - Digital strategy, lead-generation products, campaign concepts and website-related work for publishing and wine-media audiences.
-- Proposed adapting proven Libero subscriber-acquisition mechanics to VinCE with a tailored lead-generation concept, budget and success criteria. This is a proposal, not a confirmed final acquisition result.
+- Proposed adapting proven Libero subscriber-acquisition mechanics to VinCE with a tailored lead-generation concept, budget and success criteria. Proposal.
 
 #### KINCS magazine — digital publishing strategy
 
@@ -149,7 +148,7 @@ Founded and built priSMa, one agency within the HGmedia group of companies, work
 - **Videótanár:** evaluated search, display and YouTube advertising against spend, CTR, CPC and video performance; made optimization recommendations.
 - **Tanulizátor:** worked on registration conversion measurement, Google Analytics/Tag Manager requirements and investigation of user drop-off.
 - Proposed reporting structures for active users, visits, demographic and acquisition sources, conversion, user behaviour and executive summaries.
-- Evidence supports marketing/product/engineering collaboration and troubleshooting; no claim that all technical tracking was fully implemented by Kitti.
+- Marketing, product and engineering worked on the tracking together.
 
 #### KAVOSZ
 
@@ -157,14 +156,14 @@ Founded and built priSMa, one agency within the HGmedia group of companies, work
 
 #### Additional agency new-business and tender experience
 
-- **dm:** social media tender, second-round creative and brief coordination. Tender win not established.
+- **dm:** social media tender, second-round creative and brief coordination.
 - **OMSZI / NKH:** organized kickoff and contributed to coordination of digital and social tender materials.
-- **Origo:** social tender/new-business outreach; not a confirmed delivered client campaign.
+- **Origo:** Social tender and new-business outreach.
 - Additional internal work included client-feedback processes, e-commerce measurement, creative/PR coordination, pricing and sales materials.
 
 #### Cross-agency consumer and enterprise portfolio references
 
-Earlier career records also name **Hungarian Telekom, McDonald's, CIB, Fundamenta and Zwack**, in addition to the documented SCA and MARS portfolios. These names are retained as historical portfolio references; precise employer, campaign, individual responsibility and results are not established for every name. They should not be represented as individually owned engagements without further evidence. Experience in banking and alcohol-category communications included legal review of marketing content, without regulatory sign-off ownership.
+Earlier career records also name **Hungarian Telekom, McDonald's, CIB, Fundamenta and Zwack**, in addition to the documented SCA and MARS portfolios. Experience in banking and alcohol-category communications included legal review of marketing content, without regulatory sign-off ownership.
 
 ## 2. Startup consulting, B2B technology and growth marketing
 
@@ -201,14 +200,14 @@ The work involved technology founders, early-stage product teams, enterprise and
 - Named in the project statement of work as responsible for B2B go-to-market strategy and marketing action planning.
 - Scope included buyer personas, value propositions, messaging, market and competitor research, market segmentation, acquisition channels, funnel design, resource allocation, timing and post-launch activity.
 - Personally contacted Shopify experts for research and needs validation.
-- Research outreach is documented; final strategy delivery and commercial outcomes are not independently established.
+- Research outreach is documented.
 
 ### Practify — sales funnel and product marketing strategy
 
 - Proposed discovery of product, market, existing sales funnel and acquisition bottlenecks.
 - Planned user journey, analytics, KPIs, channel priorities, marketing-related product backlog and roadmap.
 - Requested discovery sessions with product owner, sales, client service and UX, plus observation of team meetings.
-- Collaborative strategy-document iteration is documented. Final delivery/performance is not fully established.
+- Collaborative strategy-document iteration is documented.
 - Relevant experience: marketing–sales–product collaboration, cross-functional discovery, funnel design and conversion optimization.
 
 ### LifeT!LT Food — e-commerce, lifecycle and conversion optimization
@@ -217,13 +216,13 @@ The work involved technology founders, early-stage product teams, enterprise and
 - Tested website and ordering journey, identified registration friction and proposed upsell opportunities in confirmation communications.
 - Planned behaviour-based segmentation with Mixpanel, revenue/order information and order-expiry data.
 - Worked on Google Analytics e-commerce measurement, Mouseflow requirements, Mailchimp, email campaigns, promotions and creative operations.
-- An earlier portfolio attributed substantial revenue growth to content marketing; exact causal attribution and baseline are not independently established, so no numerical revenue-growth claim is made here.
+- No numerical revenue-growth claim is made.
 
 ### Smartlet — integrated customer acquisition
 
 - Designed a multi-touch campaign concept linking PR, search ads, Facebook and retargeting.
 - Planned participant selection, interviews, photography, profile/creative editing, press activity, acquisition channels, user journey, cost modelling and acquisition KPIs.
-- Proposed acquisition metrics were targets rather than measured final results.
+- Proposed acquisition metrics were targets.
 
 ### Beachegg — IoT product launch, international PR and crowdfunding preparation (2016)
 
@@ -236,7 +235,7 @@ Consumer and business-facing IoT product communications. Role described in a pub
 - Attended/represented Beachegg at **CeBIT in Hannover, Germany**, applied to **Pioneers 500** during the CeBIT period and was accepted by the organizer.
 - Represented/pitched Beachegg at **Pioneers in Vienna, Austria**. Participation and pitch work are documented.
 - Ongoing communications scope covered press inquiries, interviews, Facebook, Instagram, Twitter, product-development content, web news and inbound interest.
-- Worked with a team on international press coordination. Reuters filming coordination was a team activity; an earlier portfolio mentions Spanish Reuters coverage, but the exact published item is not confirmed.
+- Worked with a team on international press coordination. Reuters filming coordination was a team activity; An earlier portfolio mentions Spanish Reuters coverage.
 - Quoted in The Straits Times coverage. Listed as Beachegg growth hacker in the Startup Safary Budapest 2016 event profile.
 - The crowdfunding launch was prepared but not completed as originally proposed; no funds-raised or pilot-revenue claim is made for Beachegg.
 
@@ -249,8 +248,8 @@ Public references: [Startup Safary Budapest profile](https://startupsafarybudape
 - Contributed to press-release content and one-pager circulation, explaining problems, use cases, technical benefits and business context.
 - Worked on target-audience/message mapping, marketing roadmap, press kit and website/analytics requirements. Technical SEO, email implementation and site-building were assigned to the specialist vendor **FPS**; Kitti's role was marketing briefing and coordination.
 - Participated in **Pioneers Vienna** preparation, pitch work and conference outreach.
-- Requested a meeting with **Share & Charge** at Pioneers and followed up after the meeting by introducing the contact to Servo's business partnerships lead. This demonstrates event-linked business development support, not a closed partnership or revenue claim.
-- The project also appears in **V4 Innovations Israel** programme materials; an Israeli pilot was an intended outcome rather than a confirmed result.
+- Requested a meeting with **Share & Charge** at Pioneers and followed up after the meeting by introducing the contact to Servo's business partnerships lead. Event-linked business development support.
+- The project also appears in **V4 Innovations Israel** programme materials; An Israeli pilot was an intended outcome.
 
 ### AgroNinja — agricultural technology, international PR and market communications (2018)
 
@@ -258,7 +257,7 @@ Public references: [Startup Safary Budapest profile](https://startupsafarybudape
 - Worked with German-language agricultural media targeting **Germany, Austria and Switzerland (DACH)**.
 - Spanish- and Portuguese-language press work was also considered/planned; language coverage does not itself establish market entry in Spain or Portugal.
 - Coordinated outreach timing around **EuroTier**, Hannover, Germany; campaign support does not establish personal attendance at the fair.
-- Earlier CV reports outreach to **150+ resellers** and approximately **3,000 pre-registrations**. These are historical self-reported portfolio figures, not reseller contracts or paying customers.
+- Earlier CV reports outreach to **150+ resellers** and approximately **3,000 pre-registrations**. Self-reported.
 
 ### Liber8 Technology / Tago arc — crowdfunding and investor communications
 
@@ -275,17 +274,14 @@ Public references: [Startup Safary Budapest profile](https://startupsafarybudape
 ### Karafiáth coaching business
 
 - Hands-on LinkedIn advertising for a coaching client, confirmed by Kitti.
-- Dates, targeting, campaign spend and outcomes not established. The current brand name is not confirmed.
 
 ### Wasabi Wallet — cryptocurrency technology communications
 
 - Historical campaign work reported by Kitti within the TomorrowPeople period.
-- Exact campaign scope and outcomes are not reconstructed; no personal investment or compensation information included.
 
 ### Drone IQ and SaveSarah — startup representation
 
 - Career history records representation of Drone IQ and SaveSarah in connection with **DLD Tel Aviv, Israel**, with startup communications, event presence and business-contact follow-up as relevant experience.
-- Specific deliverables and resulting commercial outcomes are not established.
 
 ### NN Insurance — enterprise workshop and sales-network community
 
@@ -299,13 +295,13 @@ These named projects appear in the historical portfolio, professional materials 
 
 - **Mood Glasses:** crowdfunding preparation.
 - **Ulockme:** early-stage project/reference trace.
-- **Menara:** historical startup/project reference; scope not fully reconstructed.
+- **Menara:** Historical startup and project reference.
 - **Zenda:** historical project/reference trace.
 - **Synqom:** historical project/reference trace.
 - **Parázs a szívnek:** film communications-related project trace.
-- **Startup Live:** event promotion; prior team portfolio reported approximately twice the attendance of a Vienna comparison event. No primary attendance report reviewed, so not presented as an independently verified result.
+- **Startup Live:** event promotion; prior team portfolio reported approximately twice the attendance of a Vienna comparison event. No primary attendance report reviewed.
 - **HRENKO:** professional branding/marketing presentation activity, with a public organizer reference: [Digital branding — HRENKO](https://www.hrenko.hu/blog/ne-legy-egy-a-milliobol-digital-branding-a-kastely-falai-kozott).
-- **Startup Weekend, SDI Innovations, Google Launchpad:** startup mentoring, competition and programme ecosystem exposure in historical career records. Exact role, cohort and dates vary and should not be assumed for each programme.
+- **Startup Weekend, SDI Innovations, Google Launchpad:** startup mentoring, competition and programme ecosystem exposure in historical career records. Exact role, cohort and dates vary by programme.
 - **Artemisszió:** nonprofit fundraising and technology adoption work, detailed separately below.
 
 Public collective reference: [TomorrowPeople](https://www.facebook.com/tmrwppl/).
@@ -317,13 +313,13 @@ Public collective reference: [TomorrowPeople](https://www.facebook.com/tmrwppl/)
 Co-founded SocialFokus in parallel with TomorrowPeople, with a focus on social-enterprise incubation and entrepreneurial education for nonprofits. The initiative was conceived as a social enterprise supporting other social enterprises. Professional history includes programme design, community facilitation, stakeholder outreach, workshops, retreats and participatory leadership.
 
 - **InnoCamp (2015), Budapest:** social-business incubation programme; historical career history reports 20+ participants. Evidence supports speaker coordination, including MagNet, and programme-design collaboration.
-- **High-school entrepreneurship programme:** contributed to entrepreneurial education for younger participants; detailed dates and cohort outcomes not established.
+- **High-school entrepreneurship programme:** contributed to entrepreneurial education for younger participants; Dates and cohort outcomes are limited.
 - **Social & Sustainable Entrepreneurship Salon (2016):** outreach and design for a proposed six-part discussion series about conditions for impact investment in Hungary. Intended audience included finance professionals and social innovators. Invitations included contacts from NESsT, CivilSupport, MagNet, Impact Hub, Ashoka and !gen. These are invited ecosystem stakeholders, not all clients or confirmed attendees. No claim that every planned session took place or an investment fund was created.
-- **Coaching for Change:** contemporary application describes involvement in SocialFokus and its conscious enterprise programmes; programme participation/completion is not established by that application alone.
+- **Coaching for Change:** contemporary application describes involvement in SocialFokus and its conscious enterprise programmes; Described in a contemporary application.
 - **Art of Hosting:** training in Bulgaria and participation in two Hungarian local events, according to career history; participatory leadership and facilitation methods informed later programme design.
 - **SocialFokus media outreach (2016):** documented communications work.
 - **CivilTech (2017):** nonprofit technology eligibility, paperwork and direct coordination with NIOK on Google Grants; no successful technology benefit redemption claimed.
-- **!gen:** attended a social-enterprise founding course; credential details not established.
+- **!gen:** attended a social-enterprise founding course; Course attendance recorded in career history.
 
 ### SummerOffice — Co-creator, pop-up coliving and community programme
 
@@ -335,7 +331,7 @@ Co-founded SocialFokus in parallel with TomorrowPeople, with a focus on social-e
 
 ### Women on the Mountain — remote-working women's retreat
 
-- Month-long retreat for remote-working women, included in Kitti's earlier professional history. Exact dates, location and individual responsibilities are not fully reconstructed.
+- Month-long retreat for remote-working women, included in Kitti's earlier professional history. Included in earlier professional history.
 
 ### Hacker Paradise — Community / Trip Facilitator | May 2019–Mar 2020
 
@@ -352,7 +348,7 @@ Locations named in Kitti's career history (not necessarily separate full cohorts
 - Belgrade, Serbia
 - Budapest, Hungary
 
-Additional historical example: hybrid event and ambassador-programme launch in Belgrade. Exact per-location dates, attendance and cohort size are not established; the location list is retained without inventing those details.
+Additional historical example: hybrid event and ambassador-programme launch in Belgrade. The location list is retained without per-location dates or cohort sizes.
 
 ### Climate Game On — Co-founder & Product Owner | Jan 2018–May 2021
 
@@ -374,8 +370,8 @@ An international climate education and behaviour-change technology project conne
 - The agency **PersonaR** handled the wider social campaign and day-to-day production, multilingual adaptation and channel-specific assets.
 - Created **#ClimateGameOn**, led production of two campaign videos and facilitated three workshops for young ambassadors.
 - Designed a distributed carbon-footprint quiz video: selected the questions, wrote the brief, created reference footage, filmed herself testing the hand-raise format and enabled creators across eight countries to film their contributions locally using localized instructions.
-- Wider campaign outcomes: **22.48 million hashtag reach** and **3 million+ video views** across project channels. These are campaign-wide outcomes, not individually attributable reach.
-- The related **DEAR** programme framework included youth-engagement objectives; planned grant targets are not presented as achieved participant outcomes.
+- Wider campaign outcomes: **22.48 million hashtag reach** and **3 million+ video views** across project channels. Campaign-wide team result.
+- The related **DEAR** programme framework included youth-engagement objectives; Planned grant targets are not presented as achieved outcomes.
 
 Public references:
 
@@ -395,10 +391,10 @@ Cryptocurrency communications in this record start with Bitcoin. Campaign work f
 Supported developer adoption and ecosystem growth through hackathons, education, incubation, community programmes and events. Worked at the intersection of engineers, developer audiences, event partners, mentors, judges and ecosystem stakeholders.
 
 - Programme concepts, briefs, promotion, participant screening and onboarding, challenge design coordination, technical participant resources, mentorship, judging, prizes, follow-up and CRM workflows.
-- Historical career portfolio reports **seven hackathons, 24 tracks, 53 winners and approximately 3,000 participants**; earlier career materials also mention 377 project submissions. These are portfolio/team-level figures, with definitions and period not independently reconciled.
+- Historical career portfolio reports **seven hackathons, 24 tracks, 53 winners and approximately 3,000 participants**; earlier career materials also mention 377 project submissions. Portfolio and team figures.
 - Created the Tezos Discord and grew it from zero to approximately **1,500 members** (self-reported).
 - Coached approximately **30–40 participants** on research, positioning and pitching (career history).
-- Experience with grants, education and incubation including Gitcoin-related programmes and Web3Grad proposal/pitch work. No specific grant award claimed without evidence.
+- Experience with grants, education and incubation including Gitcoin-related programmes and Web3Grad proposal/pitch work. No specific grant award is claimed.
 - Worked on programme-budget and vendor coordination, including external event suppliers, subcontractors and prizes; no internal financial terms or budget figures included.
 
 #### EasyA × Tezos hackathon — London, United Kingdom | 26–27 Nov 2022
@@ -411,7 +407,7 @@ Supported developer adoption and ecosystem growth through hackathons, education,
 
 #### Other named Tezos ecosystem initiatives and public activities
 
-- **H.E.R. DAO / HerDAO**, Lisbon: hackathon/ecosystem initiative in historical programme records; precise individual scope not reconstructed.
+- **H.E.R. DAO / HerDAO**, Lisbon: hackathon/ecosystem initiative in historical programme records; Hackathon and ecosystem programme in the historical record.
 - **Encode × Tezos:** hackathon launch communications/video referenced in prior public work inventory.
 - **Gitcoin × Tezos:** live audio/community activity in prior public work inventory, alongside grant-related ecosystem work.
 - **Web3Grad:** grant application and pitch project correspondence.
@@ -433,14 +429,13 @@ Supported developer adoption and ecosystem growth through hackathons, education,
 - Marketing and community operations for a cryptocurrency technology project.
 - Business-facing messaging, social content, pitch materials and partner communication (career history).
 - Represented the project at **Prague Blockchain Week**, Czechia; event relations and CRM follow-ups.
-- Exact commercial conversion and revenue outcomes are not established.
 
 ### We Are Museums — WAC Fellowship | 2023–2024
 
 - Coaching and facilitation for a technology education programme serving cultural organizations and practitioners.
 - Delivered coaching and facilitation in 2023; designed live sessions with peer discussion and breakouts in 2024.
 - Primarily online workshops, with some webinar-format sessions.
-- Historical records refer to three WAC seasons, including two with **WAC Factory**; previous summaries mention approximately eight to ten teams per Factory season. Cohort definitions and total participants are not independently reconciled.
+- Historical records refer to three WAC seasons, including two with **WAC Factory**; previous summaries mention approximately eight to ten teams per Factory season. Cohort definitions are not reconciled to a single total.
 - Experience in technical-topic learning design, small-group discussion, community calls, peer learning, project coaching and translating technology for nontechnical audiences.
 
 ## 5. Nonprofit communications, fundraising and technology adoption
@@ -450,7 +445,7 @@ Supported developer adoption and ecosystem growth through hackathons, education,
 - External freelance marketing supplier for the petition campaign.
 - Delivered paid Facebook petition promotion, optimized existing AdWords activity after securing access through MCC and coordinated with communications/digital staff.
 - Prepared English campaign reporting and participated in client review.
-- Personal-period reporting recorded **1,002 Facebook signatures**; client confirmed a wider campaign milestone of **10,000 signatures**. Overall result was a team outcome including earlier work, not individually attributable.
+- Personal-period reporting recorded **1,002 Facebook signatures**; client confirmed a wider campaign milestone of **10,000 signatures**. Team outcome, including earlier work.
 
 ### Greenpeace Hungary — 1% tax-designation campaign | May 2016
 
@@ -464,31 +459,30 @@ Supported developer adoption and ecosystem growth through hackathons, education,
 - Worked on approved/published 1% tax-designation campaign copy.
 - **Mira:** user-journey and CTA feedback.
 - **EnGame:** proposal for packaging intercultural training as a service; no signed commercial deal or revenue claim.
-- **CivilTech / Google for Nonprofits / Google Ad Grants:** supported nonprofit registration, administrative access, website/landing-page troubleshooting and attempted grant activation. Registration support is documented; grant activation and grant-funded traffic are not established.
+- **CivilTech / Google for Nonprofits / Google Ad Grants:** supported nonprofit registration, administrative access, website/landing-page troubleshooting and attempted grant activation. Registration support is documented; Grant activation and grant-funded traffic are not in the record.
 
 ### Tilos Rádió — Facebook 1% fundraising campaign | May 2014
 
 - Board-aligned campaign ownership, mobilizing members for creative contributions, donation copy, ad testing, audience/creative adjustments and final reporting.
 - Campaign report recorded **2,546 clicks and 328,859 impressions**; no unique reach or donation revenue attribution.
-- Later **Ad Grants working group** invitation (2017) is programme involvement/scope evidence, not proof of personally managed grant campaigns.
+- Later **Ad Grants working group** invitation (2017) Programme involvement.
 
 ### Tilos Rádió — 7teritő | live Monday morning show
 
 - Hosted 7teritő, the Monday morning show, live on Tilos Rádió, a Budapest community radio station, for 2.5 years.
 - Radio show host and live broadcast. Not podcast production.
-- Exact years are not established.
 
 ### NOÉ Állatotthon / NOÉ Animal Shelter | 2009–2010
 
 - Personally authored early online community strategy as part of the Karmamedia/Insomnia team context.
 - Concept covered Facebook, blog, social sharing, volunteers, prospective adopters, sponsor visibility, 1% tax-designation and virtual adoption pathways.
 - A historical Facebook page report recorded **8,777 likes and weekly growth of 1,773**. These are page/team metrics, not individual acquisition results.
-- Separate 2014 Pedigree shelter programme coordination also appears in the record; NOÉ was not a participant in every proposed activation.
+- Separate 2014 Pedigree shelter programme coordination also appears in the record; NOÉ was not in every proposed activation.
 
 ### DemNet — fundraising academy adaptation | 2015
 
 - Delivered digital marketing training additions for an adapted fundraising academy, including marketing presentation material.
-- Further social media material was discussed. Actual teaching attendance or subsequent participant outcomes are not established.
+- Further social media material was discussed. Teaching attendance and later participant outcomes are not in the record.
 
 ## 6. Current independent hosting, programme design and AI work
 
@@ -521,7 +515,7 @@ Programme and event design, workshop facilitation, expert moderation, technology
 - Uses AI for research, turning notes into briefs, producing and refining copy variants, prototyping interactive materials and reviewing outputs with human editorial oversight.
 - Applies existing skills in task decomposition, specialist briefing, quality control, coordination and delivery to AI-assisted production.
 - Public example: [The Patient Funnel](https://kittiborissza.github.io/the-patient-funnel/) — interactive marketing proposal with a paid-social test planner and budget scenarios.
-- This is hands-on AI-assisted work, not a claim of a fully deployed autonomous marketing operation.
+- Hands-on AI-assisted work, with human editorial oversight.
 
 ## 7. Additional talks, facilitation, events and professional activities
 
@@ -531,7 +525,7 @@ The following inventory distinguishes attendance, representation, campaign suppo
 |---|---|---|
 | Human Telex events and festivals | Hungary | Event production support and promotional logistics, 2007–08 |
 | DigitalFestival | Hungary | Historical public-work list mentions a 2009 talk on Facebook and political campaigns |
-| 7teritő, Monday morning show, Tilos Rádió | Budapest, Hungary | Hosted the live broadcast for 2.5 years. Exact years not established. Not a podcast. |
+| 7teritő, Monday morning show, Tilos Rádió | Budapest, Hungary | Hosted the live broadcast for 2.5 years. Live radio, not a podcast. |
 | Financial communications conference | Hungary | Historical public-work list mentions a 2010 appearance; exact title/venue not reconstructed |
 | Bocuse d'Or Hungary / SIRHA-related communications | Hungary | Event marketing, social and content team activity |
 | TEDxDanubia | Budapest, Hungary | Registration campaign marketing and conversion work |
@@ -628,7 +622,7 @@ Kitti created the LinkedIn company pages for the following five organisations:
 - TomorrowPeople
 - Purpose&Play
 
-Page creation is confirmed by Kitti; all five pages appear in the Manage section of her LinkedIn account (screenshot, 6 December 2026), corroborating administrative access. This establishes hands-on company page setup and administration experience. Specific creation dates, publishing frequency, growth metrics and paid advertising scope for individual pages are not established by this evidence.
+Page creation is confirmed by Kitti; all five pages appear in the Manage section of her LinkedIn account (screenshot, 6 December 2026), corroborating administrative access. This establishes hands-on company page setup and administration experience. The screenshot corroborates administrative access. Creation dates, publishing frequency and growth metrics are not in this evidence.
 
 ### Tools and platforms used historically or in current work
 
@@ -637,11 +631,11 @@ Page creation is confirmed by Kitti; all five pages appear in the Manage section
 - **Email, CRM and outreach:** Mailchimp, MailMaster, HubSpot (some use during Tezos and Confee), Airtable, CRM workflows, Indiegogo, Google for Nonprofits and Ad Grants coordination.
 - **Community and collaboration:** Discord, Slack, Zoom, Miro and collaborative document workflows.
 - **AI-assisted production:** research, briefs, copy iteration, prototyping and human QA using contemporary LLM tools.
-- Depth and recency vary by tool. No unsupported claim of advanced HubSpot administration, GA4 mastery, enterprise ABM or autonomous-agent deployment.
+- Depth and recency vary by tool.
 
 ## 10. Education and professional development
 
-- BA, International and Business Communication, Budapest Metropolitan University (English degree naming from previous CV; precise official wording not independently checked).
+- BA, International and Business Communication, Budapest Metropolitan University (English degree naming from previous CV; English degree naming from a previous CV.
 - KÜRT Academy Data Science training, 2016.
 - University of Nicosia Digital Currencies MOOC, 2026 — 96.5%.
 - !gen social-enterprise founding course (career history).
@@ -656,3 +650,57 @@ Page creation is confirmed by Kitti; all five pages appear in the Manage section
 - **Portfolio reference:** named organizations or events with limited evidence are included to preserve the career's breadth, not to imply a confirmed contract, attendance, sole ownership or results where these are not established.
 - Source basis: the December 2026 Career Master Document, its detailed agency/startup and nonprofit research, the earlier LinkedIn and CV records, and candidate-confirmed professional history. This public derivative is intentionally comprehensive but is not an independent audit or a complete reconstruction of every historical client email.
 - Do not infer specialist tenure from overall experience, combine overlapping roles into additive years, or infer current tool mastery from historical exposure.
+
+### Notes and sources, by entry
+
+Qualifiers that used to sit inside the entries. Nothing here is new. Team results stay labelled in the entries.
+
+- **Sundance Park.** Precise campaign dates and performance for Foursquare and influencer work are not established.
+- **LMP.** The 2009 campaign entry is historical professional work, not a statement of current political affiliation.
+- **Libero webshop.** Requirements and delivery coordination, not a claim of writing the software or independently verifying the final launch.
+- **Libero Up&Go.** The complete results and report are not individually attributable.
+- **Kismama Mentor.** Design evidence, not proof of final conversion.
+- **Dynamo.** Specific end-client brand is not established.
+- **OTP, Praktiker, TENA, McDonald's, data-roaming.** Historical project exposure, not confirmed personally delivered campaigns.
+- **priSMa.** The eight-person team is a historical portfolio description. Team results are not individually attributed. priSMa is one agency in the HGmedia group, not a claim to have founded the wider group.
+- **Bocuse d'Or.** Campaign and team results, not individually attributed reach or unique persons.
+- **VinCE.** A proposal, not a confirmed final acquisition result.
+- **Videótanár and Tanulizátor.** No claim that all technical tracking was fully implemented by Kitti.
+- **KAVOSZ.** No quantified performance claim.
+- **dm.** Tender win not established.
+- **Origo.** Not a confirmed delivered client campaign.
+- **Hungarian Telekom, McDonald's, CIB, Fundamenta, Zwack.** Portfolio references. Precise employer, campaign, responsibility and results are not established for every name, and they are not individually owned engagements without further evidence. Banking and alcohol-category work included legal review, without regulatory sign-off ownership.
+- **Stokkin.** Final strategy delivery and commercial outcomes are not independently established.
+- **Practify.** Final delivery and performance are not fully established.
+- **LifeT!LT.** No numerical revenue-growth claim. An earlier portfolio's causal attribution and baseline are not independently established.
+- **Smartlet.** Proposed metrics were targets, not measured final results.
+- **Beachegg.** The exact Spanish Reuters item is not confirmed. The crowdfunding launch was prepared and not completed as proposed.
+- **Servo Movement.** The Share & Charge introduction is not a closed partnership or revenue claim. The Israeli pilot was an intended outcome, not a confirmed result.
+- **AgroNinja.** The reseller and pre-registration figures are historical self-reported portfolio figures, not reseller contracts or paying customers. EuroTier attendance is not established.
+- **Karafiáth.** Dates, targeting, spend and outcomes are not established. The current brand name is not confirmed.
+- **Wasabi Wallet.** Exact campaign scope and outcomes are not reconstructed. No personal investment or compensation information is included.
+- **Drone IQ and SaveSarah.** Specific deliverables and commercial outcomes are not established.
+- **Menara.** Scope is not fully reconstructed.
+- **Startup Live.** No primary attendance report, so the Vienna comparison is not an independently verified result.
+- **Startup Weekend, SDI Innovations, Google Launchpad.** Exact role, cohort and dates vary and should not be assumed for each programme.
+- **SocialFokus high-school programme.** Detailed dates and cohort outcomes are not established.
+- **Coaching for Change.** Programme participation or completion is not established by the application alone.
+- **!gen.** Credential details are not established.
+- **Women on the Mountain.** Exact dates, location and individual responsibilities are not fully reconstructed.
+- **Hacker Paradise.** Exact per-location dates, attendance and cohort size are not established.
+- **Climate Game On.** The reach and video views are campaign-wide, not individually attributable. DEAR grant targets are not presented as achieved participant outcomes.
+- **TZ Connect.** The hackathon totals are portfolio and team figures. Definitions and period are not independently reconciled. No specific grant award is claimed. Discord membership is self-reported.
+- **H.E.R. DAO.** Precise individual scope is not reconstructed.
+- **Circles Entropy.** Commercial conversion and revenue outcomes are not established.
+- **WAC.** Cohort definitions and total participants are not independently reconciled.
+- **Greenpeace, Tiszta Adriát.** The wider signature milestone is a team outcome, including earlier work, and is not individually attributable.
+- **Artemisszió, CivilTech.** Grant activation and grant-funded traffic are not established.
+- **Tilos Rádió, Ad Grants.** The 2017 invitation is programme involvement, not proof of personally managed grant campaigns.
+- **7teritő.** Exact years are not established. It was a live radio show, not a podcast.
+- **NOÉ.** Not a participant in every proposed shelter activation.
+- **DemNet.** Teaching attendance and later participant outcomes are not established.
+- **AI work.** Not a claim of a fully deployed autonomous marketing operation.
+- **LinkedIn company pages.** Creation dates, publishing frequency, growth metrics and paid scope for each page are not established by the screenshot.
+- **Tools.** No claim of advanced HubSpot administration, GA4 mastery, enterprise ABM or autonomous-agent deployment.
+- **Education.** The precise official English wording of the BA is not independently checked.
+- **Events table.** Where a location or venue is marked not reconstructed, that detail is not in the record.

@@ -6,7 +6,7 @@
 <title>Career — Kitti Borissza</title>
 <meta name="description" content="Kitti Borissza, professional record, 2007–2026. The same text is available as Markdown.">
 <link rel="canonical" href="https://kittiborissza.github.io/kitti.borissza.com/career/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2324292e'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='Arial,sans-serif' font-size='13' font-weight='700' fill='%23fff'%3EKB%3C/text%3E%3C/svg%3E">
 <style>
 :root { --text:#24292e; --muted:#586069; --line:#eaecef; --border:#dfe2e5; --link:#0366d6; --zebra:#f6f8fa; }
 * { box-sizing: border-box; }
@@ -35,9 +35,30 @@ body {
   margin: 40px auto;
   padding: 0 16px 64px;
 }
-.contact { margin: 0 0 12px; }
+.mast { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 12px 24px; }
+.mast h1 { margin: 0; font-size: 2em; font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; }
+.contact { margin: 8px 0 0; }
 .contact a { color: var(--link); }
-.tools { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 28px; }
+.tools { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; }
+.toc { margin: 28px 0 8px; max-width: 70ch; }
+.toc h2 { font-size: 1em; margin: 0 0 8px; border: 0; padding: 0; }
+.toc ol { margin: 0; padding-left: 1.2em; }
+.toc a { color: var(--link); }
+.top {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  background: #fff;
+  color: var(--link);
+  border: 1px solid #d1d5da;
+  border-radius: 6px;
+  padding: 8px 12px;
+  text-decoration: none;
+  font-size: 14px;
+  z-index: 3;
+}
+.md :is(h2, h3, h4, p, ul) { max-width: 70ch; }
+.md h4 { font-size: 18px; }
 .tools button, .tools a {
   font: inherit;
   font-size: 14px;
@@ -56,31 +77,47 @@ body {
 .md h1 { padding-bottom: .3em; font-size: 2em; font-weight: 600; border-bottom: 1px solid var(--line); margin: 0 0 .8em; line-height: 1.25; }
 .md h2 { padding-bottom: .3em; font-size: 1.5em; font-weight: 600; border-bottom: 1px solid var(--line); margin: 1.4em 0 .6em; line-height: 1.25; }
 .md h3 { font-size: 1.25em; font-weight: 600; margin: 1.25em 0 .5em; line-height: 1.25; }
-.md h4 { font-size: 1em; font-weight: 600; margin: 1.1em 0 .4em; }
+.md h4 { font-size: 18px; font-weight: 600; margin: 1.1em 0 .4em; }
 .md p { margin: 0 0 16px; }
 .md a { color: var(--link); }
 .md ul { margin: 0 0 16px; padding-left: 2em; }
 .md li { margin: .25em 0; }
 .md li + li { margin-top: .25em; }
 .md strong { font-weight: 600; }
-.md table { display: block; width: 100%; overflow: auto; border-collapse: collapse; margin: 0 0 16px; }
+.md table { width: 100%; max-width: none; border-collapse: collapse; margin: 0 0 16px; }
 .md th, .md td { padding: 6px 13px; border: 1px solid var(--border); }
 .md th { font-weight: 600; }
 .md tr { background: #fff; border-top: 1px solid #c6cbd1; }
 .md tr:nth-child(2n) { background: var(--zebra); }
+@media (max-width: 639px) {
+  .mast { flex-direction: column; }
+  .md table, .md thead, .md tbody, .md tr, .md th, .md td { display: block; width: auto; }
+  .md thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
+  .md tr { border: 1px solid var(--border); border-radius: 8px; margin: 0 0 12px; padding: 10px 12px; background: #fff; }
+  .md td { border: 0; padding: 4px 0; }
+  .md td::before { content: attr(data-label); display: block; font-weight: 600; font-size: 12px; color: var(--muted); }
+  .md tr:nth-child(2n) { background: #fff; }
+}
 .sr { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
 </style>
 </head>
 <body>
 <a class="skip" href="#record">Skip to the record</a>
-<div class="wrap">
-  <p class="contact"><a href="https://www.linkedin.com/in/kittiborissza">LinkedIn</a> · <a href="mailto:borisszakitti@gmail.com">borisszakitti@gmail.com</a></p>
-  <div class="tools">
-    <button type="button" id="copy">Copy Markdown</button>
-    <a href="../career.md" download="kitti-borissza-career.md">Download</a>
-  </div>
-  <article id="record" class="md" aria-live="off"></article>
+<div class="wrap" id="top">
+  <header class="mast">
+    <div>
+      <h1>Kitti Borissza</h1>
+      <p class="contact"><a href="https://www.linkedin.com/in/kittiborissza">LinkedIn</a> · <a href="mailto:borisszakitti@gmail.com">borisszakitti@gmail.com</a></p>
+    </div>
+    <div class="tools">
+      <button type="button" id="copy">Copy Markdown</button>
+      <a href="../career.md" download="kitti-borissza-career.md">Download</a>
+    </div>
+  </header>
+  <nav class="toc" id="toc" aria-label="Sections" hidden></nav>
+  <article id="record" class="md"></article>
 </div>
+<a class="top" href="#top">Back to top</a>
 <p id="live" class="sr" aria-live="polite"></p>
 <script>
 (function () {
@@ -121,7 +158,9 @@ body {
       if (isHeading(line)) {
         var m = /^(#{1,6})\s+(.*)$/.exec(line);
         var level = m[1].length;
-        out.push("<h" + level + ">" + inline(m[2]) + "</h" + level + ">");
+        if (level === 1) { i++; continue; }
+        var id = level === 2 ? " id=\"sec-" + (out.filter(function (x) { return x.indexOf("<h2") === 0; }).length + 1) + "\"" : "";
+        out.push("<h" + level + id + ">" + inline(m[2]) + "</h" + level + ">");
         i++;
         continue;
       }
@@ -143,8 +182,12 @@ body {
         }
         if (rows.length) {
           var head = "<thead><tr>" + rows[0].map(function (c) { return "<th>" + inline(c) + "</th>"; }).join("") + "</tr></thead>";
+          var labels = rows[0];
           var body = rows.slice(1).map(function (r) {
-            return "<tr>" + r.map(function (c) { return "<td>" + inline(c) + "</td>"; }).join("") + "</tr>";
+            return "<tr>" + r.map(function (c, idx) {
+              var label = labels[idx] ? " data-label=\"" + esc(labels[idx]) + "\"" : "";
+              return "<td" + label + ">" + inline(c) + "</td>";
+            }).join("") + "</tr>";
           }).join("");
           out.push("<table>" + head + "<tbody>" + body + "</tbody></table>");
         }
@@ -193,6 +236,15 @@ body {
   }).then(function (text) {
     career = text.replace(/\s+$/, "");
     record.innerHTML = render(career);
+    var heads = record.querySelectorAll("h2");
+    if (heads.length) {
+      var nav = document.getElementById("toc");
+      var list = "<h2>Contents</h2><ol>" + Array.prototype.map.call(heads, function (h) {
+        return "<li><a href=\"#" + h.id + "\">" + h.textContent + "</a></li>";
+      }).join("") + "</ol>";
+      nav.innerHTML = list;
+      nav.hidden = false;
+    }
   }).catch(function () {
     record.textContent = "The record did not load. Use Download.";
   });
