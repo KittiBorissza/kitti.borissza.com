@@ -470,8 +470,13 @@ Supported developer adoption and ecosystem growth through hackathons, education,
 
 - Board-aligned campaign ownership, mobilizing members for creative contributions, donation copy, ad testing, audience/creative adjustments and final reporting.
 - Campaign report recorded **2,546 clicks and 328,859 impressions**; no unique reach or donation revenue attribution.
-- Historical connection to the **7térítő** programme; precise on-air responsibilities not established.
 - Later **Ad Grants working group** invitation (2017) is programme involvement/scope evidence, not proof of personally managed grant campaigns.
+
+### Tilos Rádió — 7teritő | live Monday morning show
+
+- Hosted 7teritő, the Monday morning show, live on Tilos Rádió, a Budapest community radio station, for 2.5 years.
+- Radio show host and live broadcast. Not podcast production.
+- Exact years are not established.
 
 ### NOÉ Állatotthon / NOÉ Animal Shelter | 2009–2010
 
@@ -526,6 +531,7 @@ The following inventory distinguishes attendance, representation, campaign suppo
 |---|---|---|
 | Human Telex events and festivals | Hungary | Event production support and promotional logistics, 2007–08 |
 | DigitalFestival | Hungary | Historical public-work list mentions a 2009 talk on Facebook and political campaigns |
+| 7teritő, Monday morning show, Tilos Rádió | Budapest, Hungary | Hosted the live broadcast for 2.5 years. Exact years not established. Not a podcast. |
 | Financial communications conference | Hungary | Historical public-work list mentions a 2010 appearance; exact title/venue not reconstructed |
 | Bocuse d'Or Hungary / SIRHA-related communications | Hungary | Event marketing, social and content team activity |
 | TEDxDanubia | Budapest, Hungary | Registration campaign marketing and conversion work |
