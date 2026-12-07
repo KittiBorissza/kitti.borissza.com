@@ -1,6 +1,6 @@
 # GitHub Pages otherwise converts every Markdown file into HTML, so
-# adroit/career.md would not be downloadable at its own URL.
-# The repository root stays the one-line title.
+# /career.md would not stay a raw file at its own URL.
+# The repository root stays the one-line title, plus a link to the career page.
 theme: jekyll-theme-primer
 optional_front_matter:
   enabled: false
