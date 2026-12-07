@@ -1,6 +1,6 @@
 # Kitti Borissza — Public Career Masterfile
 
-**Professional record | 2007–2026 | Updated 6 December 2026**
+**Professional record | 2007–2026 | Updated 7 December 2026**
 
 [LinkedIn](https://www.linkedin.com/in/kittiborissza) · Hungarian (native), English (fluent)
 
