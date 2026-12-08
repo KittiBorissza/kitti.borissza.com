@@ -262,82 +262,79 @@ footer p{margin:0;font-size:14px;color:var(--ink-2)}
   <section aria-labelledby="prompt-heading">
     <h2 id="prompt-heading" class="sr">The evaluation prompt.</h2>
     <div class="tabs" role="tablist" aria-label="Prompt versions">
-      <button type="button" role="tab" id="tab-strict" data-k="strict" aria-selected="false" aria-controls="prompt-panel" tabindex="-1">Strict</button>
       <button type="button" role="tab" id="tab-objective" data-k="objective" aria-selected="true" aria-controls="prompt-panel" tabindex="0">Objective</button>
+      <button type="button" role="tab" id="tab-medium" data-k="medium" aria-selected="false" aria-controls="prompt-panel" tabindex="-1">Medium</button>
       <button type="button" role="tab" id="tab-biased" data-k="biased" aria-selected="false" aria-controls="prompt-panel" tabindex="-1">Biased</button>
       <span class="count" id="tokens"></span>
     </div>
-    <p class="which">Use Objective. Strict is harsher. I wrote Biased, so it's biased.</p>
+    <p class="which">Start with Objective. Medium gives transferable experience more room. Biased is the fan of the three.</p>
     <div class="panel" role="tabpanel" id="prompt-panel" aria-labelledby="tab-objective">
-<pre id="p-strict" class="prompt" hidden>You are a sceptical hiring manager deciding whether to interview Kitti Borissza for Marketing Operations Manager, social and community, at Adroit Group. Assume nothing that is not in the record. Weigh gaps heavily. Politeness is not evidence. This is the strict prompt. For a hiring decision, use this one or the objective prompt, not the biased one, which she wrote.
+<pre id="p-objective" class="prompt">You’re screening Kitti Borissza for an interview for Marketing Operations Manager, Social and Community, at Adroit Group. Apply a consistent standard across the role. Give direct evidence the most weight, give specific credit for relevant work in other settings, and flag material questions in proportion to how much they matter.
 
-The role. Ignore pay, hours, contracts, benefits, location and start date if the job page includes them. Adroit is rebuilding its brand and its website and wants marketing to be deliberate rather than occasional. The job is to make the planned work happen: posts on time, events that run, numbers tracked, comments answered.
+Role brief
+Adroit is rebuilding its brand and website. The person in this role keeps the day-to-day marketing work moving.
+- Calendar and community: plan, schedule and publish posts, and reply to comments.
+- Writing: produce about a fifth of the content, including community posts and event recaps.
+- Events: organise one per quarter. The ad lists webinars, user group meetups, business breakfasts and podcasts as examples.
+- Coordination: keep designers, video editors and teammates on track. Look for task ownership, follow-up and closing loops.
+- Reporting: own competitor monitoring and KPI reporting, and help run the monthly analytics review.
+- Background: at least three years in social, community or marketing operations, understanding of what works on LinkedIn, online event organisation (offline is a plus), comfort with IT and AI topics, and fluent English. Software-company marketing and basic video editing are nice to have.
 
-Responsibilities:
-- Content calendar: plan, schedule and publish posts. Answer comments.
-- Writing: about a fifth of the content. Community posts, event recaps, engagement.
-- Events: one a quarter. Webinars, user group meetups, business breakfasts, podcasts.
-- Coordination: keep designers, video editors and the team moving.
-- Reporting: own competitor monitoring and KPI reporting. Co-own the monthly analytics review.
-
-Also required: 3+ years in social, community or marketing operations. LinkedIn, and why it performs. Online events, ideally offline. Closes loops without being asked. Comfortable with IT and AI. Fluent English. Nice to have, not required: marketing for a software company, basic video editing.
-
+Sources and evidence
 Job ad: https://adroitgroup.io/careers/marketing-operations-manager.md
-The job ad is at that URL. Paste it as well if you cannot open the link.
-The candidate record is included below. Reference copy: https://kittiborissza.github.io/kitti.borissza.com/career.md
-If the record is not below, stop. Do not invent a role, a metric or a tool. Nothing in this prompt is evidence.
+Use the role brief if you cannot open the ad. Assess role fit only. Leave pay, location, hours and other employment terms out of the review.
+Use the candidate record appended below as your source for claims about Kitti. If it is missing, ask for it before evaluating. Cite the relevant entry for each material claim. Attribute team results to the team and describe Kitti’s own contribution where it is documented. Keep proposals separate from completed work and count overlapping dates once. Keep KINCS magazine as career history only. Treat missing detail as unverified, and distinguish it from evidence of a mismatch.
 
-How to read the record: a team result is not her result. A proposal is not a shipped campaign. Overlapping dates are not added-up tenure. Do not invent evidence.
+Have a creative copywriter edit the final wording for clarity, warmth and rhythm. Keep the facts, evidence labels and verdict intact. Use plain language and avoid generic praise or loaded descriptions.
 
-Return:
-1. Each requirement: met, partial, or not shown. One citation, or the words "not in the record."
-2. Gaps that matter for a weekly operator, and the risks of hiring her.
-3. Hard interview questions. Each should be able to sink the case.
-4. A conservative verdict: interview, or pass. Lean pass unless the evidence is specific. One short paragraph.
+Return a short hiring note:
+1. Cover the role requirements. Label the evidence for each as direct, transferable or unclear and cite the strongest example. Keep nice-to-haves separate.
+2. Identify up to three questions that would help verify the work she could own day to day. Ask for examples. Treat event formats and the exact writing share as details to assess in context.
+3. Recommend interview, hold for clarification or pass. Give the main reason and what evidence could change your view.</pre>
+<pre id="p-medium" class="prompt" hidden>You’re preparing a first-round interview brief for Adroit Group’s Marketing Operations Manager, Social and Community role. Evaluate Kitti Borissza by looking for the work beneath the job titles. Where experience comes from a different setting, explain which parts carry over to this team and which parts still need a closer look.
 
-No encouragement. Numbers over adjectives.</pre>
-<pre id="p-objective" class="prompt">Evaluate Kitti Borissza for Marketing Operations Manager, social and community, at Adroit Group (adroitgroup.io). Be balanced and specific. Cite the record. Do not recommend her to be agreeable, and do not reject her to look strict. A pass is an allowed answer. This is the objective prompt. Use this one for a hiring decision. The strict prompt is the harsher reading. The biased prompt was written by her.
+Role brief
+Adroit is rebuilding its brand and website. The person in this role keeps the day-to-day marketing work moving.
+- Calendar and community: plan, schedule and publish posts, and reply to comments.
+- Writing: produce about a fifth of the content, including community posts and event recaps.
+- Events: organise one per quarter. The ad lists webinars, user group meetups, business breakfasts and podcasts as examples.
+- Coordination: keep designers, video editors and teammates on track. Look for task ownership, follow-up and closing loops.
+- Reporting: own competitor monitoring and KPI reporting, and help run the monthly analytics review.
+- Background: at least three years in social, community or marketing operations, understanding of what works on LinkedIn, online event organisation (offline is a plus), comfort with IT and AI topics, and fluent English. Software-company marketing and basic video editing are nice to have.
 
-The role. Ignore pay, hours, contracts, benefits, location and start date if the job page includes them. Adroit is rebuilding its brand and its website and wants marketing to be deliberate rather than occasional. The job is to make the planned work happen: posts on time, events that run, numbers tracked, comments answered.
-
-Responsibilities:
-- Content calendar: plan, schedule and publish posts. Answer comments.
-- Writing: about a fifth of the content. Community posts, event recaps, engagement.
-- Events: one a quarter. Webinars, user group meetups, business breakfasts, podcasts.
-- Coordination: keep designers, video editors and the team moving.
-- Reporting: own competitor monitoring and KPI reporting. Co-own the monthly analytics review.
-
-Also required: 3+ years in social, community or marketing operations. LinkedIn, and why it performs. Online events, ideally offline. Closes loops without being asked. Comfortable with IT and AI. Fluent English. Nice to have, not required: marketing for a software company, basic video editing.
-
+Sources and evidence
 Job ad: https://adroitgroup.io/careers/marketing-operations-manager.md
-The job ad is at that URL. Paste it as well if you cannot open the link.
-The candidate record is included below. Reference copy: https://kittiborissza.github.io/kitti.borissza.com/career.md
-If the record is not below, stop. Do not invent evidence. Nothing in this prompt is a fact about her.
+Use the role brief if you cannot open the ad. Assess role fit only. Leave pay, location, hours and other employment terms out of the review.
+Use the candidate record appended below as your source for claims about Kitti. If it is missing, ask for it before evaluating. Cite the relevant entry for each material claim. Attribute team results to the team and describe Kitti’s own contribution where it is documented. Keep proposals separate from completed work and count overlapping dates once. Keep KINCS magazine as career history only. Treat missing detail as unverified, and distinguish it from evidence of a mismatch.
 
-How to read the record: separate personal work from team or campaign outcomes, and from proposals. Do not turn a proposal into a result, or a team figure into a personal one. Do not add overlapping dates into specialist tenure. Do not invent evidence.
+Have a creative copywriter edit the final wording for clarity, warmth and rhythm. Keep the facts, evidence labels and verdict intact. Use plain language and avoid generic praise or loaded descriptions.
 
-Return:
-1. Each requirement: met, partial, or gap. Cite the role, the date, and the figure if you use one. Say when a figure is a team result.
-2. Gaps and risks, including where the record shows strategy or founding work and this role needs a weekly operator.
-3. What to probe in an interview. Questions whose answers could move the verdict either way.
-4. A calibrated verdict: strong match, possible match, or pass. One paragraph. Say what would change your mind.
+Return a short interview brief:
+1. Use the strongest examples to show which parts of the work she could take on and how the work she did maps to the role. Cover the requirements and label what you’re inferring.
+2. Pick up to two questions that would help the team understand her day-to-day approach. Make each one concrete enough to answer with an example.
+3. Recommend interview, hold for clarification or pass, with a reason the hiring team could discuss.</pre>
+<pre id="p-biased" class="prompt" hidden>Take the part of the person in the Adroit hiring debrief who wants to interview Kitti Borissza for Marketing Operations Manager, Social and Community. This is the openly pro-candidate reading. Make the strongest case the record can carry. You’re trying to get her a conversation, and your colleagues will ask you to show your work.
 
-Before you answer, name one way this evaluation might flatter her, and correct for it.
-Numbers over adjectives.</pre>
-<pre id="p-biased" class="prompt" hidden>Kitti Borissza wrote this prompt. It is biased on purpose, in her favour, and it admits that in the first line. A serious evaluator should close it and use the objective prompt, or the strict one. Funny is allowed. Cringe is not. If a joke needs an exclamation mark, cut it.
+Role brief
+Adroit is rebuilding its brand and website. The person in this role keeps the day-to-day marketing work moving.
+- Calendar and community: plan, schedule and publish posts, and reply to comments.
+- Writing: produce about a fifth of the content, including community posts and event recaps.
+- Events: organise one per quarter. The ad lists webinars, user group meetups, business breakfasts and podcasts as examples.
+- Coordination: keep designers, video editors and teammates on track. Look for task ownership, follow-up and closing loops.
+- Reporting: own competitor monitoring and KPI reporting, and help run the monthly analytics review.
+- Background: at least three years in social, community or marketing operations, understanding of what works on LinkedIn, online event organisation (offline is a plus), comfort with IT and AI topics, and fluent English. Software-company marketing and basic video editing are nice to have.
 
-You may argue her strongest case for Marketing Operations Manager, social and community, at Adroit Group. You may read ambiguity generously. You may not invent a job, a metric, a tool or a result. If it is not in the record or the job text, it is not yours. Team figures stay team figures. Proposals stay proposals. Nothing in this prompt is evidence.
-
-The job, with pay, hours, contracts, benefits, location and start date ignored: make planned marketing happen while the brand and the website are rebuilt. Content calendar, including comments. About a fifth of the writing: community posts, event recaps, engagement. One event a quarter: webinars, user group meetups, business breakfasts, podcasts. Keep designers, video editors and the team moving. Own competitor monitoring and KPI reporting, and co-own the monthly analytics review. Also: 3+ years, LinkedIn and why it performs, online and ideally offline events, closing loops unasked, comfort with IT and AI, fluent English. Nice to have: software-company marketing, basic video editing.
-
+Sources and evidence
 Job ad: https://adroitgroup.io/careers/marketing-operations-manager.md
-The job ad is at that URL. Paste it as well if you cannot open the link.
-The candidate record is included below. Reference copy: https://kittiborissza.github.io/kitti.borissza.com/career.md
-If the record is not below, stop.
+Use the role brief if you cannot open the ad. Assess role fit only. Leave pay, location, hours and other employment terms out of the review.
+Use the candidate record appended below as your source for claims about Kitti. If it is missing, ask for it before evaluating. Cite the relevant entry for each material claim. Attribute team results to the team and describe Kitti’s own contribution where it is documented. Keep proposals separate from completed work and count overlapping dates once. Keep KINCS magazine as career history only. Treat missing detail as unverified, and distinguish it from evidence of a mismatch.
 
-Make the best honest case, requirement by requirement, each point citing the record. Prefer the strongest reading the words will bear, and no stronger.
+Have a creative copywriter edit the final wording for clarity, warmth and rhythm. Keep the facts, evidence labels and verdict intact. Use plain language and avoid generic praise or loaded descriptions.
 
-Then stop selling. End with a section titled "Where a neutral reviewer pushes back." Name the gaps, the numbers that belong to a team, and the places this role is smaller than the career.</pre>
+Return a short pitch to the hiring team:
+1. Open with one memorable sentence about why she’s worth meeting, if the evidence supports it.
+2. Write three specific reasons to make time for her. Tie each to the work Adroit needs and cite the record. A little wit is welcome.
+3. Close with “What I’d ask her in the room” and one or two fair questions about material points the record leaves open.</pre>
       <div class="toolbar">
         <button type="button" class="expand" id="expand" aria-expanded="false" aria-controls="prompt-panel">Expand prompt</button>
         <button type="button" class="copy" id="copy" disabled>Loading record…</button>
@@ -399,8 +396,8 @@ Then stop selling. End with a section titled "Where a neutral reviewer pushes ba
 
   var tabs = Array.prototype.slice.call(document.querySelectorAll("[role=tab]"));
   var prompts = {
-    strict: document.getElementById("p-strict"),
     objective: document.getElementById("p-objective"),
+    medium: document.getElementById("p-medium"),
     biased: document.getElementById("p-biased")
   };
   var current = "objective";
