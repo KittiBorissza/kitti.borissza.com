@@ -390,7 +390,7 @@ Public references: [Startup Safary Budapest profile](https://startupsafarybudape
 ### Purpose&Play / Karafiáth Balázs — LinkedIn marketing for executive coaching
 
 - Through TomorrowPeople, Kitti created the LinkedIn company page for Purpose&Play and ran LinkedIn advertising for Balázs Karafiáth’s coaching business.
-- Balázs Karafiáth, PhD, is a leadership coach and organisational consultant. His public work includes [Purpose&Play’s co-creative coaching](https://www.karafiath.com/budapest), [Karafiath Consulting](https://www.karafiath.com/), and [Tudatos Törzsfőnök](https://karafiath.substack.com/about), the name of his newsletter and part of the title of his leadership book. These references document the client’s work. Kitti’s contribution was the LinkedIn work described above.
+- Balázs Karafiáth, PhD, is a leadership coach and organisational consultant. His public work includes [Purpose&Play’s co-creative coaching](https://www.karafiath.com/budapest), [Karafiath Consulting](https://www.karafiath.com/), and [Tudatos Törzsfőnök](https://karafiath.substack.com/about), the name of his newsletter and part of the title of his leadership book.
 
 ### Wasabi Wallet — Bitcoin wallet communications
 
@@ -726,6 +726,58 @@ Kitti has worked with and for international teams, communities and audiences acr
 - !gen social-enterprise founding course.
 - Art of Hosting training in Bulgaria, followed by Hungarian local events.
 - Languages: Hungarian (native), English (fluent). Understands German and Spanish.
+
+## LinkedIn recommendations
+
+> Kitti was the best mentor I could've had.
+>
+> **Victor Motta** · Direct report, TZ Connect · 1 April 2023
+
+> Kitti has a deep understanding of her field and she helped me immensely to shape my digital presence.
+>
+> **Balázs László Karafiáth** · Collaborator, Purpose&Play · 28 May 2018
+
+> the digital footprint what we have made together, is helping us to be "somebody" in the digital area!
+>
+> **Zoltán Poczai** · Client · 25 May 2018
+
+> Kitti is very smart, informed and gets things done.
+>
+> **György Balázsi** · Client · 23 May 2018
+
+> Kitti sees and understands the whole picture and the details of the implementation level as well.
+>
+> **István Nagy-Rácz** · Instructor and campaign collaborator, KÜRT Academy · 22 May 2018
+
+> During the crowdfunding campaign of LIBER8, she showed a huge passion for the product.
+>
+> **Nikoletta Meisler** · Direct manager, LIBER8 · 13 May 2018
+
+> I loved all the workshops I had the chance to hold or participate with her.
+>
+> **Zsuzsanna Répássy** · Workshop collaborator · 11 May 2018
+
+> I was really impressed by her proactive work and flexibility
+>
+> **István (Steven) Südy** · Client · 10 May 2018
+
+> Kitti plans objectives and achieves them utilising her analytical skillset and experience and is a great team-worker.
+>
+> **Saman Rajaei** · Teammate, Liber8 · 10 May 2018
+
+> Proactive approach, open for any challenges, looking for new solutions, ideas and smiling always.
+>
+> **Miklós Nagygyörgy** · Direct manager · 9 May 2018
+
+> Kitti is a fully energetic, creative and funny person.
+>
+> **Kristóf Bárdos** · Teammate · 8 May 2018
+
+> Kitti was one of our first employees when me and my partners founded Karmamedia
+>
+> **Balázs Lovenberg** · Co-founder and direct manager, Karmamedia · 7 May 2018
+
+[Read the recommendations on LinkedIn](https://www.linkedin.com/in/kittiborissza/details/recommendations/)
 
 ## What Kitti is looking for
 
