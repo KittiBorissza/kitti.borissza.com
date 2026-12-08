@@ -801,6 +801,14 @@ Kitti has worked with and for international teams, communities and audiences acr
 >
 > **Réka Vadkerti Tóth** · Client · 7 May 2018
 
+> Her efficiency and solution oriented mindset combined with direct and friendly attitude makes it a pleasure to work together.
+>
+> **Richárd Révész** · Colleague on a different team · 30 December 2015
+
+> She is a highly capable digital marketing professional, always up-to-date, with a natural talent for community building and a sharp eye on performance.
+>
+> **Torsten Szabolcs Sándor** · Direct manager · 2 February 2015
+
 [Read the recommendations on LinkedIn](https://www.linkedin.com/in/kittiborissza/details/recommendations/)
 
 ## What Kitti is looking for
