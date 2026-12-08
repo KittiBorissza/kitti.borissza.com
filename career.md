@@ -302,13 +302,16 @@ Clients included technology founders, early-stage product teams, enterprise and 
 
 ### Dmlab — B2B data science and technology consultancy marketing
 
+Dmlab is a data science agency.
+
 - Led the rebrand and the marketing strategy and project management.
 - Ran a workshop to set objectives and key results, then tracked progress against those OKRs with a junior marketer she trained and mentored.
 - Worked across technical positioning, client communication, marketing operations and measurement and ROI reporting.
 - Shaped how complex data science work is communicated through content, references, white papers, social channels, campaigns and website work.
-- Related education marketing: KÜRT Academy Data Science.
 
-### KÜRT Academy / Dmlab — integrated course-recruitment marketing
+### KÜRT Academy — integrated course-recruitment marketing
+
+This project focused on recruitment for KÜRT Academy’s data science course.
 
 - Designed the recruitment funnel from audience reach to website visits, newsletter subscriptions, meetups and open days, and finally course applications.
 - Held responsibility for strategy, measurement setup and optimisation, client contact, agency briefing and accountability.
@@ -747,7 +750,7 @@ Kitti has worked with and for international teams, communities and audiences acr
 
 > Kitti sees and understands the whole picture and the details of the implementation level as well.
 >
-> **István Nagy-Rácz** · Instructor and campaign collaborator, KÜRT Academy · 22 May 2018
+> **István Nagy-Rácz** · Dmlab · 22 May 2018
 
 > During the crowdfunding campaign of LIBER8, she showed a huge passion for the product.
 >
