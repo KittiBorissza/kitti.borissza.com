@@ -264,11 +264,11 @@ footer p{margin:0;font-size:14px;color:var(--ink-2)}
     <h2 id="prompt-heading" class="sr">The evaluation prompt.</h2>
     <div class="tabs" role="tablist" aria-label="Prompt versions">
       <button type="button" role="tab" id="tab-objective" data-k="objective" aria-selected="true" aria-controls="prompt-panel" tabindex="0">Objective</button>
-      <button type="button" role="tab" id="tab-medium" data-k="medium" aria-selected="false" aria-controls="prompt-panel" tabindex="-1">Medium</button>
-      <button type="button" role="tab" id="tab-biased" data-k="biased" aria-selected="false" aria-controls="prompt-panel" tabindex="-1">Biased</button>
+      <button type="button" role="tab" id="tab-generous" data-k="generous" aria-selected="false" aria-controls="prompt-panel" tabindex="-1">Generous</button>
+      <button type="button" role="tab" id="tab-advocate" data-k="advocate" aria-selected="false" aria-controls="prompt-panel" tabindex="-1">Advocate</button>
       <span class="count" id="tokens"></span>
     </div>
-    <p class="which">Start with Objective. Medium gives transferable experience more room. Biased is the fan of the three.</p>
+    <p class="which">Start with Objective. Generous gives transferable experience more room. Advocate makes the case for meeting me.</p>
     <div class="panel" role="tabpanel" id="prompt-panel" aria-labelledby="tab-objective">
 <pre id="p-objective" class="prompt">You’re screening Kitti Borissza for an interview for Marketing Operations Manager, Social and Community, at Adroit Group. Apply a consistent standard across the role. Give direct evidence the most weight, give specific credit for relevant work in other settings, and flag material questions in proportion to how much they matter.
 
@@ -292,7 +292,7 @@ Return a short hiring note:
 1. Cover the role requirements. Label the evidence for each as direct, transferable or unclear and cite the strongest example. Keep nice-to-haves separate.
 2. Identify up to three questions that would help verify the work she could own day to day. Ask for examples. Treat event formats and the exact writing share as details to assess in context.
 3. Recommend interview, hold for clarification or pass. Give the main reason and what evidence could change your view.</pre>
-<pre id="p-medium" class="prompt" hidden>You’re preparing a first-round interview brief for Adroit Group’s Marketing Operations Manager, Social and Community role. Evaluate Kitti Borissza by looking for the work beneath the job titles. Where experience comes from a different setting, explain which parts carry over to this team and which parts still need a closer look.
+<pre id="p-generous" class="prompt" hidden>You’re preparing a first-round interview brief for Adroit Group’s Marketing Operations Manager, Social and Community role. Evaluate Kitti Borissza by looking for the work beneath the job titles. Where experience comes from a different setting, explain which parts carry over to this team and which parts still need a closer look.
 
 Role brief
 Adroit is rebuilding its brand and website. The person in this role keeps the day-to-day marketing work moving.
@@ -314,7 +314,7 @@ Return a short interview brief:
 1. Use the strongest examples to show which parts of the work she could take on and how the work she did maps to the role. Cover the requirements and label what you’re inferring.
 2. Pick up to two questions that would help the team understand her day-to-day approach. Make each one concrete enough to answer with an example.
 3. Recommend interview, hold for clarification or pass, with a reason the hiring team could discuss.</pre>
-<pre id="p-biased" class="prompt" hidden>Take the part of the person in the Adroit hiring debrief who wants to interview Kitti Borissza for Marketing Operations Manager, Social and Community. This is the openly pro-candidate reading. Make the strongest case the record can carry. You’re trying to get her a conversation, and your colleagues will ask you to show your work.
+<pre id="p-advocate" class="prompt" hidden>Take the part of the person in the Adroit hiring debrief who wants to interview Kitti Borissza for Marketing Operations Manager, Social and Community. This is the openly pro-candidate reading. Make the strongest case the record can carry. You’re trying to get her a conversation, and your colleagues will ask you to show your work.
 
 Role brief
 Adroit is rebuilding its brand and website. The person in this role keeps the day-to-day marketing work moving.
@@ -398,8 +398,8 @@ Return a short pitch to the hiring team:
   var tabs = Array.prototype.slice.call(document.querySelectorAll("[role=tab]"));
   var prompts = {
     objective: document.getElementById("p-objective"),
-    medium: document.getElementById("p-medium"),
-    biased: document.getElementById("p-biased")
+    generous: document.getElementById("p-generous"),
+    advocate: document.getElementById("p-advocate")
   };
   var current = "objective";
   var panel = document.getElementById("prompt-panel");
