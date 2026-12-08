@@ -386,7 +386,11 @@ Public references: [Startup Safary Budapest profile](https://startupsafarybudape
 
 - Hands-on LinkedIn Ads for Confee, a technology and startup client, in a marketing environment built around HubSpot. Created and administers Confee's LinkedIn company page.
 - Connected paid acquisition with lead management and CRM thinking.
-- Also ran LinkedIn advertising for a coaching business.
+
+### Purpose&Play / Karafiáth Balázs — LinkedIn marketing for executive coaching
+
+- Through TomorrowPeople, Kitti created the LinkedIn company page for Purpose&Play and ran LinkedIn advertising for Balázs Karafiáth’s coaching business.
+- Balázs Karafiáth, PhD, is a leadership coach and organisational consultant. His public work includes [Purpose&Play’s co-creative coaching](https://www.karafiath.com/budapest), [Karafiath Consulting](https://www.karafiath.com/), and [Tudatos Törzsfőnök](https://karafiath.substack.com/about), the name of his newsletter and part of the title of his leadership book. These references document the client’s work. Kitti’s contribution was the LinkedIn work described above.
 
 ### Wasabi Wallet — Bitcoin wallet communications
 
