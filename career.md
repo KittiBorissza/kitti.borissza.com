@@ -773,9 +773,33 @@ Kitti has worked with and for international teams, communities and audiences acr
 >
 > **Kristóf Bárdos** · Teammate · 8 May 2018
 
-> Kitti was one of our first employees when me and my partners founded Karmamedia
+> Kitti had a huge part in establishing and growing the local social media presence of several major brands.
 >
 > **Balázs Lovenberg** · Co-founder and direct manager, Karmamedia · 7 May 2018
+
+> Kitti is a skilled, passionate community builder and retreat host. The event in Hungary she helped to coordinate was magic!
+>
+> **Anthony Cabraal** · Client, retreat programme in Hungary · 7 May 2018
+
+> I have worked with Kitti on launching social media platform for Libero (diaper) brand in Hungary as a pilot country in Europe.
+>
+> **Dóra Pessenlehner** · Client, Libero · 7 May 2018
+
+> I worked with Kitti on several startup-related contracts.
+>
+> **András Sztaniszlav** · Client, startup communications · 7 May 2018
+
+> Kitti is a brilliant strategic thinker, a vivid mind always searching for inspiration and tricky solutions in the digital world.
+>
+> **György Ádám** · Teammate · 7 May 2018
+
+> understands the vision, gets involved in creating the strategic goals, sets the strategy and manages high quality execution on time and budget.
+>
+> **István Vamossy** · Client, GamerHours · 7 May 2018
+
+> We've been working together on some pretty challenging - and I mean challenging - tasks and clients
+>
+> **Réka Vadkerti Tóth** · Client · 7 May 2018
 
 [Read the recommendations on LinkedIn](https://www.linkedin.com/in/kittiborissza/details/recommendations/)
 
