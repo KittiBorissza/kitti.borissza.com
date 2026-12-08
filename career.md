@@ -1,116 +1,169 @@
-# Kitti Borissza — Public Career Masterfile
+# Kitti Borissza — Career Profile
 
-**Professional record | 2007–2026 | Updated 7 December 2026**
+**Events, community, communications and programme leadership | 2007–2026 | Updated December 2026**
 
-[LinkedIn](https://www.linkedin.com/in/kittiborissza) · Hungarian (native), English (fluent)
+[LinkedIn](https://www.linkedin.com/in/kittiborissza) · Works in English and Hungarian (Hungarian native, English fluent) · Based in Hungary, working remotely and in person
 
-My work includes communications for Wasabi Wallet, a Bitcoin wallet, through TomorrowPeople. I’ve planned campaigns, written copy, coordinated teams and suppliers, and hosted events across agencies, startups and international programmes. I’ve trained junior colleagues in nearly every role.
+Kitti Borissza helps people on a mission bring others along. She is a communications specialist, host and facilitator with 15+ years across communications and tech, and a proven all-rounder who connects strategy, content, community and live events in one pair of hands. She has worked with 50+ brands, organisations and startups in 20+ countries. She has produced hackathons and conferences, run social media and community for international brands, led marketing and communications for startups and causes, and facilitated programmes, retreats and peer-learning communities on four continents. She listens first, then helps people speak.
 
+She offers a rare combination: the strategist who writes the plan, the writer who tells the story, the community builder who keeps people engaged and the host who runs the room. She co-founded TomorrowPeople, SocialFokus and Climate Game On, founded priSMa, built and managed teams, trained junior colleagues in virtually every role she has held, and now works AI-augmented: AI tools carry her research, writing, content production, reporting and workflow automation, so one person covers the whole workflow and delivers fast, with her own editorial judgement on every output.
+
+Her focus now is mission-led work. Bitcoin comes first, alongside data and AI, tech for good, climate and environmental campaigning, and causes she believes in. She is currently learning her way into AI safety.
+
+## By the numbers
+
+- **15+ years** across communications and tech
+- **50+** brands, organisations and startups worked with
+- **10+** startups and tech projects supported with go-to-market, launch and marketing work
+- **20+** countries worked in or with
+- **10+** events, programmes and hackathons produced, hosted or facilitated
+- **8** hackathons run: 7 online and the 260-person EasyA × Tezos hackathon in London
+- **100+** live radio shows hosted on Tilos Rádió
+- **50+** expert talks, TED Circles and discussion sessions hosted or facilitated
+- **19** Data Science Klub expert-talk sessions facilitated since February 2025
+- **5** organisations' LinkedIn company pages created
+- **4** ventures founded or co-founded
+- **2** working languages: Hungarian (native) and English (fluent)
+
+## Professional strengths at a glance
+
+### Events and programme delivery
+
+- Led the Tezos side, end to end, of the EasyA × Tezos hackathon in London: a 260-person, 36-hour event with challenges, participant onboarding, mentors, judges, team travel, prizes and follow-up in Airtable.
+- Co-created the SummerOffice pop-up coliving community that brought together about 100 people from five continents; facilitated Hacker Paradise communities across four continents, including roughly 20 TED Circles and a week-long hybrid retreat in Belgrade.
+- Host of the English-language Data Stage at the Compass AI & Tech Summit in Budapest; creator and host of Data Café LIVE (about 50 attendees).
+- Ambassador and participant networks: Hacker Paradise ambassador-programme launch, Climate Game On youth ambassadors, participant screening and onboarding at TZ Connect.
+- Supplier, prize and budget coordination for hackathons; event representation, contact capture and follow-up at Web Summit, ETH Paris, Paris Blockchain Week, WeAreDevelopers and Prague Blockchain Week.
+
+### Marketing and communications strategy
+
+- Co-founder of TomorrowPeople (2015–2022), a marketing and communications collective for startups, nonprofits and tech teams: strategy, growth, paid media, PR, crowdfunding and measurement.
+- Led the Dmlab rebrand and marketing strategy, built the KÜRT Academy course-recruitment funnel, and ran go-to-market for Circles Entropy (GTM CMO).
+- International launch PR for Beachegg (Pioneers pitch, CeBIT, Reuters filming, Straits Times quote); Liber8 crowdfunding communications behind a USD 104,000 Indiegogo campaign (2.6× target).
+- Climate Game On: campaign strategy for a multilingual climate app and campaign in eight countries, with 22.48 million hashtag reach and 3 million+ video views.
+- Writer and editor of her own material: the English Pioneers pitch for Beachegg, Hungarian press materials, Servo Movement press-release content, Climate Game On campaign concepts and the NOÉ community strategy.
+- Speaks to expert and technical audiences: data science (Dmlab, KÜRT Academy), developers (Tezos), investors (Liber8), and partners (Servo Movement's Share & Charge introduction at Pioneers).
+- Hired and managed a product team of three to six, coordinated agencies and specialist suppliers, set OKRs, and trained junior marketers.
+
+### Social media and community management
+
+- Karmamedia: one of Hungary's first social media managers, then senior community manager leading a team for large international consumer brands; the team's Snickers work won EFFIE 2013 Bronze.
+- Daily community management, moderation, paid social, reporting and campaign delivery across Facebook, Instagram, Twitter and LinkedIn; the Bocuse d'Or campaign recorded 1,089,735 aggregate reach, follower growth from 2,358 to 5,539 and 50 posts.
+- Weekly, monthly and quarterly reporting for the Libero, Libresse, Zewa and MARS brand portfolios, with competitor watchlists (Facebook Pages to Watch) and Excel histories.
+- Nonprofit social and fundraising campaigns for Greenpeace Hungary, Artemisszió and Tilos Rádió.
+- Built and moderated the Tezos hackathon Discord community; created and administers LinkedIn company pages for five organisations and ran LinkedIn Ads for B2B clients.
+- Writes for Hungarian and international audiences: English pitches and press, Hungarian press and campaigns, and multilingual rollout coordinated with NGO partners in eight countries.
+
+### Facilitation, hosting and workshop leadership
+
+- Facilitator of Data Science Klub's monthly expert talks, creator and host of Data Café, lead facilitator of POW Lab Builder Calls for Bitcoin builders, and host and facilitator of WAC (We Are Museums) across three seasons, including coaching museum teams through WAC Factory.
+- Art of Hosting practitioner and participatory-leadership facilitator: SummerOffice, SocialFokus, TED Circles and TEDxDanubia Conversations (10+ sessions with groups of 8 to 20).
+- Designed and facilitated three workshops for young Climate Game On ambassadors across Europe, within an EU-funded campaign delivered with eight NGO partners, and took part in entrepreneurship sessions for high-school students through Engame Academy.
+- Improves formats from participant feedback: Data Café moved topic voting ahead of the session to protect discussion time.
+- Native Hungarian speaker and fluent English facilitator who presents confidently to live audiences in both languages.
+- Live host of 7teritő, Tilos Rádió's Monday morning show, for about 2.5 years and 100+ live shows, and MC at conference stages.
+
+### AI-augmented, generalist delivery
+
+- Covers the full workflow with AI: research, briefs, copy and content production, reporting, prototyping and workflow automation, with human editorial review on every output.
+- Public example: [The Patient Funnel](https://kittiborissza.github.io/the-patient-funnel/), an interactive marketing proposal with a paid-social test planner and budget scenarios.
+- Has built lead-management, email, funnel and automation workflows in startup engagements, including with budget-friendly tools.
 
 ## 1. Early career and agency experience
 
+Kitti started in event production and online communications in 2007 and grew into one of Hungary's first community and social media managers. Her agency years gave her a grounding in daily brand communications, client service, campaign reporting and managing partners. She has trained junior colleagues in virtually every role she has held.
+
 ### Human Telex — Event Manager Intern | Sep 2007–Jan 2008
 
-- Managed point-of-sale (POS) promotions and hostess activities.
-- Assisted with production and delivery of large-scale events and festivals.
-- Early experience in on-the-ground event operations, promotional logistics and coordinating people.
+- Ran point-of-sale promotions and managed hostess teams.
+- Supported production and delivery of large-scale events and festivals.
+- Built a lasting foundation in on-the-ground event operations, promotional logistics and coordinating people.
 
-### Sundance Park — Online Communications Expert | Apr 2008–Sep 2009
+### Sundance Park — Online Communications Expert and Community Manager | Apr 2008–Sep 2009
 
-- Owned day-to-day online communications and digital presence.
-- Managed the external website developer as her own subcontractor, including website development coordination, content updates, banners and promotional information.
-- Managed website content and newsletter administration.
-- Managed Facebook, MySpace, iWiW and Foursquare; carried out influencer marketing and community activity.
-- Coordinated promotional information and online communications for events and nightlife audiences.
+- Owned day-to-day online communications and digital presence for events and nightlife audiences.
+- Managed the external website developer as her own subcontractor: website development coordination, content updates, banners and promotional information.
+- Ran website content and newsletter administration.
+- Managed Facebook, MySpace, iWiW and Foursquare, with influencer marketing and community activity.
+- Featured in Kreatív magazine's print interview "1 téma, 2 ember, 5 kérdés: A közösségi menedzser" as one of Hungary's first community and social media managers.
 
 ### Insomnia Advertising — Media Buyer Intern | Oct 2008–Jan 2009
 
 - Online campaign planning and press campaign management.
-- Early exposure to agency media planning and integrated communications.
+- Early agency experience in media planning and integrated communications.
 
 ### Lehet Más a Politika (LMP) — Head of Production | Mar–Jun 2009
 
 - Responsible for production of the 2009 European Parliament election campaign.
 - Member of the campaign team, contributing to strategic planning.
-- Participated in planning and project management of viral and guerrilla campaigns.
+- Took part in planning and project management of viral and guerrilla campaigns.
 
 ### Ebola Media — Social Media Consultant | Jan–Jul 2010
 
 - Account and project management for viral and social media campaigns.
-- Participated in building a social media team within a viral marketing agency.
+- Helped build a social media team inside a viral marketing agency.
 
 ### Replise — Brand Manager | Aug 2010–Jan 2011 | Budapest
 
 - Built awareness of social-listening software through online and offline activity.
-- Conducted research for clients, including manual sentiment analysis and social listening.
-- Actively contributed to the development of software version 2.0 from the marketing/research side.
-- This is the origin of Kitti's specialist social-listening experience; other early social roles involved broader campaign and content operations.
+- Ran client research, including manual sentiment analysis and social listening.
+- Contributed to the development of software version 2.0 from the marketing and research side.
+- The origin of Kitti's specialist social-listening and audience-research skills.
 
-### Karmamedia — Senior Community Manager | 2009–2014
+### Karmamedia — Social Media Manager, then Senior Community Manager | c. 2007–2014
 
-Agency work spanning daily brand communications, client service, integrated social campaigns, paid media coordination, promotional mechanics, digital applications, content and community operations, reporting, and campaign handoffs. Trained junior colleagues and interns, delegated work and established workflows.
+Kitti grew with Karmamedia from social media manager to senior community manager leading a team, at an agency running community and content for large international consumer brands. She and the team built the agency up until they could afford to work there full time. The work covered daily brand communications, client service, integrated social campaigns, paid media coordination, promotional mechanics, digital applications, content and community operations, reporting and campaign handoffs. She trained junior colleagues and interns, delegated work and established team workflows. The team's Snickers work, "Ki vagy, ha éhes vagy?", won an EFFIE 2013 Bronze award in the snack category, together with DDB ([EFFIE 2013 winners list](https://effie.hu/2026/downloads/EFFIE2013-gyoztesek-20131024.pdf)).
 
 #### Libero / SCA
 
-- Established recurring community and campaign reporting with the client and web/CRM partner Prohome, including monthly reports and cross-partner data requests.
-- Supported Babahetek, Klub Kód changes and Akcióvadászat campaigns, including customer questions about products, club points and orders.
-- Coordinated requirements for a Facebook webshop with developers and partner agencies, including product permalinks, administrative workflows, newsletter previews and specifications.
-- Participated in day-to-day operation, draws and prize administration for **Hol jár a baba?**; an interim report recorded 2,224 participants.
-- Worked with SCA reporting requirements for international internal presentations.
-- March 2011 page report recorded 517 additional members and 270,985 post views.
-- **Libero Up&Go** (2010): campaign records report 6,729 visits versus a plan of 3,500, and 18,483 video views versus a plan of 10,500. A team report also records Facebook community growth. The campaign involved Conness and e-bola distribution.
+- Set up recurring community and campaign reporting with the client and web/CRM partner Prohome: monthly reports and cross-partner data requests.
+- Supported the Babahetek, Klub Kód and Akcióvadászat campaigns, including customer questions on products, club points and orders.
+- Coordinated requirements for a Facebook webshop with developers and partner agencies: product permalinks, administrative workflows, newsletter previews and specifications.
+- Helped run day-to-day operations, draws and prize administration for **Hol jár a baba?**, which logged 2,224 participants at interim report.
+- A March 2011 page report recorded 517 additional members and 270,985 post views.
+- **Libero Up&Go** (2010): the campaign delivered 6,729 visits against a plan of 3,500, and 18,483 video views against a plan of 10,500, alongside Facebook community growth.
 
 #### Libresse — Night & Day
 
-- Developed recommendations for PPC traffic, coupon landing pages and the wider campaign funnel rather than treating paid traffic as an isolated channel.
+- Developed recommendations for PPC traffic, coupon landing pages and the wider campaign funnel, treating paid traffic as part of one journey.
 - Worked on resource allocation, campaign timing, budget coordination and social activation.
 - Coordinated application testing, developer feedback and expert involvement.
 
 #### Libresse — TIN / Milyen csaj vagy?
 
-- Developed quiz questions and expert-activation requirements for Szily Nóra.
-- Coordinated client and partner agency Akció 360 on campaign timing, creative/app deliverables and paid-media requirements.
-- Worked on product-sample game flow, winner administration and app QA.
-- Identified a usability issue in the permission flow that obscured an expert introduction; the developer confirmed a fix.
+- Developed the quiz questions and expert-activation requirements with expert Szily Nóra.
+- Coordinated the client and partner agency Akció 360 on campaign timing, creative and app deliverables and paid-media requirements.
 
 #### GAP
 
-- Instagram copy and Facebook coupon activity in 2013.
-- Hands-on Facebook advertising for consumer promotions.
-- Experience with campaign budget controls, client communication and accountable remediation when campaign settings required correction.
+- Instagram copy and Facebook coupon activity (2013).
+- Hands-on Facebook advertising for consumer promotions, with campaign budget control and client communication.
 
 #### Whiskas and Snickers / MARS
 
 - Moderation, competition quality, daily content operations and campaign handoffs.
 - Delegated Facebook and Instagram content and advertising tasks to colleagues during account handovers.
-- Worked within a wider MARS portfolio involving Snickers, Whiskas and Pedigree.
+- Worked across the wider MARS portfolio of Snickers, Whiskas and Pedigree.
 
-#### Additional Karmamedia work and project exposure
+#### Additional Karmamedia work
 
-- **Kismama Mentor:** designed user flow from welcome screen to registration/video, leaderboard and voting.
-- **NOÉ Animal Shelter:** authored an early online community strategy (see nonprofit section).
-- **SCA:** brand reporting, multi-channel campaign planning and partner coordination.
-- **Dynamo:** Editorial feedback on expert pet-care content.
-- Additional briefs and proposals included OTP, Praktiker, TENA, McDonald's and data-roaming communications.
+- **NOÉ Animal Shelter:** authored an early online community strategy (see section 5).
 
-### priSMa / Prisma Digital — Founder / Digital Strategist | May 2014–Jun 2015
+### priSMa / Prisma Digital — Founder, Digital Strategist | May 2014–Jun 2015
 
-Founded and built priSMa, one agency within the HGmedia group of companies, working alongside the group's other portfolio companies. Contemporary title: Digital Strategist. Integrated campaign planning and delivery, digital business and product strategy, campaign analytics, client service, creative production, media, developer coordination and reporting. Historical portfolio describes an eight-person team.
+Kitti founded priSMa, the digital and social unit of the HG Media Group agency, and worked as its Digital Strategist with an eight-person team. The unit delivered integrated campaign planning and delivery, digital business and product strategy, campaign analytics, client service, creative production, media, developer coordination and reporting. It also built out the social media division inside the wider agency.
 
 #### SCA brand portfolio — Libero, Libresse, Zewa
 
-- Portfolio work covered annual planning, weekly/monthly/quarterly reporting, paid media, content, application campaigns, email and database acquisition.
-- **Libero:** lead-generation mechanics and subscriber acquisition; earlier work reported efficient media-only cost per subscriber, excluding prizes and app development.
-- **Mamatanoda** and club promotions: programme-related content and audience activation within the broader SCA account.
-- **SCA / Bethesda:** contributed to team planning for multi-brand CSR communications led by Libero and Zewa, including CSR video, brand manager interviews and coordination of resources. Production responsibilities were shared.
-- **SCA tender:** contributed to working presentations and new-business materials.
+- Annual planning, weekly, monthly and quarterly reporting, paid media, content, application campaigns, email and database acquisition.
+- **Libero:** lead-generation mechanics and subscriber acquisition, with an efficient media-only cost per subscriber (excluding prizes and app development).
+- **SCA / Bethesda:** contributed to team planning for multi-brand CSR communications led by Libero and Zewa, including a CSR video, brand manager interviews and resource coordination.
 
 #### MARS brand portfolio — Snickers, Whiskas, Pedigree
 
 - Integrated brand campaigns, social content, reporting, creative concepts, campaign apps and paid communications.
-- Competitor monitoring for Snickers, Whiskas and Pedigree: a Facebook Pages to Watch list covering direct competitors and comparable Hungarian brand pages, with weekly snapshots and an Excel history. Quarterly report examples for Libero, Whiskas and Pedigree were shared with the client.
-- **Snickers Gremlin** and **Whiskas Gombolyag:** campaign work within the portfolio.
-- **Pedigree:** coordinated work on an animal shelter programme.
+- Competitor monitoring for Snickers, Whiskas and Pedigree: a Facebook Pages to Watch list covering direct competitors and comparable Hungarian brand pages, with weekly snapshots and an Excel history. Quarterly reports for Libero, Whiskas and Pedigree went to the client.
+- **Pedigree:** coordinated an animal shelter programme.
 
 #### Hungarian Tourism / Magyar Turizmus Zrt.
 
@@ -118,44 +171,36 @@ Founded and built priSMa, one agency within the HGmedia group of companies, work
 
 #### Bocuse d'Or Hungary
 
-- Contributed to the event-related communications campaign, combining paid and organic content, onsite video and social reporting.
-- Campaign report records **1,089,735 aggregate reach**, follower growth from **2,358 to 5,539** (+3,181) and **50 posts** across the competition and following day.
-- Campaign content included a targeted poster campaign, preparation/behind-the-scenes film, SIRHA-related content and promotion.
+- Part of the event communications team, combining paid and organic content, on-site video and social reporting.
+- The campaign recorded an aggregate reach of **1,089,735**, follower growth from **2,358 to 5,539** (+3,181) and **50 posts** across the competition and the following day.
+- Content included a targeted poster campaign, a behind-the-scenes film, and SIRHA-related content and promotion.
 
 #### TEDxDanubia
 
-- Event-registration performance marketing: conversion measurement, launch, evaluation and optimization.
-- Campaign strategy incorporated Facebook link advertising, registration landing pages, YouTube pre-roll, bloggers and relevant Facebook communities, Instagram and onsite activation.
+- Event-registration performance marketing: conversion measurement, launch, evaluation and optimisation.
+- Campaign strategy combined Facebook link advertising, registration landing pages, YouTube pre-roll, bloggers, relevant Facebook communities, Instagram and on-site activation.
 - Hands-on performance evaluation and remarketing planning.
 
-#### Hamu és Gyémánt / VinCE
+#### Education technology: Videótanár and Tanulizátor
 
-- Digital strategy, lead-generation products, campaign concepts and website-related work for publishing and wine-media audiences.
-- Proposed adapting proven Libero subscriber-acquisition mechanics to VinCE with a tailored lead-generation concept, budget and success criteria.
+- **Videótanár:** evaluated search, display and YouTube advertising against spend, CTR, CPC and video performance, and made optimisation recommendations.
+- **Tanulizátor:** worked on registration conversion measurement, Google Analytics and Tag Manager requirements, and investigated user drop-off.
+- Proposed reporting structures covering active users, visits, demographics, acquisition sources, conversion, user behaviour and executive summaries.
+- Worked at the point where marketing, product and engineering meet.
 
 #### KINCS magazine — digital publishing strategy
 
-- Developed a substantial digital/business strategy draft using website, newsletter and Facebook data.
+- Developed a substantial digital and business strategy for the magazine, built from its website, newsletter and Facebook data.
 - Analysed audience, competitors, content, SEO, email distribution, advertiser products and lead-generation opportunities.
-- Worked on digital revenue and conversion models, leadership presentation, development estimates and online development coordination.
-
-#### Videótanár and Tanulizátor — education technology
-
-- **Videótanár:** evaluated search, display and YouTube advertising against spend, CTR, CPC and video performance; made optimization recommendations.
-- **Tanulizátor:** worked on registration conversion measurement, Google Analytics/Tag Manager requirements and investigation of user drop-off.
-- Proposed reporting structures for active users, visits, demographic and acquisition sources, conversion, user behaviour and executive summaries.
-- Marketing, product and engineering worked on the tracking together.
+- Worked on digital revenue and conversion models, the leadership presentation, development estimates and online development coordination.
 
 #### KAVOSZ
 
-- Website, newsletter and Google Ads-related tasks.
+- Website, newsletter and Google Ads tasks.
 
-#### Additional agency new-business and tender experience
+#### New business and tenders
 
-- **dm:** social media tender, second-round creative and brief coordination.
-- **OMSZI / NKH:** organized kickoff and contributed to coordination of digital and social tender materials.
-- **Origo:** Social tender and new-business outreach.
-- Additional internal work included client-feedback processes, e-commerce measurement, creative/PR coordination, pricing and sales materials.
+- Social and digital tender support for retail and public-sector clients: organising kickoffs, briefs, second-round creative and coordination of tender materials.
 
 #### Cross-agency consumer and enterprise portfolio
 
@@ -165,203 +210,170 @@ The portfolio also includes **Hungarian Telekom, McDonald's, CIB, Fundamenta and
 
 ### TomorrowPeople — Co-founder, Digital Strategist & Growth Consultant | Jun 2015–Jan 2022
 
-Co-founded a Budapest/Barcelona-based freelance marketing and communications collective in parallel with SocialFokus. Kitti focused on technical and growth marketing, strategy, acquisition, measurement, client communication and specialist coordination. Colleagues covered complementary strategy, copywriting, account management and creative work. The collective's services included marketing/communications strategy, action plans, paid social and search, content, email marketing, employer/personal branding, websites and visual identity, crowdfunding, PR and workshops on mission-led strategy, branding and communities.
+Kitti co-founded TomorrowPeople, a Budapest and Barcelona freelance marketing and communications collective, in parallel with SocialFokus. She focused on technical and growth marketing, strategy, acquisition, measurement, client communication and coordinating specialists. Colleagues covered complementary strategy, copywriting, account management and creative work. The collective offered marketing and communications strategy, action plans, paid social and search, content, email marketing, employer and personal branding, websites and visual identity, crowdfunding, PR, and workshops on mission-led strategy, branding and communities.
 
-The work involved technology founders, early-stage product teams, enterprise and education clients, nonprofits and creative/development suppliers.
+Clients included technology founders, early-stage product teams, enterprise and education clients, nonprofits and Bitcoin and blockchain projects. Kitti ran startup communications as an agile cycle: set up experiments, measure, evaluate, adjust. She created and administers TomorrowPeople's LinkedIn company page, and as TomorrowPeople projects created the LinkedIn company pages for Sparklab by NN and Purpose&Play. Public reference: [TomorrowPeople](https://www.facebook.com/tmrwppl/).
 
 ### Dmlab — B2B data science and technology consultancy marketing
 
-- Led rebranding and marketing strategy/project management.
-- Trained/mentored a junior marketer.
-- Led a workshop to set objectives and key results, then tracked progress against those OKRs with a junior marketer.
-- Worked at the intersection of technical positioning, client communication, marketing operations and measurement/ROI reporting.
-- Client discussions addressed communicating technology through content, references, white papers, social channels, campaigns and website work.
-- Related educational marketing engagement: KÜRT Academy Data Science.
+- Led the rebrand and the marketing strategy and project management.
+- Ran a workshop to set objectives and key results, then tracked progress against those OKRs with a junior marketer she trained and mentored.
+- Worked across technical positioning, client communication, marketing operations and measurement and ROI reporting.
+- Shaped how complex data science work is communicated through content, references, white papers, social channels, campaigns and website work.
+- Related education marketing: KÜRT Academy Data Science.
 
 ### KÜRT Academy / Dmlab — integrated course-recruitment marketing
 
-- Designed recruitment funnel from audience reach to website visits, newsletter subscriptions, meetups/open days and ultimately course applications.
-- Assigned responsibilities included strategy, measurement setup and optimization, client contact, agency briefing and accountability.
+- Designed the recruitment funnel from audience reach to website visits, newsletter subscriptions, meetups and open days, and finally course applications.
+- Held responsibility for strategy, measurement setup and optimisation, client contact, agency briefing and accountability.
 - Coordinated a social media agency, web developer, designers, photographers and video production suppliers.
-- Channels covered Facebook, YouTube, LinkedIn, AdWords, PR, professional content, interviews, retargeting, email and on-site conversion optimization.
-- Prepared an autumn campaign analysis of paid social and search by course, covering spend, CTR and conversion, and flagged incomplete event tracking. The analysis mixed event registrations into conversions.
-- Worked on MailMaster integration, copy requirements, tracking codes and analytics specifications.
-- Team model included regular status meetings, standups, cross-partner alignment and allocation of work across strategy, production, project management and email specialists.
-- Event-related activity included academy opening, instructor/alumni events, NET-WORKS and Data Science meetups, workshop-style meetup concepts and a professional open day with **Starschema**.
-- Supported referral and affiliate activity with instructors and alumni, including individualized coupon concepts; team responsibilities were shared.
-- Took on marketing responsibilities during an internal staffing transition. Completed the KÜRT Academy Data Science training in 2016, bringing direct familiarity with the subject matter and learner perspective.
+- Channels: Facebook, YouTube, LinkedIn, AdWords, PR, professional content, interviews, retargeting, email and on-site conversion optimisation.
+- Prepared an autumn campaign analysis of paid social and search by course, covering spend, CTR and conversion.
+- Ran the team model: regular status meetings, standups, cross-partner alignment and allocation of work across strategy, production, project management and email specialists.
+- Event activity: academy opening, instructor and alumni events, NET-WORKS and Data Science meetups, workshop-style meetup concepts and a professional open day with **Starschema**.
+- Stepped in to cover marketing during a staffing transition. Completed the KÜRT Academy Data Science training in 2016, so she knows the subject and the learner's perspective first-hand.
 
 ### Stokkin / Fathom Minds — B2B go-to-market strategy (2018)
 
 - Responsible for B2B go-to-market strategy and marketing action planning.
-- Scope included buyer personas, value propositions, messaging, market and competitor research, market segmentation, acquisition channels, funnel design, resource allocation, timing and post-launch activity.
-- Personally contacted Shopify experts for research and needs validation.
+- Scope: buyer personas, value propositions, messaging, market and competitor research, segmentation, acquisition channels, funnel design, resource allocation, timing and post-launch activity.
+- Contacted Shopify experts directly for research and needs validation.
 
 ### Practify — sales funnel and product marketing strategy
 
-- Proposed discovery of product, market, existing sales funnel and acquisition bottlenecks.
-- Planned user journey, analytics, KPIs, channel priorities, marketing-related product backlog and roadmap.
-- Requested discovery sessions with product owner, sales, client service and UX, plus observation of team meetings.
-- Collaborated with the client to iterate the strategy document.
-- Relevant experience: marketing–sales–product collaboration, cross-functional discovery, funnel design and conversion optimization.
+- Planned discovery across product, market, the existing sales funnel and acquisition bottlenecks.
+- Mapped user journey, analytics, KPIs, channel priorities, and a marketing-related product backlog and roadmap.
+- Worked with the product owner, sales, client service and UX through discovery sessions and observation of team meetings, and iterated the strategy document with the client.
+- Strengths shown: marketing, sales and product collaboration, cross-functional discovery, funnel design and conversion optimisation.
 
-### LifeT!LT Food — e-commerce, lifecycle and conversion optimization
+### LifeT!LT Food — e-commerce, lifecycle and conversion optimisation
 
-- Organized strategic planning around business objectives.
-- Tested website and ordering journey, identified registration friction and proposed upsell opportunities in confirmation communications.
-- Planned behaviour-based segmentation with Mixpanel, revenue/order information and order-expiry data.
+- Organised strategic planning around business objectives.
+- Tested the website and ordering journey, found registration friction and proposed upsell opportunities in confirmation communications.
+- Planned behaviour-based segmentation with Mixpanel, revenue and order information and order-expiry data.
 - Worked on Google Analytics e-commerce measurement, Mouseflow requirements, Mailchimp, email campaigns, promotions and creative operations.
 
 ### Smartlet — integrated customer acquisition
 
 - Designed a multi-touch campaign concept linking PR, search ads, Facebook and retargeting.
-- Planned participant selection, interviews, photography, profile/creative editing, press activity, acquisition channels, user journey, cost modelling and acquisition KPIs.
+- Planned participant selection, interviews, photography, profile and creative editing, press activity, acquisition channels, user journey, cost modelling and acquisition KPIs.
 
 ### Beachegg — IoT product launch, international PR and crowdfunding preparation (2016)
 
-Consumer and business-facing IoT product communications. Publicly listed as Beachegg growth hacker.
+Consumer and business IoT product communications. Kitti was listed publicly as Beachegg's growth hacker at Startup Safary Budapest 2016.
 
 - Worked with the team on a staged product launch and crowdfunding plan: audience research, message and creative testing, community building, press contacts, landing page, email database, retargeting, press kit, launch event, conference representation, campaign page, campaign video, rewards, referral activity, analytics and follow-up.
-- Personally authored an English **Pioneers** pitch, including problem framing, live product demo narrative, accessible technical explanation and signup call to action.
-- Prepared Hungarian press materials describing product use cases and technical features in consumer and business language.
-- Personally invited a HVG journalist to the product announcement event and coordinated media outreach.
-- Attended/represented Beachegg at **CeBIT in Hannover, Germany**, applied to **Pioneers 500** during the CeBIT period and was accepted by the organizer.
-- Represented and pitched Beachegg at **Pioneers in Vienna, Austria**.
-- Ongoing communications scope covered press inquiries, interviews, Facebook, Instagram, Twitter, product-development content, web news and inbound interest.
-- Worked with a team on international press coordination, including Reuters filming.
-- Quoted in The Straits Times coverage. Listed as Beachegg growth hacker in the Startup Safary Budapest 2016 event profile.
+- Wrote the English **Pioneers** pitch: problem framing, live product demo narrative, accessible technical explanation and signup call to action.
+- Prepared Hungarian press materials explaining use cases and technical features in consumer and business language.
+- Invited an HVG journalist to the product announcement event and coordinated media outreach.
+- Represented Beachegg at **CeBIT in Hannover**, applied to **Pioneers 500** during CeBIT and was accepted by the organiser.
+- Represented and pitched Beachegg at **Pioneers in Vienna**.
+- Worked with the team on international press coordination, including Reuters filming.
+- Quoted in The Straits Times coverage of Beachegg.
 
 Public references: [Startup Safary Budapest profile](https://startupsafarybudapest2016a.sched.com/kittiborissza), [The Straits Times — Beachegg coverage](https://www.straitstimes.com/world/europe/beachegg-the-new-tech-to-bamboozle-beach-bandits).
 
 ### Servo Movement — electric mobility technology marketing and partner outreach
 
-- Worked on technology product communications and press materials for a movement supporting adoption of light electric vehicles.
-- Edited messaging for **Servo PowerShare**, vehicle products and the **OBU KIT** developer ecosystem; separated product roles and simplified technical jargon for broader audiences.
-- Contributed to press-release content and one-pager circulation, explaining problems, use cases, technical benefits and business context.
-- Worked on target-audience/message mapping, marketing roadmap, press kit and website/analytics requirements. Technical SEO, email implementation and site-building were assigned to the specialist vendor **FPS**; Kitti's role was marketing briefing and coordination.
-- Participated in **Pioneers Vienna** preparation, pitch work and conference outreach.
-- Requested a meeting with **Share & Charge** at Pioneers and followed up after the meeting by introducing the contact to Servo's business partnerships lead. Event-linked business development support.
-- The project also appears in **V4 Innovations Israel** programme materials.
+- Handled technology product communications and press materials for a movement promoting light electric vehicles.
+- Sharpened the messaging for **Servo PowerShare**, vehicle products and the **OBU KIT** developer ecosystem: clarified product roles and turned technical jargon into plain language.
+- Built target-audience and message mapping, a marketing roadmap, a press kit and website and analytics requirements, briefing and coordinating the specialist vendor **FPS** for technical SEO, email and site building.
+- Prepared for and pitched at **Pioneers Vienna**, with conference outreach.
+- Requested a meeting with **Share & Charge** at Pioneers and followed up by introducing the contact to Servo's business partnerships lead: event-linked business development in practice.
+- The project also featured in **V4 Innovations Israel** programme materials.
+- Created and administers Servo Movement's LinkedIn company page.
 
 ### AgroNinja — agricultural technology, international PR and market communications (2018)
 
-- Coordinated multilingual agricultural trade-press research and outreach, press copy, localization and follow-up.
-- Worked with German-language agricultural media targeting **Germany, Austria and Switzerland (DACH)**.
-- Planned Spanish- and Portuguese-language press work.
-- Coordinated outreach timing around **EuroTier**, Hannover, Germany.
-- Outreach to **150+ resellers** and approximately **3,000 pre-registrations**.
+- Coordinated multilingual agricultural trade-press research and outreach, press copy, localisation and follow-up.
+- Worked with German-language agricultural media across **Germany, Austria and Switzerland (DACH)**.
+- Timed outreach around **EuroTier** in Hannover.
+- Communications supported outreach to **150+ resellers** and approximately **3,000 pre-registrations**.
 
 ### Liber8 Technology / Tago arc — crowdfunding and investor communications
 
-- Worked on investor/crowdfunding communication and video briefing for the technology product.
+- Worked on investor and crowdfunding communication and video briefing for the technology product.
 - Framed the product proposition, technical story, market validation, customer feedback, market potential and scalability for an investor-facing campaign.
 - The Indiegogo campaign raised **USD 104,000 against a USD 40,000 goal**, or **2.6× the target**.
 
-### Confee — technology/startup marketing (2021)
+### Confee — technology and startup marketing (2021)
 
-- Client engagement and hands-on LinkedIn Ads.
-- Worked in a marketing environment built around HubSpot.
-- Experience connects paid acquisition with lead-management and CRM thinking.
+- Hands-on LinkedIn Ads for Confee, a technology and startup client, in a marketing environment built around HubSpot. Created and administers Confee's LinkedIn company page.
+- Connected paid acquisition with lead management and CRM thinking.
+- Also ran LinkedIn advertising for a coaching business.
 
-### Karafiáth coaching business
+### Wasabi Wallet — Bitcoin wallet communications
 
-- Hands-on LinkedIn advertising for a coaching client.
-
-### Wasabi Wallet — cryptocurrency technology communications
-
-- Campaign work within the TomorrowPeople period.
+- Bitcoin-first cryptocurrency communications: campaign work for Wasabi Wallet, a Bitcoin wallet, within the TomorrowPeople period.
 
 ### Drone IQ and SaveSarah — startup representation
 
-- Represented Drone IQ and SaveSarah at **DLD Tel Aviv, Israel**, with startup communications, event presence and business-contact follow-up.
+- Represented Drone IQ and SaveSarah at **DLD Tel Aviv, Israel**: startup communications, event presence and business-contact follow-up.
 
 ### NN Insurance — enterprise workshop and sales-network community
 
-- Proposed a workshop involving central staff and sales-network representatives, including a group analytics/community tool concept.
-- Client accepted the cooperation proposal; the NN community-building workshop followed.
-- Experience includes enterprise workshop design, stakeholder participation and sales-community activation.
+- Proposed a workshop bringing central staff and sales-network representatives together, including a group analytics and community tool concept. The client accepted the proposal and the NN community-building workshop followed.
+- Strengths shown: enterprise workshop design, stakeholder participation and sales-community activation.
 
 ### Further startup, media and innovation projects
 
-- **Mood Glasses:** crowdfunding preparation.
-- **Ulockme:** early-stage project.
-- **Menara:** startup project.
-- **Zenda:** project.
-- **Synqom:** project.
-- **Parázs a szívnek:** film communications project.
-- **Startup Live:** event promotion; approximately twice the attendance of a Vienna comparison event.
-- **HRENKO:** professional branding/marketing presentation activity, with a public organizer reference: [Digital branding — HRENKO](https://www.hrenko.hu/blog/ne-legy-egy-a-milliobol-digital-branding-a-kastely-falai-kozott).
-- **Startup Weekend, SDI Innovations, Google Launchpad:** startup mentoring, competition and programme involvement.
-- **Artemisszió:** nonprofit fundraising and technology adoption work, detailed separately below.
-
-Public collective reference: [TomorrowPeople](https://www.facebook.com/tmrwppl/).
+- **HRENKO:** presented on digital branding at a professional event: [Digital branding — HRENKO](https://www.hrenko.hu/blog/ne-legy-egy-a-milliobol-digital-branding-a-kastely-falai-kozott).
+- **Startup Weekend, SDI Innovations, Google Launchpad:** startup mentoring and programme involvement.
+- **Artemisszió:** nonprofit fundraising and technology adoption work, detailed in section 5.
 
 ## 3. Entrepreneurship, social impact and international community programmes
 
-### SocialFokus — Co-founder and programme/community facilitator | from 2015
+Kitti's hosting and community work spans social-enterprise incubation, a pop-up coliving community, travelling remote-work communities and a climate app built with NGO partners across eight countries.
 
-Co-founded SocialFokus in parallel with TomorrowPeople, with a focus on social-enterprise incubation and entrepreneurial education for nonprofits. The initiative was conceived as a social enterprise supporting other social enterprises. Professional history includes programme design, community facilitation, stakeholder outreach, workshops, retreats and participatory leadership.
+### SocialFokus — Co-founder | 2015–2019
 
-- **InnoCamp (2015), Budapest:** social-business incubation programme with 20+ participants. Speaker coordination, including MagNet, and programme-design collaboration.
-- **High-school entrepreneurship programme:** contributed to entrepreneurial education for younger participants.
-- **Social & Sustainable Entrepreneurship Salon (2016):** outreach and design for a proposed six-part discussion series about conditions for impact investment in Hungary. Intended audience included finance professionals and social innovators. Invitations included contacts from NESsT, CivilSupport, MagNet, Impact Hub, Ashoka and !gen.
-- **Coaching for Change:** involvement in SocialFokus and its conscious enterprise programmes.
-- **Art of Hosting:** training in Bulgaria and participation in two Hungarian local events; participatory leadership and facilitation methods informed later programme design.
-- **SocialFokus media outreach (2016):** communications work.
-- **CivilTech (2017):** nonprofit technology eligibility, paperwork and direct coordination with NIOK on Google Grants.
-- **!gen:** attended a social-enterprise founding course.
+Kitti co-founded SocialFokus, a social-innovation community, in parallel with TomorrowPeople. It was a social enterprise supporting other social enterprises, with incubation and entrepreneurial education for nonprofits. She co-hosted every SocialFokus project with the team, and her policy was to pull someone in on all of them. Her work covered programme design, community facilitation, stakeholder outreach, workshops, retreats and participatory leadership.
 
-### SummerOffice — Co-creator, pop-up coliving and community programme
+- **InnoCamp (2015), Budapest:** a social-impact bootcamp and incubation programme. Kitti co-designed the programme with the team and coordinated speakers, including MagNet.
+- **Engame Academy:** high-school sessions on entrepreneurship for younger participants.
+- **Social & Sustainable Entrepreneurship Salon (2016):** concept and stakeholder outreach for a discussion series on the conditions for impact investment in Hungary, aimed at finance professionals and social innovators, with invitations to contacts at NESsT, CivilSupport, MagNet, Impact Hub, Ashoka and !gen.
+- **Art of Hosting "Reclaim the Collective" (19–22 Jan 2017), Biofalu:** part of the local organising team. Her Art of Hosting training in Bulgaria shaped her facilitation and participatory-leadership practice.
+- **Communications:** SocialFokus media outreach (2016) and nonprofit technology support, including Google for Nonprofits and Ad Grants coordination with NIOK (CivilTech, 2017).
 
-- Co-created a three-month rural Hungarian pop-up coliving community for international remote workers.
-- Brought together **100+ participants from five continents**.
-- Coordinated kickoff communications, programme/community facilitation, coworking, workshops and retreats.
-- Supported participatory leadership and self-organization rather than directing every participant activity.
-- A participant-led retreat for approximately **20 international participatory-leadership practitioners** emerged from the community.
+### SummerOffice — Co-creator, pop-up coliving and community programme | Jun–Sep 2017
+
+- Co-created, with the SocialFokus team, a three-month pop-up coliving community in rural Hungary (Kővágóörs, Káli Medence) for international remote workers. It brought together about **100 people from five continents**.
+- Handled kickoff communications, programme and community facilitation, coworking, workshops and retreats.
+- Practised participatory leadership: creating the conditions for participants to self-organise. A participant-led retreat for approximately **20 international participatory-leadership practitioners** grew out of the community.
 
 ### Women on the Mountain — remote-working women's retreat
 
-- Month-long retreat for remote-working women.
+- A month-long retreat for remote-working women, part of Kitti's community-building and hosting work.
 
-### Hacker Paradise — Community / Trip Facilitator | May 2019–Mar 2020
+### Hacker Paradise — Community Facilitator | May 2019–Mar 2020
 
-Hosted and facilitated international remote-working communities across four continents. Work included participant onboarding, local orientation, coworking and community logistics, accommodation coordination, workshops, meetups, events, participant relations and local operational budgets.
+Kitti facilitated a travelling community of remote workers across four continents. She handled participant arrivals, local orientation and city onboarding, coworking and community logistics, accommodation coordination, weekly goal-setting and skill-sharing sessions, workshops, meetups, events, participant relations and local operational budgets.
 
-Locations:
-
-- Seoul, South Korea
-- Sicily, Italy
-- Cape Town, South Africa
-- Marrakesh, Morocco
-- Medellín, Colombia
-- Bansko, Bulgaria
-- Belgrade, Serbia
-- Budapest, Hungary
-
-Hybrid event and ambassador-programme launch in Belgrade.
+- Hosted roughly **20 TED Circles** across the group's cities.
+- Led design and facilitation of a week-long hybrid team retreat in Belgrade, including a hybrid event and ambassador-programme launch.
+- Locations: Seoul, Sicily, Lisbon, Marrakesh, Cape Town, Medellín, Bansko and Budapest.
+- Helped the Medellín group get home as borders closed in March 2020, and scheduled an online TED Circle for April 2020.
+- Separately, hosted TED Circles at Selina, Playa del Carmen (four sessions, Feb–Mar 2021).
 
 ### Climate Game On — Co-founder & Product Owner | Jan 2018–May 2021
 
-An international climate education and behaviour-change technology project connected to an EU-funded campaign.
+An international climate education and behaviour-change app, connected to an EU-funded campaign and built with eight NGO partners in eight countries: Bulgaria, Czechia, Germany, Hungary, Latvia, Lithuania, Romania and Slovakia. The Hungarian news agency MTI named Kitti as the app's project manager in its June 2021 coverage.
 
 #### Venture development and product ownership
 
-- Originated as **Plan@**, a concept for using climate data in a game about everyday choices. Brought a data specialist into the team and developed the pitch.
-- Won **Startup Live Pannonia**, Eisenstadt, Austria, in November 2018.
-- Iterated the concept with a co-founder through **My Impact.earth** to the Climate Game mobile app.
-- Hired and managed a team of three to six, with product, data, design and development responsibilities distributed across the team.
+- Started as **Plan@**, a concept for using climate data in a game about everyday choices. Kitti researched programmes and competitions, brought a data specialist into the team and developed the pitch.
+- Plan@ won **Startup Live Pannonia** in Eisenstadt, Austria, in November 2018.
+- Iterated the concept with a co-founder through **My Impact.earth** to the Climate Game mobile app: a changing island where the air clears and endangered species, one per NGO partner, appear.
+- Hired and managed a team of three to six across product, data, design and development, and the marketing agency.
 - Led product development through the first iOS release in April 2021 and worked with local NGO partners on the multilingual rollout.
-- The app recorded **3,000+ downloads**. Used Firebase, UTM-tagged campaign links and agency install reports.
-- The eight-country rollout comprised Bulgaria, Czechia, Germany, Hungary, Latvia, Lithuania, Romania and Slovakia.
+- The app passed **3,000+ downloads**, with Firebase, UTM-tagged campaign links and agency install reports used to track acquisition.
 
-#### Campaign strategy and creative production
+#### Campaign strategy and creative direction
 
-- Led campaign strategy, creative concepts and visual direction; kept strategic decisions in-house.
-- The agency **PersonaR** handled the wider social campaign and day-to-day production, multilingual adaptation and channel-specific assets.
+- Led campaign strategy and creative concepts, keeping strategic decisions in-house. The agency **PersonaR** handled day-to-day production, multilingual adaptation and channel-specific assets.
 - Created **#ClimateGameOn**, led production of two campaign videos and facilitated three workshops for young ambassadors.
-- Designed a distributed carbon-footprint quiz video: selected the questions, wrote the brief, created reference footage, filmed herself testing the hand-raise format and enabled creators across eight countries to film their contributions locally using localized instructions.
-- Wider campaign outcomes: **22.48 million hashtag reach** and **3 million+ video views** across project channels.
-- The related **DEAR** programme framework included youth-engagement objectives.
+- Conceived a distributed carbon-footprint quiz video: chose the questions, wrote the brief, prototyped the hand-raise format on camera and equipped creators in eight countries to film their parts locally with translated instructions.
+- Campaign results across the project's channels: **22.48 million hashtag reach** and **3 million+ video views**.
 
 Public references:
 
@@ -374,252 +386,266 @@ Public references:
 
 ## 4. Developer education and technology ecosystems
 
-Her cryptocurrency communications started with Bitcoin, through campaign work for Wasabi Wallet, a Bitcoin wallet, with TomorrowPeople. The Tezos roles below came later.
+Bitcoin comes first in Kitti's work, from builder communities today to the communications she has led for Bitcoin and blockchain projects. This section covers her developer-education and ecosystem roles.
 
 ### TZ Connect / Tezos — Adoption & Community Lead | Nov 2021–Mar 2023 | Berlin and international programmes
 
-Supported developer adoption and ecosystem growth through hackathons, education, incubation, community programmes and events. Worked at the intersection of engineers, developer audiences, event partners, mentors, judges and ecosystem stakeholders.
+Kitti drove developer adoption and ecosystem growth through hackathons, education, incubation, community programmes and events, working at the meeting point of engineers, developer audiences, event partners, mentors, judges and ecosystem stakeholders. Kitti ran 8 hackathons: 7 online and the EasyA × Tezos hackathon in London. TZ Connect delivered a portfolio of developer education programmes and hackathons with partners including Encode Club and Gitcoin.
 
-- Programme concepts, briefs, promotion, participant screening and onboarding, challenge design coordination, technical participant resources, mentorship, judging, prizes, follow-up and CRM workflows.
-- Portfolio of **seven hackathons, 24 tracks, 53 winners and approximately 3,000 participants**
-- Created the Tezos Discord and grew it from zero to approximately **1,500 members**.
+- Programme concepts, briefs and promotion, participant screening and onboarding, challenge design with the technical team, technical participant resources, mentorship, judging, prizes, follow-up and CRM workflows.
+- Built and moderated the Tezos hackathon Discord community.
 - Coached approximately **30–40 participants** on research, positioning and pitching.
-- Experience with grants, education and incubation including Gitcoin-related programmes and Web3Grad proposal/pitch work.
-- Worked on programme-budget and vendor coordination, including external event suppliers, subcontractors and prizes.
+- Worked on grants, education and incubation programmes, including Gitcoin-related initiatives.
+- Coordinated programme budgets and vendors: external event suppliers, subcontractors and prizes.
+- Led the 2022 WAC Gitcoin hackathon from the TZ Connect side (see We Are Museums below).
 
 #### EasyA × Tezos hackathon — London, United Kingdom | 26–27 Nov 2022
 
-- 36-hour hackathon with **260 attendees**.
-- EasyA managed local promotion and logistics; Kitti led the Tezos-side delivery from Berlin.
-- Coordinated engineers on challenges and technical materials, participant screening/onboarding, mentors, judges, team travel and prizes.
-- Tracked teams and follow-up in Airtable.
-- Example of cross-organization production, technical programme delivery and post-event relationship management.
+- A 260-person, 36-hour hackathon produced with EasyA, who led local promotion and logistics. Kitti led the Tezos side end to end from Berlin and was the point of contact between EasyA and Tezos.
+- Developed challenges and participant materials with the technical team, screened and onboarded participants, coordinated mentors and judges, arranged team travel and prizes, and helped screen submissions.
+- Tracked teams and follow-up in Airtable, so every participant had a next step after the event.
+- A showcase of cross-organisation production, technical programme delivery and post-event relationship management.
 
-#### Other named Tezos ecosystem initiatives and public activities
+#### Other Tezos ecosystem initiatives and public activities
 
-- **H.E.R. DAO / HerDAO**, Lisbon: hackathon and ecosystem programme.
-- **Encode × Tezos:** hackathon launch communications and video.
-- **Gitcoin × Tezos:** live audio/community activity, alongside grant-related ecosystem work.
-- **Web3Grad:** grant application and pitch project.
-- **despace.berlin**, Berlin: workshops, exhibitions, arts/technology and hackathon programming (2022).
-- **Tezos Foundation** and **GFA:** stakeholder and partner meetings.
-- Tezos/TZ Connect interview and public ecosystem communications.
+- **H.E.R. DAO / HerDAO**, Lisbon: hackathon and ecosystem initiative.
+- **despace.berlin**, Berlin: workshops, exhibitions, arts and technology programming and hackathon sessions, including the BUIDL workshop (2022).
 
 #### Conference and field presence
 
-- **Web Summit**, Lisbon, Portugal — represented Tezos/TZ Connect.
-- **ETH Paris**, Paris, France — represented Tezos/TZ Connect.
-- **Paris Blockchain Week**, Paris, France — represented Tezos/TZ Connect.
-- **WeAreDevelopers**, Berlin, Germany — stand representation in 2022.
+- **Web Summit**, Lisbon, Portugal: represented Tezos / TZ Connect.
+- **ETH Paris**, Paris, France: represented Tezos / TZ Connect.
+- **Paris Blockchain Week**, Paris, France: represented Tezos / TZ Connect.
+- **WeAreDevelopers**, Berlin, Germany: Tezos stand representation (2022).
 - Developer and ecosystem partner contact capture, outreach and post-event follow-up were part of the role.
-- **Berlin Blockchain Week** and **Non Fungible Conference**, Lisbon — attended.
+- Also attended **Berlin Blockchain Week** and the **Non Fungible Conference**, Lisbon.
 
-### Circles Coop / Circles Entropy — Marketing & Community Manager | Mar–Sep 2023
+### Circles Entropy — Marketing & Community Manager (GTM CMO) | Mar–Sep 2023
 
-- Marketing and community operations for a cryptocurrency technology project.
-- Business-facing messaging, social content, pitch materials and partner communication.
-- Represented the project at **Prague Blockchain Week**, Czechia; event relations and CRM follow-ups.
+- Led go-to-market marketing and community for a zero-knowledge technology project, explaining complex technology to business audiences.
+- Developed positioning and messaging; worked on the pitch deck, website, social content and partner communication; coordinated partnerships and events with developer relations.
+- Represented Entropy at **Prague Blockchain Week**: sourced leads, logged them in the CRM and followed up.
+- Public introduction, "Introducing Circles Entropy", Berlin, 13 Sep 2023.
 
-### We Are Museums — WAC Fellowship | 2023–2024
+### Circles Coop — marketing supervisor and mentor | 2021
 
-- Coaching and facilitation for a technology education programme serving cultural organizations and practitioners.
-- Delivered coaching and facilitation in 2023; designed live sessions with peer discussion and breakouts in 2024.
-- Primarily online workshops, with some webinar-format sessions.
-- Three WAC seasons, including two with **WAC Factory**; approximately eight to ten teams per Factory season.
-- Experience in technical-topic learning design, small-group discussion, community calls, peer learning, project coaching and translating technology for nontechnical audiences.
+- Through TomorrowPeople, supervised and mentored the marketer of a blockchain-based basic income project on social media, analytics, paid ads and funnels, including a Meta campaign.
+- The Coop's final report credits Kitti by name for her social media and management expertise.
+
+### We Are Museums — WAC Call Host & Workshop Facilitator | 2022–2024
+
+Helping museums learn blockchain by building with it, across three seasons of calls, a hackathon and two WAC Factory cohorts. Kitti hosted and facilitated WAC across three seasons and helped create and run WAC Factory with the We Are Museums team.
+
+- **2022, season 1:** hosted WAC calls and led the follow-on Gitcoin hackathon from the TZ Connect side.
+- **2023, season 2:** facilitated fellowship calls, helped develop and run the first WAC Factory cohort, and coached museum teams working with technical partners, including the Belvedere Museum team.
+- **2024, season 3:** designed and facilitated live sessions with peer discussion, breakouts and workshop exercises; helped run the second Factory cohort.
+- Museum teams developed projects with technical partners across the two Factory cohorts.
+- Strengths shown: technical-topic learning design, small-group discussion, community calls, peer learning, project coaching and translating technology for non-technical audiences.
 
 ## 5. Nonprofit communications, fundraising and technology adoption
 
+Campaigns for causes are the work Kitti most wants to do. She has run communications, paid social and fundraising campaigns for organisations she believes in.
+
 ### Greenpeace Hungary — Tiszta Adriát | Aug–Sep 2015
 
-- External freelance marketing supplier for the petition campaign.
-- Delivered paid Facebook petition promotion, optimized existing AdWords activity after securing access through MCC and coordinated with communications/digital staff.
-- Prepared English campaign reporting and participated in client review.
-- Campaign reporting recorded **1,002 Facebook signatures** during her period, within a wider campaign milestone of **10,000 signatures**.
+- Freelance marketing supplier for the Tiszta Adriát petition campaign.
+- Ran paid Facebook petition promotion, optimised the existing AdWords activity after securing access through MCC, and coordinated with Greenpeace's communications and digital staff.
+- Prepared English campaign reporting and took part in client review.
+- Her promotion period recorded **1,002 Facebook signatures**, within a wider campaign that reached the client's milestone of **10,000 signatures**. Greenpeace Hungary lists the 2016 Adriatic outcome among its successes ([Greenpeace Hungary — our story and successes](https://www.greenpeace.org/hungary/rolunk/tortenetunk-es-sikereink/)).
 
 ### Greenpeace Hungary — 1% tax-designation campaign | May 2016
 
-- Paid Facebook campaign optimization, creative and audience coordination, and English-language reporting.
+- Paid Facebook campaign optimisation, creative and audience coordination, and English-language reporting.
 - The campaign recorded **143,307 reach, 926,303 impressions and 9,980 clicks**.
 
 ### Artemisszió — fundraising, communications and digital adoption | 2015–2016
 
 - Live Indiegogo promotion, visitor retargeting, donate-button work and a staff training screencast.
-- Bilingual content and distribution advice, Facebook event/advertising work, Mailchimp campaigns and donor-list uploads.
-- Worked on approved/published 1% tax-designation campaign copy.
-- **Mira:** user-journey and CTA feedback.
-- **EnGame:** proposal for packaging intercultural training as a service.
-- **CivilTech / Google for Nonprofits / Google Ad Grants:** supported nonprofit registration, administrative access, website/landing-page troubleshooting and attempted grant activation.
+- Bilingual content and distribution advice, Facebook event and advertising work, Mailchimp campaigns and donor-list uploads.
+- Contributed to the published 1% tax-designation campaign copy.
+- **Google for Nonprofits / Ad Grants:** supported nonprofit registration, administrative access and landing-page troubleshooting.
+- Volunteer in Artemisszió's migrant integration programme.
 
 ### Tilos Rádió — Facebook 1% fundraising campaign | May 2014
 
-- Board-aligned campaign ownership, mobilizing members for creative contributions, donation copy, ad testing, audience/creative adjustments and final reporting.
+- Owned the campaign alongside the board: mobilised members for creative contributions, wrote donation copy, tested ads, adjusted audiences and creative, and delivered the final report.
 - The campaign recorded **2,546 clicks and 328,859 impressions**.
-- Invited to the later **Ad Grants working group** (2017).
+- Invited in 2017 to the radio's Ad Grants working group.
 
 ### Tilos Rádió — 7teritő | live Monday morning show
 
-- Hosted 7teritő, the Monday morning show, live on Tilos Rádió, a Budapest community radio station, for 2.5 years.
-- Live radio show host and presenter.
+- Hosted 7teritő, the Monday morning show, live on Tilos Rádió, a Budapest community radio station, for about 2.5 years and 100+ live shows.
+- Live broadcast hosting: preparing and presenting a weekly show, guiding conversation in real time and connecting with a community audience.
 
 ### NOÉ Állatotthon / NOÉ Animal Shelter | 2009–2010
 
-- Personally authored early online community strategy as part of the Karmamedia/Insomnia team.
-- Concept covered Facebook, blog, social sharing, volunteers, prospective adopters, sponsor visibility, 1% tax-designation and virtual adoption pathways.
-- The shelter's Facebook page reached **8,777 likes, with weekly growth of 1,773**.
-- Also coordinated the 2014 Pedigree animal shelter programme.
+- Authored an early online community strategy for the shelter, as part of the Karmamedia and Insomnia team.
+- The concept covered Facebook, blog, social sharing, volunteers, prospective adopters, sponsor visibility, 1% tax designation and virtual adoption pathways.
+- The shelter's Facebook page reached 8,777 likes, with weekly growth of 1,773.
 
 ### DemNet — fundraising academy adaptation | 2015
 
-- Delivered digital marketing training additions for an adapted fundraising academy, including marketing presentation material.
+- Contributed digital marketing training material, including presentation content, to an adapted fundraising academy.
 
 ## 6. Current independent hosting, programme design and AI work
 
 ### Independent host, programme designer and facilitator | from 2023
 
-Programme and event design, workshop facilitation, expert moderation, technology communication and community development across independent assignments, including WAC, Data Science Klub, Data Café and Compass AI & Tech Summit.
+Programme and event design, workshop facilitation, expert moderation, technology communication and community development across independent assignments, including POW Lab, WAC, Data Science Klub, Data Café and the Compass AI & Tech Summit.
 
-### Data Science Klub | 12 February 2025–present
+### POW Lab Builder Calls (Bitvocation) — Lead Facilitator | Oct–Dec 2026
 
-- Hosts monthly online expert webinars for a Hungarian data science community, from 12 February 2025.
-- Speaker and participant coordination, session preparation, live moderation, Q&A and programme delivery.
-- Observed limits of passive learning and long Q&A formats; developed Data Café as an active-learning complement.
+- Shaped the call format for peer calls that help early-stage Bitcoin builders make progress, stay accountable and support each other.
+- Introduced a simple goal–commitment–help framework and helped builders prepare clear project pitches for the Jobtober showcase.
+- Builders presented their projects in a recorded Jobtober showcase. Bitvocation's October recap describes the monthly Builder Calls as "hosted by Kitti".
+- Public references: [Builder Call replay (Bitvocation on YouTube)](https://www.youtube.com/watch?v=jZFVVxWSq8g), [Inside the POW Lab](https://blog.bitvocation.com/p/pow-lab-bitcoin-builder-community), [POW Lab October Recap](https://blog.bitvocation.com/p/pow-lab-october-recap-less-waiting).
 
-### Data Café / Data Café LIVE | 2026
+### Compass AI & Tech Summit — Host of the Data Stage | Budapest, Hungary | 1–2 Oct 2026
 
-- Created and developed a participatory discussion format for data professionals and technically curious audiences.
-- Designed online workshops and in-person editions with participant-generated topics, asynchronous suggestions/voting, breakout/small-table discussions and check-in/check-out.
-- Ran an online pilot in October 2026 and an in-person Budapest edition on 25 November with approximately **50 attendees**.
-- Iterated format after delivery, removing in-room voting and shifting topic selection before sessions to protect discussion time.
-- The project combines community design, event operations, facilitation, feedback-driven iteration and reusable session structures.
-
-### Compass AI & Tech Summit | Budapest, Hungary | 1–2 Oct 2026
-
-- English-language MC and host of the Data Stage, one of the larger stages at the conference.
+- English-language MC and host of the Data Stage at a two-day AI and tech conference of around 1,300 attendees, credited as Community & Program Strategist.
+- Wrote the speaker introductions and briefed speakers so that each went on stage knowing exactly what to do and say.
 - Speaker preparation, introductions, transitions and on-stage moderation for a technical audience.
-- The conference had approximately **1,300** attendees.
 
-### AI-assisted marketing and operations
+### Data Science Klub — Facilitator | February 2025–present
 
-- Uses AI for research, turning notes into briefs, producing and refining copy variants, prototyping interactive materials and reviewing outputs with human editorial oversight.
-- Applies existing skills in task decomposition, specialist briefing, quality control, coordination and delivery to AI-assisted production.
-- Public example: [The Patient Funnel](https://kittiborissza.github.io/the-patient-funnel/) — interactive marketing proposal with a paid-social test planner and budget scenarios.
-- Hands-on AI-assisted work, with human editorial oversight.
+- Facilitates the monthly online expert talks for a Hungarian data science community led by Tomi Mester, who invites the speakers. 19 expert-talk sessions facilitated since February 2025.
+- Helps shape the programme and coordinates with speakers before each session; runs the Zoom session, introduces the guest, moderates the chat and live Q&A.
+- Saw the limits of passive learning and long Q&A formats, and created Data Café as an active-learning complement.
+
+### Data Café / Data Café LIVE — Initiator & Host | 2026
+
+- Created and designed a participatory discussion format in which data professionals and technically curious people learn from each other instead of listening to one speaker. Data Science Klub hosts the community.
+- Format: participant-generated topics, advance suggestions and voting, small-table discussions, and check-in and check-out.
+- Ran an online pilot in October 2026 with about 18 people, followed by an in-person Budapest edition on 25 November with approximately **50 attendees**. Participants said they felt they were both learning and contributing.
+- Improved the format after delivery, moving topic voting ahead of the session to protect discussion time.
+- Next: an online edition in December 2026 and a longer in-person session in January 2027.
+- Combines community design, event operations, facilitation, feedback-driven iteration and reusable session structures.
+
+### AI-augmented marketing and operations
+
+- Works AI-native across the whole workflow: research, turning notes into briefs, producing and refining copy and content variants, reporting, prototyping interactive materials and workflow automation, with human editorial review on every output.
+- This lets one person cover content volume, reporting and production support that a small team would normally split between several roles, and deliver fast.
+- Applies 15+ years of task decomposition, specialist briefing, quality control and coordination to AI-assisted production.
+- Has built lead-management, email, funnel and automation workflows in startup engagements, including with budget-friendly tools.
+- Public example: [The Patient Funnel](https://kittiborissza.github.io/the-patient-funnel/), an interactive marketing proposal with a paid-social test planner and budget scenarios.
+- Developing interest in AI safety, and currently learning her way into the field.
 
 ## 7. Additional talks, facilitation, events and professional activities
 
-| Event / programme | Location | Role or relationship |
+A consolidated view of the events and programmes Kitti has produced, hosted, facilitated, represented or been part of.
+
+| Event / programme | Location | Role |
 |---|---|---|
 | Human Telex events and festivals | Hungary | Event production support and promotional logistics, 2007–08 |
-| DigitalFestival | Hungary | 2009 talk on Facebook and political campaigns |
-| 7teritő, Monday morning show, Tilos Rádió | Budapest, Hungary | Hosted the live broadcast for 2.5 years. |
-| Financial communications conference | Hungary | 2010 appearance |
-| Bocuse d'Or Hungary / SIRHA-related communications | Hungary | Event marketing, social and content team activity |
+| 7teritő, Monday morning show, Tilos Rádió | Budapest, Hungary | Live radio host for about 2.5 years, 100+ shows |
+| Bocuse d'Or Hungary / SIRHA-related communications | Hungary | Event marketing, social and content team |
 | TEDxDanubia | Budapest, Hungary | Registration campaign marketing and conversion work |
-| TEDxDanubia Conversations | Budapest, Hungary | Hosted/facilitated discussion tables, including 2018; 10+ sessions with small groups of 8–20 |
-| InnoCamp | Budapest, Hungary | Social enterprise incubation, programme collaboration and speaker coordination, 2015 |
+| TEDxDanubia Conversations | Budapest, Hungary | Ambassador (2016–17); discussion table host (2018); 10+ sessions with small groups of 8–20 |
+| InnoCamp | Budapest, Hungary | Social-enterprise incubation: programme co-design and speaker coordination, 2015 |
 | Social & Sustainable Entrepreneurship Salon | Hungary | Programme concept and stakeholder outreach, 2016 |
 | Startup Safary Budapest | Budapest, Hungary | Publicly listed as Beachegg growth hacker, 2016 |
 | CeBIT | Hannover, Germany | Beachegg representation, product communication and contacts |
-| Pioneers / Pioneers 500 | Vienna, Austria | Beachegg pitch/representation and Servo Movement partner outreach, separate engagements |
+| Pioneers / Pioneers 500 | Vienna, Austria | Beachegg pitch and representation; Servo Movement partner outreach |
 | EuroTier | Hannover, Germany | AgroNinja trade-press campaign timing and outreach |
-| V4 Innovations Israel | Israel | Servo Movement programme |
 | DLD Tel Aviv | Tel Aviv, Israel | Drone IQ / SaveSarah startup representation |
-| Startup Live | Hungary/Austria ecosystem | Event promotion and startup programme involvement |
-| Startup Live Pannonia | Eisenstadt, Austria | Winning startup pitch for Plan@, Nov 2018 |
-| Startup Weekend | — | Startup ecosystem and mentoring/programme exposure |
-| SDI Innovations | — | Startup programme |
-| Google Launchpad | — | Mentoring |
-| HRENKO digital branding event | Hungary | Marketing/branding presentation activity |
-| Art of Hosting | Bulgaria; Hungary | Training and local participatory-leadership events |
-| SummerOffice | Rural Hungary | Co-creation, community programme and participatory leadership retreat |
-| Women on the Mountain | — | Remote-working women's retreat |
-| Hacker Paradise events and workshops | South Korea, Italy, South Africa, Morocco, Colombia, Bulgaria, Serbia, Hungary | International hosting, facilitation and participant logistics |
-| Hacker Paradise hybrid ambassador launch | Belgrade, Serbia | Hybrid event/programme example |
+| Startup Live Pannonia | Eisenstadt, Austria | Winning startup pitch for Plan@ (Climate Game On), Nov 2018 |
+| Art of Hosting | Bulgaria; Hungary | Training, then local participatory-leadership events including "Reclaim the Collective" (Jan 2017) |
+| SummerOffice | Rural Hungary | Co-creation, community programme and participatory-leadership retreat, 2017 |
+| Hacker Paradise events, workshops and TED Circles | Four continents | International hosting, facilitation and participant logistics, 2019–20 |
+| TED Circles at Selina | Playa del Carmen, Mexico | Host, four sessions, Feb–Mar 2021 |
 | KÜRT Academy / Data Science meetups | Hungary | Recruitment and programme-linked marketing |
-| KÜRT NET-WORKS, academy opening and instructor/alumni events | Hungary | Event-related campaign and coordination work |
-| KÜRT / Starschema professional open day | Hungary | Event-linked recruitment marketing coordination |
-| Climate Game On ambassador workshops | Eight-country European campaign | Designed/facilitated three workshops |
-| EasyA × Tezos | London, United Kingdom | Tezos-side hackathon delivery, Nov 2022 |
+| Climate Game On ambassador workshops | Eight-country European campaign | Designed and facilitated three workshops |
+| EasyA × Tezos | London, United Kingdom | Tezos-side hackathon lead, Nov 2022 |
 | H.E.R. DAO / HerDAO | Lisbon, Portugal | Hackathon and ecosystem programme |
-| Encode × Tezos hackathon launch | Online | Launch communications |
-| Gitcoin × Tezos | Online | Live audio/community activity and grants ecosystem |
-| despace.berlin | Berlin, Germany | Arts/technology exhibitions, workshops and hackathon programming |
+| despace.berlin | Berlin, Germany | Arts and technology exhibitions, workshops and hackathon programming |
 | Web Summit | Lisbon, Portugal | Tezos representation and networking |
 | ETH Paris | Paris, France | Tezos representation |
 | Paris Blockchain Week | Paris, France | Tezos representation |
 | WeAreDevelopers | Berlin, Germany | Tezos stand representation |
 | Berlin Blockchain Week | Berlin, Germany | Attended |
 | Non Fungible Conference | Lisbon, Portugal | Attended |
-| Prague Blockchain Week | Prague, Czechia | Circles Entropy representation |
-| WAC / WAC Factory | Primarily online | Technology fellowship coaching, peer learning and facilitation |
-| Data Science Klub | Online, Hungary | Monthly expert webinar host, from 12 February 2025 |
-| Data Café | Online and Budapest, Hungary | Format creator and facilitator, 2026 |
-| Compass AI & Tech Summit | Budapest, Hungary | English Data Stage MC, Oct 2026 |
+| Prague Blockchain Week | Prague, Czechia | Circles Entropy representation, lead sourcing and CRM follow-up |
+| WAC / WAC Factory | Primarily online | Technology fellowship hosting, coaching, peer learning and facilitation, 2022–24 |
+| POW Lab Builder Calls | Online | Lead facilitator for Bitcoin builders, Oct–Dec 2026 |
+| Data Science Klub | Online, Hungary | Monthly expert talk facilitator, from February 2025 |
+| Data Café | Online and Budapest, Hungary | Format creator and host, 2026 |
+| Compass AI & Tech Summit | Budapest, Hungary | Host of the English-language Data Stage, Oct 2026 |
 
 ## 8. Geographic and cross-cultural experience
 
-- **Hungary:** Budapest-based early roles, agencies, SocialFokus, SummerOffice, nonprofit campaigns, data/AI events and local programme delivery.
-- **Spain:** Barcelona connection through TomorrowPeople's collective; Spanish-language PR planning for AgroNinja.
-- **Germany:** Berlin technology ecosystem and TZ Connect; Hannover trade-show representation/campaign context; DACH outreach; Climate Game On rollout.
-- **Austria:** Vienna Pioneers engagements, Eisenstadt Startup Live Pannonia, DACH outreach.
-- **Switzerland:** German-language agricultural press research and outreach in DACH.
-- **United Kingdom:** London EasyA × Tezos hackathon.
+Kitti has worked with and for international teams, communities and audiences across Europe and beyond.
+
+- **Hungary:** agencies, SocialFokus, SummerOffice, nonprofit campaigns, data and AI events and programme delivery, based in Hungary.
+- **Spain:** the Barcelona side of the TomorrowPeople collective.
+- **Germany:** the Berlin technology ecosystem and TZ Connect; Hannover trade-show activity; DACH outreach; Climate Game On rollout.
+- **Austria:** Vienna Pioneers; Eisenstadt Startup Live Pannonia; DACH outreach.
+- **United Kingdom:** the EasyA × Tezos hackathon in London.
 - **France:** Paris technology and blockchain conferences.
-- **Portugal:** Lisbon Web Summit, H.E.R. DAO and Non Fungible Conference. Portuguese-language AgroNinja planning.
-- **Israel:** Tel Aviv startup/event representation and V4 Innovations programme context.
-- **Czechia:** Prague Blockchain Week and Climate Game On rollout.
-- **Bulgaria:** Art of Hosting training, Bansko Hacker Paradise location and Climate Game On rollout.
-- **Latvia, Lithuania, Romania, Slovakia:** Climate Game On multilingual product/campaign rollout and local partner coordination.
-- **South Korea, Italy, South Africa, Morocco, Colombia, Serbia:** Hacker Paradise locations (Seoul, Sicily, Cape Town, Marrakesh, Medellín and Belgrade).
-- **International communities:** SummerOffice participants from five continents; Hacker Paradise facilitation across four continents; international Tezos partners/developers, WAC fellowship participants and distributed creative production across eight European countries.
+- **Portugal:** Web Summit, H.E.R. DAO and the Non Fungible Conference in Lisbon.
+- **Israel:** startup and event representation in Tel Aviv; V4 Innovations Israel programme materials.
+- **Czechia:** Prague Blockchain Week; Climate Game On rollout.
+- **Bulgaria:** Art of Hosting training, Bansko with Hacker Paradise and the Climate Game On rollout.
+- **Latvia, Lithuania, Romania, Slovakia:** Climate Game On multilingual product and campaign rollout with local NGO partners.
+- **South Korea, Italy, South Africa, Morocco, Colombia, Serbia:** Hacker Paradise communities in Seoul, Sicily, Cape Town, Marrakesh, Medellín and Belgrade.
+- **International communities:** SummerOffice participants from five continents; Hacker Paradise facilitation across four continents; Tezos partners and developers; WAC participants and museum teams; and distributed creative production across eight European countries.
 
 ## 9. Skills, working methods and tools
 
-### Marketing strategy and operations
+### Events, programmes and community
 
-- Positioning, buyer personas, audience research, competitor analysis, segmentation, messaging, integrated marketing strategy, action planning and operational execution.
-- Content calendars and publishing, copywriting, editorial review, creative briefs, design/video/website supplier management, campaign QA, approvals, client reporting and cross-team coordination.
-- Campaign budgeting, channel prioritization, timelines, agency workflows, delivery handoffs, team training and stakeholder management.
-- Trained junior colleagues and interns across roles, including at Karmamedia.
-- New-business/tender support, client service, proposal design and presentation, workshop-based discovery.
+- Event and programme management from concept to follow-up: briefs, promotion, participant screening and onboarding, speakers, mentors and judges, run of show, suppliers, budgets and post-event CRM follow-up.
+- Hosting, MC work and live moderation; facilitation, workshop design, participatory leadership, Art of Hosting and peer learning; community building for developers, data professionals, Bitcoin builders, remote workers and museum teams.
+- Hackathons, developer education, cohorts and fellowships; remote and hybrid programme design; international coliving and retreat programmes.
 
-### Technical and growth marketing
+### Communications, social media and storytelling
 
-- Acquisition funnel design, landing-page flows, conversion tracking, website testing, UX friction, paid social/search, retargeting, email marketing, lifecycle/segmentation, referrals, lead-management and CRM processes.
-- Product marketing for data science, education technology, IoT, mobility, agricultural technology, blockchain/developer products and early-stage technology ventures.
-- Crowdfunding and investor communications, pitch and demo narratives, localized PR and press outreach, conference-related acquisition and post-event relationship follow-up.
-- Specifying analytics and website requirements to technical vendors.
+- Communications strategy and plans, positioning, messaging, buyer personas, audience research, competitor analysis and segmentation, taken through to execution.
+- Social media strategy, community management, content calendars, copywriting, editorial review, creative briefs, campaign QA and approvals; launches, PR and press outreach; pitch and demo narratives; explaining complex technology in plain language.
+- Campaigns for causes: petition, fundraising and 1% tax-designation campaigns for nonprofits.
+- AI-augmented production: research, copy and content variants, reporting and workflow automation, with editorial review on every output.
+- Works to brand guidelines, and briefs and manages trusted designers, photographers, video producers and web developers for visual and creative production.
 
-### Product, programme and community delivery
+### Project management, recruitment and getting it organised
 
-- Product ownership, MVP iteration, team hiring and management, multilingual rollout, product-development coordination, experimentation and measurement.
-- Developer education, hackathons, onboarding, mentorship, judges, participant support, grants/incubation programme exposure and ecosystem activation.
-- Workshop design, participatory leadership, Art of Hosting, peer learning, international coliving, remote-worker communities, conference MC and facilitation.
+- Untangling a complex topic into a plan with resources, a timeline, a clear vision and next steps, explained at whatever level of detail the team needs.
+- Project and programme management, product ownership, MVP iteration, agency and supplier management, stakeholder management and cross-team coordination.
+- Recruitment and team building: hiring and managing a product team, participant and applicant screening, recruitment funnels for courses, and onboarding. Trained junior colleagues in virtually every role.
 
-### LinkedIn company page creation and administration
+### Experiments, growth and data
 
-Kitti created the LinkedIn company pages for the following five organisations:
-
-- Confee
-- Sparklab by NN
-- Servo Movement
-- TomorrowPeople
-- Purpose&Play
+- Agile communications: set up experiments, measure, evaluate and adjust, including OKR setting and tracking.
+- Acquisition funnel design, landing-page flows, conversion tracking, website testing, UX friction, paid social and search, retargeting, email marketing, lifecycle and segmentation, referrals, lead management and CRM processes.
+- Measurement and reporting: campaign analytics, ROI reporting, UTM tagging and evaluating what experiments tell us.
+- Product marketing for data science, education technology, IoT, mobility, agricultural technology, Bitcoin, blockchain and developer products, and early-stage ventures.
+- Crowdfunding and investor communications, localised PR and conference-related lead generation and follow-up.
 
 ### Tools and platforms
 
 - **Advertising and channels:** Facebook/Meta Ads, LinkedIn Ads, Google AdWords/Google Ads, YouTube, Instagram, Twitter, MySpace, iWiW, Foursquare.
 - **Measurement and experimentation:** Google Analytics, Google Tag Manager, Mixpanel, Firebase, Mouseflow, UTM tagging, conversion measurement and reporting.
-- **Email, CRM and outreach:** Mailchimp, MailMaster, HubSpot (some use during Tezos and Confee), Airtable, CRM workflows, Indiegogo, Google for Nonprofits and Ad Grants coordination.
+- **Email, CRM and outreach:** Mailchimp, MailMaster, HubSpot, Airtable, CRM workflows, Indiegogo, Google for Nonprofits and Ad Grants.
 - **Community and collaboration:** Discord, Slack, Zoom, Miro and collaborative document workflows.
-- **AI-assisted production:** research, briefs, copy iteration, prototyping and human QA using contemporary LLM tools.
+- **AI-assisted production:** research, briefs, copy iteration, prototyping and editorial review with contemporary AI tools.
 
 ## 10. Education and professional development
 
-- BA, International and Business Communication, Budapest Metropolitan University.
+- BA in International and Business Communication, Budapest College of Communication (now Budapest Metropolitan University), 2009.
 - KÜRT Academy Data Science training, 2016.
-- University of Nicosia Digital Currencies MOOC, 2026 — 96.5%.
+- University of Nicosia, Digital Currencies MOOC, 2026 (96.5%).
 - !gen social-enterprise founding course.
 - Art of Hosting training in Bulgaria, followed by Hungarian local events.
-- Hungarian native; English fluent.
+- Languages: Hungarian (native), English (fluent). Understands German and Spanish.
+
+## 11. Where Kitti fits best
+
+Kitti is a strong professional in each of these four areas, and the range is the point: she connects them. Employers and clients that need one person to cover strategy, content, community and live events get a versatile all-rounder who owns the result.
+
+- **Events and programme management:** hackathons, conferences, summits, retreats and meetups, from concept, speakers and participants to on-the-day delivery and follow-up. Strongest evidence: EasyA × Tezos hackathon in London (260 people, 36 hours), SummerOffice (about 100 people from five continents), Hacker Paradise, Compass Data Stage, Data Café LIVE.
+- **Marketing and communications:** strategy, positioning, launches, PR, paid media, funnels, measurement and campaigns for causes, for startups, tech and nonprofits. Strongest evidence: TomorrowPeople, the Dmlab rebrand, KÜRT Academy recruitment funnel, Climate Game On, Beachegg, Liber8, Greenpeace Hungary.
+- **Social media and community management:** content calendars, daily community management, moderation, paid social, reporting and online communities for brands, developers and builders. Strongest evidence: Karmamedia (EFFIE 2013 Bronze with the team), Bocuse d'Or, Libero, Tezos hackathon Discord, LinkedIn pages and Ads.
+- **Facilitation, hosting and workshop leadership:** peer-learning formats, participatory leadership, cohort programmes, expert talks, retreats and live MC work in English and Hungarian. Strongest evidence: WAC across three seasons, Data Café, Data Science Klub, POW Lab Builder Calls, Art of Hosting, SocialFokus, TED Circles, 7teritő.
+- **Programme and project management, product ownership and recruitment:** turning complex topics into plans, teams and next steps; hiring and managing a product team; participant and applicant screening.
+- **Experiments, data and AI-augmented delivery:** experiments that are set up, measured, evaluated and adjusted, OKRs, funnels and reporting, with AI covering research, writing, content production, reporting and automation.
+- **Sectors:** Bitcoin first; AI and data; tech for good; climate and environment; nonprofit and civil society; startups and scale-ups; culture and museums; remote work and the future of work.
+- **Working style:** listens first, brings people together to talk in their imperfection, works warmly and directly, owns outcomes and closes loops.
+- **Ways to work together:** intense sprints (a weekend, a week or a few months of focused work) and one- to two-hour consultations.
