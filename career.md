@@ -4,7 +4,7 @@
 
 [LinkedIn](https://www.linkedin.com/in/kittiborissza) · Hungarian (native), English (fluent)
 
-Marketing and communications professional with 15+ years of experience across agencies, early-stage companies, technology ecosystems and international programmes. Experience includes integrated digital marketing, B2B technology marketing, technical and growth marketing, campaign operations, client and supplier management, product ownership, developer education, entrepreneurship, facilitation and international events.
+My work includes communications for Wasabi Wallet, a Bitcoin wallet, through TomorrowPeople. I’ve planned campaigns, written copy, coordinated teams and suppliers, and hosted events across agencies, startups and international programmes. I’ve trained junior colleagues in nearly every role.
 
 This is a detailed professional context file rather than a role-specific CV. It is designed to preserve the breadth of the career record for human readers and AI-assisted recruitment. Dates may overlap because some projects were freelance, entrepreneurial or concurrent. Total career tenure is not specialist tenure in any single field. The record distinguishes personal responsibilities, team outcomes, historical portfolio claims, and engagements that reached only research, proposal or planning stage. It contains no personal compensation information or private correspondence links.
 
