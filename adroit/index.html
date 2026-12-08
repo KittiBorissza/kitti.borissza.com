@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#fbfbfd">
 <meta name="color-scheme" content="light">
-<title>You'd put my CV into an AI anyway. · Kitti Borissza</title>
-<meta name="description" content="Kitti Borissza, applying for Marketing Operations Manager at Adroit Group. The prompt, and the record it needs. It's allowed to say no.">
+<title>You’d put my CV into an AI anyway. · Kitti Borissza</title>
+<meta name="description" content="Kitti Borissza, applying for Marketing Operations Manager at Adroit Group. The prompt, and the record it needs.">
 <link rel="canonical" href="https://kittiborissza.github.io/kitti.borissza.com/adroit/">
 <meta name="author" content="Kitti Borissza">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext x='5' y='24' font-family='Arial,sans-serif' font-size='22' fill='%23212124'%3EK%3C/text%3E%3C/svg%3E">
@@ -82,8 +82,7 @@ h1,h2{
   text-wrap:balance;
 }
 h1{font-size:26px}
-.wordmark,.tabs button,dt,.md strong,.copy{font-weight:500}
-dd strong{font-weight:600;color:var(--ink)}
+.wordmark,.tabs button,.md strong,.copy{font-weight:500}
 .intro p{margin:16px 0 0;color:var(--ink-2)}
 .mark{
   background-image:linear-gradient(to right,var(--lavender),var(--mint));
@@ -212,17 +211,15 @@ a:hover{border-bottom-color:var(--ink)}
   text-decoration:none;
 }
 .actions button:hover,.actions a:hover{color:var(--ink);border-bottom-color:var(--ink)}
-dl{margin:22px 0 0;border-top:1px solid var(--line)}
-.row{display:grid;grid-template-columns:1fr;gap:4px 32px;padding:20px 0;border-bottom:1px solid var(--line)}
-dt{font-weight:500}
-dd{margin:0;color:var(--ink-2);min-width:0}
+.cv-cards{display:grid;grid-template-columns:1fr;gap:12px;list-style:none;margin:18px 0 0;padding:0}
+.cv-cards li{min-width:0;padding:16px;border:1px solid var(--line);border-radius:8px;background:var(--canvas)}
+.cv-cards h3{margin:0;font:inherit;font-weight:500;line-height:1.3}
+.cv-cards p{margin:6px 0 0;color:var(--ink-2)}
 footer{border-top:1px solid var(--line);padding-top:28px;display:flex;flex-direction:column;gap:8px}
 footer p{margin:0;font-size:14px;color:var(--ink-2)}
 .sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-@media (min-width:480px){
-  .row{grid-template-columns:160px minmax(0,1fr);gap:6px 32px}
-}
 @media (min-width:640px){
+  .cv-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
   h1{font-size:28px;line-height:1.15}
   h2{font-size:32px;line-height:1.15}
 }
@@ -253,10 +250,10 @@ footer p{margin:0;font-size:14px;color:var(--ink-2)}
 </header>
 <main id="main">
   <div class="intro">
-    <h1>You'd put my CV into an AI anyway.</h1>
-    <p>So here's the prompt, and all the context it needs.</p>
-    <p><strong class="mark">It's allowed to say no.</strong></p>
-    <p>I spent more tokens on this than I meant to. I liked the idea.</p>
+    <h1>You’d put my CV into an AI anyway.</h1>
+    <p>So here’s the prompt, and all the context it needs.</p>
+    <p>I used an unreasonable number of tokens on this. I liked the idea.</p>
+    <p><strong class="mark">Unless you hire me, I’ll reuse this.</strong></p>
     <p>I'm Kitti Borissza. Since 2007 I've kept the calendar, the suppliers, the event and the report, first in agencies, then at startups and tech companies. Some of those years overlap. You're rebuilding the brand and the website and want the marketing to be deliberate. That's the job I'm applying for.</p>
   </div>
 
@@ -353,41 +350,34 @@ After the review, add a short note titled “One thing to ask Kitti about.” Pi
     <h2 id="record-heading">The record.</h2>
     <p class="note">2007 to 2026, written so it can be cited. Team results stay marked as team results. Copy prompt pastes this record underneath.</p>
     <div class="actions">
-      <a href="../career/">Read the full record</a>
       <button type="button" id="copy-record" disabled>Loading record…</button>
       <a href="../career.md" download="kitti-borissza-career.md">Download</a>
     </div>
   </section>
 
   <section aria-labelledby="role-heading">
-    <h2 id="role-heading">Against the role.</h2>
-    <p class="note">Six lines from the job.</p>
-    <dl>
-      <div class="row">
-        <dt>Calendar</dt>
-        <dd><strong>Content calendars, moderation and handoffs.</strong> At Karmamedia I managed posts and comments, prepared monthly reports and trained juniors. For Libero I answered questions about products, club points and orders. I carried that work into priSMa, the agency I founded and built within HGmedia, where we also worked with other companies in the group.</dd>
-      </div>
-      <div class="row">
-        <dt>Writing</dt>
-        <dd><strong>Social copy, press materials and live introductions.</strong> I wrote Instagram copy for GAP, the English Pioneers pitch and Hungarian press materials for Beachegg, and introductions for Data Science Klub’s monthly webinars. For Bocuse d’Or, our team published 50 posts over the competition and the following day.</dd>
-      </div>
-      <div class="row">
-        <dt>Events</dt>
-        <dd><strong>Monthly webinars, the Compass Data Stage and live radio.</strong> I’ve hosted Data Science Klub’s monthly webinars since 12 February 2025. I hosted the Compass AI &amp; Tech Summit Data Stage in English on 1–2 October 2026 and presented 7teritő, Tilos Rádió’s live Monday morning show, for about two and a half years. I also hosted Data Café in person and facilitated discussion tables at TEDxDanubia.</dd>
-      </div>
-      <div class="row">
-        <dt>Coordination</dt>
-        <dd><strong>Agency briefs, supplier coordination and standups.</strong> For KÜRT Academy at TomorrowPeople, I briefed the social agency, coordinated the developer and creative suppliers, and worked on tracking specs. For the eight-country <a href="https://international-partnerships.ec.europa.eu/policies/programming/projects/game-dont-let-climate-change-end-game_en">Climate Game On</a> campaign, I led strategy and production of two videos and wrote a quiz brief that creators could film locally. PersonaR handled day-to-day social production.</dd>
-      </div>
-      <div class="row">
-        <dt>Reporting</dt>
-        <dd><strong>Campaign reporting and competitor monitoring.</strong> I prepared Libero’s monthly client report, tracked competitors weekly for Snickers, Whiskas and Pedigree, and analysed spend, click-through rates and conversions for KÜRT Academy, flagging incomplete event tracking. The Bocuse d’Or team campaign reported aggregate reach of 1,089,735 and follower growth from 2,358 to 5,539.</dd>
-      </div>
-      <div class="row">
-        <dt>LinkedIn and AI</dt>
-        <dd><strong>Company pages I still run and AI drafts I edit.</strong> I set up and still run the LinkedIn pages for Confee, Sparklab by NN, Servo Movement, TomorrowPeople and Purpose&amp;Play. I’ve also run ads for Confee. I use AI for drafting and edit the output myself.</dd>
-      </div>
-    </dl>
+    <h2 id="role-heading">My CV, minus the scroll.</h2>
+    <ul class="cv-cards" role="list">
+      <li>
+        <h3>Karmamedia · Social &amp; community</h3>
+        <p>I ran content calendars, answered customer questions for Libero, and wrote monthly client reports.</p>
+      </li>
+      <li>
+        <h3>TomorrowPeople · Campaign ops</h3>
+        <p>For KÜRT Academy, I briefed the social agency, coordinated developers and creatives, and flagged gaps in conversion tracking.</p>
+      </li>
+      <li>
+        <h3>Data Science Klub · Events</h3>
+        <p>I host monthly webinars and hosted the Compass AI &amp; Tech Summit’s Data Stage in English.</p>
+      </li>
+      <li>
+        <h3>Confee · LinkedIn</h3>
+        <p>I set up the company page, still run it, and have run LinkedIn ads for it.</p>
+      </li>
+    </ul>
+    <div class="actions">
+      <a href="../career/">Read the full record</a>
+    </div>
   </section>
 </main>
 <footer>
