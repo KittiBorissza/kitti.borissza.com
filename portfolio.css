@@ -11,6 +11,8 @@
   color-scheme: light;
   --paper: #fff;
   --ink: #000;
+  --graphite: #262626;
+  --mist: #f0f0f0;
   --yellow: #efff00;
   --border: 4px solid var(--ink);
   --inner-border: 3px solid var(--ink);
@@ -173,7 +175,8 @@ nav, .hero-actions, .form-actions, .filters, .case-links {
   padding: clamp(.55rem, 1.6vw, 1rem);
   border: var(--border);
   box-shadow: var(--shadow);
-  background: var(--paper);
+  background: var(--graphite);
+  color: var(--paper);
 }
 
 .hero-portrait img, :is(.lead-story, .case) img {
@@ -358,7 +361,7 @@ summary:hover > :first-child { text-decoration: underline; text-underline-offset
 .status:not(:empty) { margin-top: .65rem; font-weight: 720; }
 
 /* Expandable statistics and contact links */
-.scope { background: var(--paper); }
+.scope { background: var(--mist); }
 .scope-layout { display: grid; gap: var(--gap); }
 .scope-layout > div > p { margin-top: .45rem; }
 
@@ -393,7 +396,7 @@ summary:hover > :first-child { text-decoration: underline; text-underline-offset
 
 .scope-records summary > span[aria-hidden] { position: absolute; inset: .1rem 0 auto auto; }
 .scope-records details p { margin-top: .7rem; padding-top: .65rem; border-top: var(--inner-border); overflow-wrap: anywhere; }
-.footer { margin-block: var(--gap) calc(var(--gap) + .5rem); background: var(--paper); }
+.footer { margin-block: var(--gap) calc(var(--gap) + .5rem); background: var(--graphite); color: var(--paper); }
 
 @media (hover: hover) and (pointer: fine) {
   .button:hover, .filters button:hover, .masthead nav a:hover, .footer nav a:hover {
