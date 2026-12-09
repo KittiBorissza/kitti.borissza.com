@@ -105,3 +105,13 @@
 @media (min-width: 68rem) {
   .game-artwork { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
+
+/* Homepage event carousel */
+.tech-events { margin-block: var(--gap); }
+.tech-events .logo-carousel { margin-bottom: 0; }
+.tech-events .logo-tile { min-height: 9.5rem; }
+.tech-events .logo-tile small { line-height: 1.3; }
+.tech-events .event-name-card { align-content: center; }
+.tech-events .event-name-card > span {
+  font: 900 clamp(1.25rem, 3vw, 1.55rem)/1.07 var(--display);
+}
