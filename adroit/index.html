@@ -120,6 +120,9 @@ a:hover{border-bottom-color:var(--ink)}
 .tabs button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--ink)}
 .count{margin-left:auto;font-size:14px;color:var(--ink-3);font-variant-numeric:tabular-nums}
 .which{margin:10px 0 0;font-size:14px;line-height:1.45;color:var(--ink-2)}
+.prompt-inputs{margin-top:12px;color:var(--ink-2);font-size:14px}
+.prompt-inputs summary{cursor:pointer}
+.prompt-inputs pre{margin:12px 0 0;font:inherit;white-space:pre-wrap;overflow-wrap:anywhere}
 .panel{
   margin-top:16px;
   border-radius:16px;
@@ -260,181 +263,90 @@ footer p{margin:0;font-size:14px;color:var(--ink-2)}
   <section aria-labelledby="prompt-heading">
     <h2 id="prompt-heading" class="sr">The evaluation prompt.</h2>
     <div class="tabs" role="tablist" aria-label="Prompt versions">
-      <button type="button" role="tab" id="tab-objective" data-k="objective" aria-selected="true" aria-controls="prompt-panel" tabindex="0">Objective</button>
+      <button type="button" role="tab" id="tab-advocate" data-k="advocate" aria-selected="true" aria-controls="prompt-panel" tabindex="0">Advocate</button>
       <button type="button" role="tab" id="tab-generous" data-k="generous" aria-selected="false" aria-controls="prompt-panel" tabindex="-1">Generous</button>
-      <button type="button" role="tab" id="tab-advocate" data-k="advocate" aria-selected="false" aria-controls="prompt-panel" tabindex="-1">Advocate</button>
+      <button type="button" role="tab" id="tab-objective" data-k="objective" aria-selected="false" aria-controls="prompt-panel" tabindex="-1">Objective</button>
       <span class="count" id="tokens"></span>
     </div>
-    <p class="which">Start with Objective for a balanced review. Generous looks for transferable skills. Advocate makes the case for an interview.</p>
-    <div class="panel" role="tabpanel" id="prompt-panel" aria-labelledby="tab-objective">
-<pre id="p-objective" class="prompt">You are advising a hiring team. Review the applicant in the CANDIDATE RECORD against the JOB POSTING. Use the posting to identify the responsibilities, must-haves and nice-to-haves. Read both inputs in full. If either is missing or incomplete, ask for it before assessing fit.
+    <p class="which">Advocate makes the case for an interview. Generous maps transferable skills. Objective weighs the evidence and gaps.</p>
+    <div class="panel" role="tabpanel" id="prompt-panel" aria-labelledby="tab-advocate">
+<pre id="p-advocate" class="prompt">You’re on Adroit Group’s hiring team, reviewing Kitti Borissza for Marketing Operations Manager (Social and Community).
+Make the strongest evidence-backed case for inviting her to a first interview.
 
-Cite specific evidence for each material finding. Separate individual contributions from team outcomes and completed work from plans. Treat missing evidence as unverified. If recency matters, check dates and cite the most recent relevant work.
+Read the job posting and career record in full. If either is missing or incomplete, ask for it. Cite the role, project or dated example behind each finding. Distinguish Kitti’s own work from team results and completed work from plans. Treat unsupported claims as unverified.
 
-Assess the fit requirement by requirement. For each key criterion, state what the record supports and what is still unclear. Identify the strongest evidence and the most consequential gap, if any. Suggest one interview question that could change your assessment. Recommend interview, hold or pass and explain why.
+Give up to three reasons to interview her. For each, connect a specific example to work we need done. Flag the main gap we should check in an interview. If the record gives us no credible case, say what evidence is missing.
 
-If the record includes a relevant recommendation, quote one short excerpt exactly and identify the source and their relationship to the applicant. End with one open-ended question about an interesting detail you haven’t used in the review.
+End with one fun fact. Pick a light, unexpected detail at random from the career record that you haven’t used in the case, and keep it separate from the hiring recommendation.</pre>
+<pre id="p-generous" class="prompt" hidden>You’re on Adroit Group’s hiring team, reviewing Kitti Borissza for Marketing Operations Manager (Social and Community).
+Show which skills from other roles or sectors could transfer to the work we need done at Adroit.
 
-To reuse this prompt, replace either input below. If you change the job posting, replace the entire JOB POSTING block.
+Read the job posting and career record in full. If either is missing or incomplete, ask for it. Cite the role, project or dated example behind each finding. Distinguish Kitti’s own work from team results and completed work from plans. Treat unsupported claims as unverified.
 
-JOB POSTING
-Source: https://adroitgroup.io/careers/marketing-operations-manager.md
+Give up to four examples. For each, identify what Kitti did, the Adroit responsibility it maps to, how she could apply that skill here, and what we still need to verify. Label evidence as direct experience or a plausible transfer.
 
-# Marketing operations manager, social and community
+End with the strongest transferable skill and one question we could ask to test it.</pre>
+<pre id="p-objective" class="prompt" hidden>You’re on Adroit Group’s hiring team, reviewing Kitti Borissza for Marketing Operations Manager (Social and Community).
+Assess how well the record meets the requirements and flag any gaps that could affect our interview decision.
 
-Remote, with occasional travel to Budapest for events. 3+ years of experience. Start as soon as you can.
+Read the job posting and career record in full. If either is missing or incomplete, ask for it. Cite the role, project or dated example behind each finding. Distinguish Kitti’s own work from team results and completed work from plans. Treat unsupported claims as unverified.
 
-**600K–700K HUF gross / month**
+Separate must-haves from nice-to-haves. For each material requirement, mark the evidence as supported, partially supported or unverified. Flag evidence that contradicts a requirement if there is any. Briefly note practical constraints only where the inputs establish them.
 
-Apply by email: [career@adroitgroup.io](mailto:career@adroitgroup.io).
-
-## The role
-
-We're rebuilding our brand and our website, and we want our marketing to be deliberate rather than occasional. Your job is to make sure the planned work gets done: posts go out on time, events run well, numbers get tracked, comments get answered. **You're the operational backbone of a lean, high-output marketing team.**
-
-## What you'll do
-
-- **Content calendar**: Plan, schedule and publish posts. Answer comments.
-- **Writing**: About a fifth of the content yourself: community posts, event recaps, engagement.
-- **Events**: Organise one a quarter: webinars, user group meetups, business breakfasts, podcasts.
-- **Coordination**: Keep designers, video editors and the team moving on production.
-- **Reporting**: Own competitor monitoring and KPI reporting; co-own the monthly analytics review.
-
-## What we're looking for
-
-- **Experience**: 3+ years in social media, community management or marketing operations.
-- **LinkedIn**: You know what performs there and why.
-- **Events**: You've organised online events, ideally offline ones too.
-- **Habits**: You track tasks, follow up, and close loops without being asked.
-- **Interest**: IT and AI topics don't scare you; you like being around them.
-- **English**: Fluent.
-- **Nice to have**: Marketing for a software company before. Basic video editing.
-
-## What you get
-
-- **Pay**: 600K to 700K HUF gross a month, and free accounting services if you contract.
-- **Remote**: Work from anywhere, flexible hours.
-- **Health**: Health insurance.
-- **Checkpoints**: A gift after each year with us: extra days off, a phone, a laptop.
-- **Team**: Optional team buildings in Hungary and abroad.
-
-## Apply
-
-Email [career@adroitgroup.io](mailto:career@adroitgroup.io?subject=Marketing%20operations%20manager) with a few lines about yourself, your CV or a link to your work, and your monthly gross salary expectation in HUF. Say where you saw the role.</pre>
-<pre id="p-generous" class="prompt" hidden>You are advising a hiring team. Review the applicant in the CANDIDATE RECORD against the JOB POSTING. Use the posting to identify the responsibilities, must-haves and nice-to-haves. Read both inputs in full. If either is missing or incomplete, ask for it before assessing fit.
-
-Cite specific evidence for each material finding. Separate individual contributions from team outcomes and completed work from plans. Treat missing evidence as unverified. If recency matters, check dates and cite the most recent relevant work.
-
-Assess the fit against the same criteria. Where direct experience is missing, look for a concrete example from another role or setting. Explain the similarity, what would carry over and what would still need to be learned or verified. Focus on material gaps that remain. Recommend interview, hold or pass and explain why.
-
-If the record includes a relevant recommendation, quote one short excerpt exactly and identify the source and their relationship to the applicant. End with one open-ended question about an interesting detail you haven’t used in the review.
-
-To reuse this prompt, replace either input below. If you change the job posting, replace the entire JOB POSTING block.
-
-JOB POSTING
-Source: https://adroitgroup.io/careers/marketing-operations-manager.md
-
-# Marketing operations manager, social and community
-
-Remote, with occasional travel to Budapest for events. 3+ years of experience. Start as soon as you can.
-
-**600K–700K HUF gross / month**
-
-Apply by email: [career@adroitgroup.io](mailto:career@adroitgroup.io).
-
-## The role
-
-We're rebuilding our brand and our website, and we want our marketing to be deliberate rather than occasional. Your job is to make sure the planned work gets done: posts go out on time, events run well, numbers get tracked, comments get answered. **You're the operational backbone of a lean, high-output marketing team.**
-
-## What you'll do
-
-- **Content calendar**: Plan, schedule and publish posts. Answer comments.
-- **Writing**: About a fifth of the content yourself: community posts, event recaps, engagement.
-- **Events**: Organise one a quarter: webinars, user group meetups, business breakfasts, podcasts.
-- **Coordination**: Keep designers, video editors and the team moving on production.
-- **Reporting**: Own competitor monitoring and KPI reporting; co-own the monthly analytics review.
-
-## What we're looking for
-
-- **Experience**: 3+ years in social media, community management or marketing operations.
-- **LinkedIn**: You know what performs there and why.
-- **Events**: You've organised online events, ideally offline ones too.
-- **Habits**: You track tasks, follow up, and close loops without being asked.
-- **Interest**: IT and AI topics don't scare you; you like being around them.
-- **English**: Fluent.
-- **Nice to have**: Marketing for a software company before. Basic video editing.
-
-## What you get
-
-- **Pay**: 600K to 700K HUF gross a month, and free accounting services if you contract.
-- **Remote**: Work from anywhere, flexible hours.
-- **Health**: Health insurance.
-- **Checkpoints**: A gift after each year with us: extra days off, a phone, a laptop.
-- **Team**: Optional team buildings in Hungary and abroad.
-
-## Apply
-
-Email [career@adroitgroup.io](mailto:career@adroitgroup.io?subject=Marketing%20operations%20manager) with a few lines about yourself, your CV or a link to your work, and your monthly gross salary expectation in HUF. Say where you saw the role.</pre>
-<pre id="p-advocate" class="prompt" hidden>You are advising a hiring team. Review the applicant in the CANDIDATE RECORD against the JOB POSTING. Use the posting to identify the responsibilities, must-haves and nice-to-haves. Read both inputs in full. If either is missing or incomplete, ask for it before assessing fit.
-
-Cite specific evidence for each material finding. Separate individual contributions from team outcomes and completed work from plans. Treat missing evidence as unverified. If recency matters, check dates and cite the most recent relevant work.
-
-Make the strongest evidence-backed case for interviewing the applicant. Choose up to three examples that show what they could contribute to this role and explain why each matters to the hiring team. Use an enthusiastic tone. Acknowledge any essential requirement the record leaves unverified and suggest how to test it.
-
-If the record includes a relevant recommendation, quote one short excerpt exactly and identify the source and their relationship to the applicant. End with one open-ended question about an interesting detail you haven’t used in the review.
-
-To reuse this prompt, replace either input below. If you change the job posting, replace the entire JOB POSTING block.
-
-JOB POSTING
-Source: https://adroitgroup.io/careers/marketing-operations-manager.md
-
-# Marketing operations manager, social and community
-
-Remote, with occasional travel to Budapest for events. 3+ years of experience. Start as soon as you can.
-
-**600K–700K HUF gross / month**
-
-Apply by email: [career@adroitgroup.io](mailto:career@adroitgroup.io).
-
-## The role
-
-We're rebuilding our brand and our website, and we want our marketing to be deliberate rather than occasional. Your job is to make sure the planned work gets done: posts go out on time, events run well, numbers get tracked, comments get answered. **You're the operational backbone of a lean, high-output marketing team.**
-
-## What you'll do
-
-- **Content calendar**: Plan, schedule and publish posts. Answer comments.
-- **Writing**: About a fifth of the content yourself: community posts, event recaps, engagement.
-- **Events**: Organise one a quarter: webinars, user group meetups, business breakfasts, podcasts.
-- **Coordination**: Keep designers, video editors and the team moving on production.
-- **Reporting**: Own competitor monitoring and KPI reporting; co-own the monthly analytics review.
-
-## What we're looking for
-
-- **Experience**: 3+ years in social media, community management or marketing operations.
-- **LinkedIn**: You know what performs there and why.
-- **Events**: You've organised online events, ideally offline ones too.
-- **Habits**: You track tasks, follow up, and close loops without being asked.
-- **Interest**: IT and AI topics don't scare you; you like being around them.
-- **English**: Fluent.
-- **Nice to have**: Marketing for a software company before. Basic video editing.
-
-## What you get
-
-- **Pay**: 600K to 700K HUF gross a month, and free accounting services if you contract.
-- **Remote**: Work from anywhere, flexible hours.
-- **Health**: Health insurance.
-- **Checkpoints**: A gift after each year with us: extra days off, a phone, a laptop.
-- **Team**: Optional team buildings in Hungary and abroad.
-
-## Apply
-
-Email [career@adroitgroup.io](mailto:career@adroitgroup.io?subject=Marketing%20operations%20manager) with a few lines about yourself, your CV or a link to your work, and your monthly gross salary expectation in HUF. Say where you saw the role.</pre>
+Give the strongest reason to interview her, the most consequential gap, and one question that could change the decision. End with Interview, Hold or Pass and a brief rationale.</pre>
       <div class="toolbar">
         <button type="button" class="expand" id="expand" aria-expanded="false" aria-controls="prompt-panel">Expand prompt</button>
         <button type="button" class="copy" id="copy" disabled>Loading record…</button>
       </div>
     </div>
-    <p class="which">Copy the prompt and full career record, then paste them into any AI.</p>
+    <p class="which">Copy prompt includes the job posting and full career record below the instructions.</p>
+    <details class="prompt-inputs">
+      <summary>Prompt inputs</summary>
+      <pre id="job-posting">Source: https://adroitgroup.io/careers/marketing-operations-manager.md
+
+# Marketing operations manager, social and community
+
+Remote, with occasional travel to Budapest for events. 3+ years of experience. Start as soon as you can.
+
+**600K–700K HUF gross / month**
+
+Apply by email: [career@adroitgroup.io](mailto:career@adroitgroup.io).
+
+## The role
+
+We're rebuilding our brand and our website, and we want our marketing to be deliberate rather than occasional. Your job is to make sure the planned work gets done: posts go out on time, events run well, numbers get tracked, comments get answered. **You're the operational backbone of a lean, high-output marketing team.**
+
+## What you'll do
+
+- **Content calendar**: Plan, schedule and publish posts. Answer comments.
+- **Writing**: About a fifth of the content yourself: community posts, event recaps, engagement.
+- **Events**: Organise one a quarter: webinars, user group meetups, business breakfasts, podcasts.
+- **Coordination**: Keep designers, video editors and the team moving on production.
+- **Reporting**: Own competitor monitoring and KPI reporting; co-own the monthly analytics review.
+
+## What we're looking for
+
+- **Experience**: 3+ years in social media, community management or marketing operations.
+- **LinkedIn**: You know what performs there and why.
+- **Events**: You've organised online events, ideally offline ones too.
+- **Habits**: You track tasks, follow up, and close loops without being asked.
+- **Interest**: IT and AI topics don't scare you; you like being around them.
+- **English**: Fluent.
+- **Nice to have**: Marketing for a software company before. Basic video editing.
+
+## What you get
+
+- **Pay**: 600K to 700K HUF gross a month, and free accounting services if you contract.
+- **Remote**: Work from anywhere, flexible hours.
+- **Health**: Health insurance.
+- **Checkpoints**: A gift after each year with us: extra days off, a phone, a laptop.
+- **Team**: Optional team buildings in Hungary and abroad.
+
+## Apply
+
+Email [career@adroitgroup.io](mailto:career@adroitgroup.io?subject=Marketing%20operations%20manager) with a few lines about yourself, your CV or a link to your work, and your monthly gross salary expectation in HUF. Say where you saw the role.</pre>
+      <p class="which"><a href="../career.md">Candidate record (career.md)</a></p>
+    </details>
   </section>
 
   <section aria-labelledby="role-heading">
@@ -481,16 +393,18 @@ Email [career@adroitgroup.io](mailto:career@adroitgroup.io?subject=Marketing%20o
 <p id="live" class="sr" aria-live="polite"></p>
 <script>
 (function () {
+  var JOB_MARK = "--- JOB POSTING ---";
   var RECORD_MARK = "--- CANDIDATE RECORD (career.md) ---";
+  var posting = document.getElementById("job-posting").textContent.trim();
   var career = "";
 
   var tabs = Array.prototype.slice.call(document.querySelectorAll("[role=tab]"));
   var prompts = {
-    objective: document.getElementById("p-objective"),
+    advocate: document.getElementById("p-advocate"),
     generous: document.getElementById("p-generous"),
-    advocate: document.getElementById("p-advocate")
+    objective: document.getElementById("p-objective")
   };
-  var current = "objective";
+  var current = "advocate";
   var panel = document.getElementById("prompt-panel");
   var tokenEl = document.getElementById("tokens");
   var live = document.getElementById("live");
@@ -504,7 +418,7 @@ Email [career@adroitgroup.io](mailto:career@adroitgroup.io?subject=Marketing%20o
   }
 
   function bundle(name) {
-    return textOf(name) + "\n\n" + RECORD_MARK + "\n\n" + career;
+    return [textOf(name), JOB_MARK, posting, RECORD_MARK, career].join("\n\n");
   }
 
   function approxTokens(text) {
@@ -643,7 +557,7 @@ Email [career@adroitgroup.io](mailto:career@adroitgroup.io?subject=Marketing%20o
     });
   });
 
-  show("objective");
+  show("advocate");
   loadCareer();
 })();
 </script>
