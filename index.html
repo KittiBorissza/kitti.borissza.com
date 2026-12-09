@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Kitti Borissza hosts events, facilitates groups and delivers digital marketing, B2B campaigns and PR.">
+  <title>Kitti Borissza — Events, facilitation and digital marketing</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f5f2e9;
+      --ink: #1c2822;
+      --muted: #46534b;
+      --rule: #a7afa0;
+      --accent: #d3ec9f;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 1rem/1.6 system-ui, sans-serif;
+    }
+    a { color: inherit; text-underline-offset: .2em; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
+    .wrap { width: min(100% - 3rem, 68rem); margin-inline: auto; }
+    header, footer {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: .75rem 1.5rem;
+      padding-block: 1.3rem;
+      border-bottom: 1px solid var(--rule);
+    }
+    header p { margin: 0; font-weight: 750; }
+    nav { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; }
+    .intro { padding-block: clamp(4rem, 11vw, 8rem) clamp(3rem, 9vw, 6rem); }
+    h1 {
+      margin: 0;
+      max-width: 13ch;
+      font: 500 clamp(3.35rem, 9vw, 7.7rem)/.95 Georgia, serif;
+      letter-spacing: -.075em;
+    }
+    .intro p {
+      max-width: 35rem;
+      margin: 1.75rem 0 0;
+      color: var(--muted);
+      font-size: clamp(1.13rem, 2.4vw, 1.4rem);
+      line-height: 1.45;
+    }
+    .cta {
+      display: inline-flex;
+      align-items: center;
+      min-height: 2.8rem;
+      margin-top: 1.65rem;
+      padding: .5rem 1rem;
+      border: 1px solid var(--ink);
+      background: var(--accent);
+      font-weight: 650;
+      text-decoration: none;
+    }
+    .cta:hover { background: var(--ink); color: var(--paper); }
+    .work { border-top: 1px solid var(--rule); padding-block: 1.5rem 3.5rem; }
+    h2 { margin: 0 0 1.1rem; font-size: 1.1rem; }
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+      gap: 1rem 2rem;
+    }
+    article { border-top: 1px solid var(--rule); padding-block: 1.1rem; }
+    article h3 { margin: 0; font: 500 1.8rem/1.18 Georgia, serif; }
+    article p { max-width: 35ch; margin: .55rem 0 0; color: var(--muted); }
+    footer { border-top: 1px solid var(--rule); border-bottom: 0; }
+    @media (max-width: 33rem) {
+      .wrap { width: calc(100% - 2rem); }
+      .intro { padding-top: 3.6rem; }
+      h1 { font-size: clamp(2.95rem, 13vw, 4.65rem); }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <p>Kitti Borissza</p>
+      <nav aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="./career/">Career record</a>
+      </nav>
+    </header>
+    <main>
+      <section class="intro" aria-labelledby="intro-heading">
+        <h1 id="intro-heading">I host events. I build campaigns.</h1>
+        <p>I’m an MC, facilitator and digital marketer working across live events, social media, B2B marketing and PR.</p>
+        <a class="cta" href="https://www.linkedin.com/in/kittiborissza/">Get in touch</a>
+      </section>
+      <section class="work" id="work" aria-labelledby="work-heading">
+        <h2 id="work-heading">Selected work</h2>
+        <div class="projects">
+          <article>
+            <h3>Compass AI &amp; Tech Summit</h3>
+            <p>Hosted the English-language Data Stage at a two-day summit in Budapest.</p>
+          </article>
+          <article>
+            <h3>Hacker Paradise</h3>
+            <p>Facilitated remote-work communities across four continents and led the design and hosting of a hybrid retreat in Belgrade.</p>
+            <p><a href="https://medium.com/@kittiborissza/i-completely-disoriented-myself-to-find-my-center-a-year-of-traveling-around-the-world-46db20955da2">Read the story</a></p>
+          </article>
+          <article>
+            <h3>Dmlab</h3>
+            <p>Led a data science consultancy’s rebrand and helped the team put a quarterly marketing routine in place.</p>
+          </article>
+          <article>
+            <h3>Bocuse d’Or Hungary</h3>
+            <p>Worked on live event coverage, paid social and campaign reporting with the priSMa team.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <span>Kitti Borissza</span>
+      <nav aria-label="Footer navigation">
+        <a href="https://www.linkedin.com/in/kittiborissza/">LinkedIn</a>
+        <a href="./career/">Career record</a>
+      </nav>
+    </footer>
+  </div>
+</body>
+</html>
