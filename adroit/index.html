@@ -268,32 +268,32 @@ footer p{margin:0;font-size:14px;color:var(--ink-2)}
       <button type="button" role="tab" id="tab-objective" data-k="objective" aria-selected="false" aria-controls="prompt-panel" tabindex="-1">Objective</button>
       <span class="count" id="tokens"></span>
     </div>
-    <p class="which">Advocate makes the case for an interview. Generous maps transferable skills. Objective weighs the evidence and gaps.</p>
+    <p class="which">Run Advocate, Generous, then Objective in the same chat to build on each assessment.</p>
     <div class="panel" role="tabpanel" id="prompt-panel" aria-labelledby="tab-advocate">
-<pre id="p-advocate" class="prompt">You’re on Adroit Group’s hiring team, reviewing Kitti Borissza for Marketing Operations Manager (Social and Community).
-Make the strongest evidence-backed case for inviting her to a first interview.
+<pre id="p-advocate" class="prompt">Review Kitti Borissza’s application for Adroit Group’s Marketing Operations Manager, Social and Community role.
+Write a short internal note making the strongest evidence-backed case for a first interview.
 
-Read the job posting and career record in full. If either is missing or incomplete, ask for it. Cite the role, project or dated example behind each finding. Distinguish Kitti’s own work from team results and completed work from plans. Treat unsupported claims as unverified.
+Read the full job posting and career record below. If either is inaccessible or incomplete, ask for the full text before assessing.
 
-Give up to three reasons to interview her. For each, connect a specific example to work we need done. Flag the main gap we should check in an interview. If the record gives us no credible case, say what evidence is missing.
+Choose the three strongest examples of work she has already done that matches the role. Start with recent hands-on work and use earlier experience where it shows a track record. For each example, name the project, state what she personally did, and connect it to a specific responsibility in the posting. Keep team results and work in progress accurately attributed.
 
-End with one fun fact. Pick a light, unexpected detail at random from the career record that you haven’t used in the case, and keep it separate from the hiring recommendation.</pre>
-<pre id="p-generous" class="prompt" hidden>You’re on Adroit Group’s hiring team, reviewing Kitti Borissza for Marketing Operations Manager (Social and Community).
-Show which skills from other roles or sectors could transfer to the work we need done at Adroit.
+Open with your interview recommendation and why. If the evidence falls short, say what would change your recommendation. Close with one unexpected, work-related detail from elsewhere in her record that would make for a good interview opener. Keep the note under 200 words.</pre>
+<pre id="p-generous" class="prompt" hidden>Review Kitti Borissza’s application for Adroit Group’s Marketing Operations Manager, Social and Community role.
+Identify where experience from a different role, industry, or setting could help her do this job.
 
-Read the job posting and career record in full. If either is missing or incomplete, ask for it. Cite the role, project or dated example behind each finding. Distinguish Kitti’s own work from team results and completed work from plans. Treat unsupported claims as unverified.
+Read the full job posting and career record below. If either is inaccessible or incomplete, ask for the full text before assessing.
 
-Give up to four examples. For each, identify what Kitti did, the Adroit responsibility it maps to, how she could apply that skill here, and what we still need to verify. Label evidence as direct experience or a plausible transfer.
+Focus on requirements where the closest match may be easy to miss. Look across her agency, technology, product, and other work for specific things she personally did. Explain how each would translate into a task she would own at Adroit, and where the transfer has limits. Give credit for direct experience wherever the record supports it. If a screening note appears earlier in this chat, cite different projects.
 
-End with the strongest transferable skill and one question we could ask to test it.</pre>
-<pre id="p-objective" class="prompt" hidden>You’re on Adroit Group’s hiring team, reviewing Kitti Borissza for Marketing Operations Manager (Social and Community).
-Assess how well the record meets the requirements and flag any gaps that could affect our interview decision.
+Return up to four rows with these columns: Adroit responsibility | Evidence from another setting | How it transfers | What remains to learn. Use a different project for each row and prioritise examples that change how the hiring team would assess her fit.</pre>
+<pre id="p-objective" class="prompt" hidden>Review Kitti Borissza’s application for Adroit Group’s Marketing Operations Manager, Social and Community role.
+Identify the gaps and open questions that could affect the hiring team’s decision.
 
-Read the job posting and career record in full. If either is missing or incomplete, ask for it. Cite the role, project or dated example behind each finding. Distinguish Kitti’s own work from team results and completed work from plans. Treat unsupported claims as unverified.
+Read the full job posting and career record below. If either is inaccessible or incomplete, ask for the full text before assessing.
 
-Separate must-haves from nice-to-haves. For each material requirement, mark the evidence as supported, partially supported or unverified. Flag evidence that contradicts a requirement if there is any. Briefly note practical constraints only where the inputs establish them.
+Use the criteria in the posting and weigh requirements and nice-to-haves accordingly. Check the strongest relevant evidence before flagging an issue. For each issue, state what the record shows, what remains unverified, and how much it matters for this role. Treat missing evidence as an open question. If earlier assessments appear in this chat, add findings they missed and revisit an example only if it changes the assessment.
 
-Give the strongest reason to interview her, the most consequential gap, and one question that could change the decision. End with Interview, Hold or Pass and a brief rationale.</pre>
+Return up to four findings in order of hiring impact. For each, include one specific interview question or work sample request that would resolve it. End by identifying which finding, if any, could change whether you invite her.</pre>
       <div class="toolbar">
         <button type="button" class="expand" id="expand" aria-expanded="false" aria-controls="prompt-panel">Expand prompt</button>
         <button type="button" class="copy" id="copy" disabled>Loading record…</button>
@@ -302,7 +302,7 @@ Give the strongest reason to interview her, the most consequential gap, and one 
     <p class="which">Copy prompt includes the job posting and full career record below the instructions.</p>
     <details class="prompt-inputs">
       <summary>Prompt inputs</summary>
-      <pre id="job-posting">Source: https://adroitgroup.io/careers/marketing-operations-manager.md
+      <pre id="job-posting">Source: https://adroitgroup.io/careers/marketing-operations-manager
 
 # Marketing operations manager, social and community
 
@@ -395,6 +395,7 @@ Email [career@adroitgroup.io](mailto:career@adroitgroup.io?subject=Marketing%20o
 (function () {
   var JOB_MARK = "--- JOB POSTING ---";
   var RECORD_MARK = "--- CANDIDATE RECORD (career.md) ---";
+  var RECORD_SOURCE = "Source: https://raw.githubusercontent.com/KittiBorissza/kitti.borissza.com/main/career.md";
   var posting = document.getElementById("job-posting").textContent.trim();
   var career = "";
 
@@ -418,7 +419,7 @@ Email [career@adroitgroup.io](mailto:career@adroitgroup.io?subject=Marketing%20o
   }
 
   function bundle(name) {
-    return [textOf(name), JOB_MARK, posting, RECORD_MARK, career].join("\n\n");
+    return [textOf(name), JOB_MARK, posting, RECORD_MARK, RECORD_SOURCE, career].join("\n\n");
   }
 
   function approxTokens(text) {
