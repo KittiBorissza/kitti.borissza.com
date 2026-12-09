@@ -16,7 +16,10 @@
   for (const link of document.querySelectorAll('[data-open-fit]')) {
     link.addEventListener('click', (event) => {
       if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
       fit.open = true;
+      if (location.hash !== '#role-fit') history.pushState(null, '', '#role-fit');
+      fit.scrollIntoView({ block: 'start' });
       posting.focus({ preventScroll: true });
     });
   }
