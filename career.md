@@ -1,14 +1,14 @@
 # Kitti Borissza — Career Profile
 
-**Events, community, communications and programme leadership | 2007–2026 | Updated December 2026**
+**Marketing operations, social media, community and events | Updated December 2026**
 
 [LinkedIn](https://www.linkedin.com/in/kittiborissza) · Works in English and Hungarian (Hungarian native, English fluent) · Based in Hungary, working remotely and in person
 
-Kitti Borissza helps people on a mission bring others along. She is a communications specialist, host and facilitator with 15+ years across communications and tech, and a proven all-rounder who connects strategy, content, community and live events in one pair of hands. She has worked with 50+ brands, organisations and startups in 20+ countries. She has produced hackathons and conferences, run social media and community for international brands, led marketing and communications for startups and causes, and facilitated programmes, retreats and peer-learning communities on four continents. She listens first, then helps people speak.
+Kitti Borissza runs social media, marketing campaigns, communities and events for consumer brands, technology teams and nonprofits. She has 15+ years of experience and has worked with 50+ brands, organisations and startups across 20+ countries.
 
-She offers a rare combination: the strategist who writes the plan, the writer who tells the story, the community builder who keeps people engaged and the host who runs the room. She co-founded TomorrowPeople, SocialFokus and Climate Game On, founded priSMa, built and managed teams, trained junior colleagues in virtually every role she has held, and now works AI-augmented: AI tools carry her research, writing, content production, reporting and workflow automation, so one person covers the whole workflow and delivers fast, with her own editorial judgement on every output.
+Her social media work spans managing several consumer accounts at once, running social for startups and creating current content for a local business. She has also led developer programmes and hackathons, designed peer-learning formats, and hosted technical events in English and Hungarian.
 
-Her focus now is mission-led work. Bitcoin comes first, alongside data and AI, tech for good, climate and environmental campaigning, and causes she believes in. She is currently learning her way into AI safety.
+[Social media and community](#social-media-and-community-management) · [Marketing operations](#marketing-and-communications-strategy) · [Developer ecosystems](#4-developer-education-and-technology-ecosystems) · [Events and programmes](#events-and-programme-delivery)
 
 ## By the numbers
 
@@ -40,19 +40,20 @@ Her focus now is mission-led work. Bitcoin comes first, alongside data and AI, t
 - Co-founder of TomorrowPeople (2015–2022), a marketing and communications collective for startups, nonprofits and tech teams: strategy, growth, paid media, PR, crowdfunding and measurement.
 - Led the Dmlab rebrand and marketing strategy, built the KÜRT Academy course-recruitment funnel, and ran go-to-market for Circles Entropy (GTM CMO).
 - International launch PR for Beachegg (Pioneers pitch, CeBIT, Reuters filming, Straits Times quote); Liber8 crowdfunding communications behind a USD 104,000 Indiegogo campaign (2.6× target).
-- Climate Game On: campaign strategy for a multilingual climate app and campaign in eight countries, with 22.48 million hashtag reach and 3 million+ video views.
+- Climate Game On: led campaign strategy and creative concepts for an eight-country rollout. The consortium reported 22.48 million hashtag reach and 3 million+ video views across the campaign.
 - Writer and editor of her own material: the English Pioneers pitch for Beachegg, Hungarian press materials, Servo Movement press-release content, Climate Game On campaign concepts and the NOÉ community strategy.
 - Speaks to expert and technical audiences: data science (Dmlab, KÜRT Academy), developers (Tezos), investors (Liber8), and partners (Servo Movement's Share & Charge introduction at Pioneers).
 - Hired and managed a product team of three to six, coordinated agencies and specialist suppliers, set OKRs, and trained junior marketers.
 
 ### Social media and community management
 
-- Karmamedia: one of Hungary's first social media managers, then senior community manager leading a team for large international consumer brands; the team's Snickers work won EFFIE 2013 Bronze.
-- Daily community management, moderation, paid social, reporting and campaign delivery across Facebook, Instagram, Twitter and LinkedIn; the Bocuse d'Or campaign recorded 1,089,735 aggregate reach, follower growth from 2,358 to 5,539 and 50 posts.
-- Weekly, monthly and quarterly reporting for the Libero, Libresse, Zewa and MARS brand portfolios, with competitor watchlists (Facebook Pages to Watch) and Excel histories.
-- Nonprofit social and fundraising campaigns for Greenpeace Hungary, Artemisszió and Tilos Rádió.
-- Built and moderated the Tezos hackathon Discord community; created and administers LinkedIn company pages for five organisations and ran LinkedIn Ads for B2B clients.
-- Writes for Hungarian and international audiences: English pitches and press, Hungarian press and campaigns, and multilingual rollout coordinated with NGO partners in eight countries.
+- **Current hands-on work — Elefánt Étterem (2026):** creates Facebook and Instagram content for the restaurant, including reopening copy and a weekly menu carousel.
+- **Multi-brand social — Karmamedia and priSMa:** handled ongoing social and community work for concurrent consumer accounts, including Libero, Pedigree and Whiskas. The wider portfolio included Snickers, Libresse, Zewa and GAP. Her work included content calendars, day-to-day content and moderation, campaign handoffs, paid social and recurring client reporting.
+- **Startup and B2B social — TomorrowPeople and Circles Entropy:** handled social media as part of hands-on startup marketing. Examples include LinkedIn Ads for Confee and Purpose&Play, Servo Movement's online presence and company page, and social content for Circles Entropy's go-to-market work. At Dmlab, she worked on communicating data science services through social and other channels.
+- **Social measurement — priSMa:** monitored competing pages for Snickers, Whiskas and Pedigree with weekly snapshots and Excel histories. Delivered recurring client reporting across the SCA and MARS portfolios.
+- **Event social — Bocuse d'Or Hungary:** worked on the event communications team across paid and organic content, on-site video and reporting. The campaign recorded 1,089,735 aggregate reach, follower growth from 2,358 to 5,539, and 50 posts.
+- **Community — Tezos and nonprofits:** built and moderated the Tezos hackathon Discord community and worked on nonprofit social and fundraising campaigns for Greenpeace Hungary, Artemisszió and Tilos Rádió.
+- **Languages and markets:** writes for Hungarian and international audiences, including English pitches and press materials, and coordinated multilingual campaign rollout with NGO partners across eight countries.
 
 ### Facilitation, hosting and workshop leadership
 
@@ -63,9 +64,9 @@ Her focus now is mission-led work. Bitcoin comes first, alongside data and AI, t
 - Native Hungarian speaker and fluent English facilitator who presents confidently to live audiences in both languages.
 - Live host of 7teritő, Tilos Rádió's Monday morning show, for about 2.5 years and 100+ live shows, and MC at conference stages.
 
-### AI-augmented, generalist delivery
+### AI-assisted marketing workflows
 
-- Covers the full workflow with AI: research, briefs, copy and content production, reporting, prototyping and workflow automation, with human editorial review on every output.
+- Uses AI to organise research, turn notes into briefs, explore copy variants and prototype materials. She makes the editorial decisions and reviews the final output.
 - Public example: [The Patient Funnel](https://kittiborissza.github.io/the-patient-funnel/), an interactive marketing proposal with a paid-social test planner and budget scenarios.
 - Has built lead-management, email, funnel and automation workflows in startup engagements, including with budget-friendly tools.
 
@@ -135,7 +136,7 @@ Five projects that show how Kitti connects strategy, content, community and live
 
 **Result**
 - Plan@ won Startup Live Pannonia in Eisenstadt, Austria, in November 2018.
-- The app passed 3,000+ downloads, and the campaign recorded 22.48 million hashtag reach and 3 million+ video views.
+- The app passed 3,000 downloads. Across the wider eight-country campaign, the consortium reported 22.48 million hashtag reach and 3 million+ video views.
 
 **Why it matters**
 - It shows product ownership, team building and multilingual campaign strategy for a cause, coordinated across eight countries.
@@ -143,11 +144,11 @@ Five projects that show how Kitti connects strategy, content, community and live
 ### Karmamedia — Social Media Manager, then Senior Community Manager, c. 2007–2014
 
 **Challenge**
-- Run community and content day to day for large international consumer brands, at an agency.
+- Run day-to-day social media and community work for several international consumer accounts in parallel.
 
 **What Kitti did**
-- Grew from one of Hungary's first social media managers to senior community manager leading a team.
-- Ran daily brand communications, client service, integrated social campaigns, paid media coordination, content and community operations, reporting and campaign handoffs for brands including Libero, Libresse, Snickers and Whiskas.
+- Progressed from social media manager to senior community manager and led a team.
+- Ran social media for Libero, Pedigree and Whiskas in parallel and worked across the wider portfolio, including Libresse and Snickers. Responsibilities included content calendars, moderation and customer questions, campaign handoffs, paid media coordination, client reporting and training colleagues.
 
 **Result**
 - The team's Snickers work, "Ki vagy, ha éhes vagy?", won an EFFIE 2013 Bronze award in the snack category, together with DDB.
@@ -157,7 +158,7 @@ Five projects that show how Kitti connects strategy, content, community and live
 
 ## 1. Early career and agency experience
 
-Kitti started in event production and online communications in 2007 and grew into one of Hungary's first community and social media managers. Her agency years gave her a grounding in daily brand communications, client service, campaign reporting and managing partners. She has trained junior colleagues in virtually every role she has held.
+Kitti started in event production and online communications in 2007 and grew into one of Hungary's first community and social media managers. Her agency years gave her a grounding in daily brand communications, client service, campaign reporting and managing partners. She trained junior colleagues and interns as her responsibilities grew.
 
 ### Human Telex — Event Manager Intern | Sep 2007–Jan 2008
 
@@ -198,7 +199,7 @@ Kitti started in event production and online communications in 2007 and grew int
 
 ### Karmamedia — Social Media Manager, then Senior Community Manager | c. 2007–2014
 
-Kitti grew with Karmamedia from social media manager to senior community manager leading a team, at an agency running community and content for large international consumer brands. She and the team built the agency up until they could afford to work there full time. The work covered daily brand communications, client service, integrated social campaigns, paid media coordination, promotional mechanics, digital applications, content and community operations, reporting and campaign handoffs. She trained junior colleagues and interns, delegated work and established team workflows. The team's Snickers work, "Ki vagy, ha éhes vagy?", won an EFFIE 2013 Bronze award in the snack category, together with DDB ([EFFIE 2013 winners list](https://effie.hu/2026/downloads/EFFIE2013-gyoztesek-20131024.pdf)).
+Kitti progressed from social media manager to senior community manager and team lead at Karmamedia. She ran Libero, Pedigree and Whiskas social accounts in parallel and worked across a wider portfolio that included Snickers, Libresse and GAP. She managed day-to-day content and community work, client communication, reporting, paid media coordination and campaign handoffs. She trained junior colleagues and interns, delegated work and established team workflows. The team's Snickers work, "Ki vagy, ha éhes vagy?", won an EFFIE 2013 Bronze award in the snack category, together with DDB ([EFFIE 2013 winners list](https://effie.hu/2026/downloads/EFFIE2013-gyoztesek-20131024.pdf)).
 
 #### Libero / SCA
 
@@ -225,11 +226,10 @@ Kitti grew with Karmamedia from social media manager to senior community manager
 - Instagram copy and Facebook coupon activity (2013).
 - Hands-on Facebook advertising for consumer promotions, with campaign budget control and client communication.
 
-#### Whiskas and Snickers / MARS
+#### Pedigree, Whiskas and Snickers / MARS
 
-- Moderation, competition quality, daily content operations and campaign handoffs.
+- Ran Pedigree and Whiskas social media alongside the Libero account. Her work across the MARS portfolio included moderation, daily content operations, competition quality and campaign handoffs.
 - Delegated Facebook and Instagram content and advertising tasks to colleagues during account handovers.
-- Worked across the wider MARS portfolio of Snickers, Whiskas and Pedigree.
 
 #### Additional Karmamedia work
 
@@ -296,9 +296,9 @@ The portfolio also includes **Hungarian Telekom, McDonald's, CIB, Fundamenta and
 
 ### TomorrowPeople — Co-founder, Digital Strategist & Growth Consultant | Jun 2015–Jan 2022
 
-Kitti co-founded TomorrowPeople, a Budapest and Barcelona freelance marketing and communications collective, in parallel with SocialFokus. She focused on technical and growth marketing, strategy, acquisition, measurement, client communication and coordinating specialists. Colleagues covered complementary strategy, copywriting, account management and creative work. The collective offered marketing and communications strategy, action plans, paid social and search, content, email marketing, employer and personal branding, websites and visual identity, crowdfunding, PR, and workshops on mission-led strategy, branding and communities.
+Kitti co-founded TomorrowPeople, a Budapest and Barcelona freelance marketing and communications collective, in parallel with SocialFokus. Her work combined campaign planning with hands-on execution for startup clients, including social media, paid acquisition, content, reporting and coordination with specialists. Colleagues covered complementary strategy, copywriting, account management and creative work. The collective also offered email marketing, websites, crowdfunding, PR and workshops.
 
-Clients included technology founders, early-stage product teams, enterprise and education clients, nonprofits and Bitcoin and blockchain projects. Kitti ran startup communications as an agile cycle: set up experiments, measure, evaluate, adjust. She created and administers TomorrowPeople's LinkedIn company page, and as TomorrowPeople projects created the LinkedIn company pages for Sparklab by NN and Purpose&Play. Public reference: [TomorrowPeople](https://www.facebook.com/tmrwppl/).
+Examples include managing Servo Movement's online presence, running LinkedIn Ads for Confee and Purpose&Play, and working across content and social channels for Dmlab. Kitti created LinkedIn company pages for TomorrowPeople, Sparklab by NN and Purpose&Play. She tested messaging and acquisition ideas, reviewed results and adjusted campaigns. Public reference: [TomorrowPeople](https://www.facebook.com/tmrwppl/).
 
 ### Dmlab — B2B data science and technology consultancy marketing
 
@@ -370,7 +370,7 @@ Public references: [Startup Safary Budapest profile](https://startupsafarybudape
 - Prepared for and pitched at **Pioneers Vienna**, with conference outreach.
 - Requested a meeting with **Share & Charge** at Pioneers and followed up by introducing the contact to Servo's business partnerships lead: event-linked business development in practice.
 - The project also featured in **V4 Innovations Israel** programme materials.
-- Created and administers Servo Movement's LinkedIn company page.
+- Maintained Servo Movement's online presence and created its LinkedIn company page.
 
 ### AgroNinja — agricultural technology, international PR and market communications (2018)
 
@@ -387,7 +387,7 @@ Public references: [Startup Safary Budapest profile](https://startupsafarybudape
 
 ### Confee — technology and startup marketing (2021)
 
-- Hands-on LinkedIn Ads for Confee, a technology and startup client, in a marketing environment built around HubSpot. Created and administers Confee's LinkedIn company page.
+- Created Confee's LinkedIn company page and ran LinkedIn Ads in a marketing environment built around HubSpot.
 - Connected paid acquisition with lead management and CRM thinking.
 
 ### Purpose&Play / Karafiáth Balázs — LinkedIn marketing for executive coaching
@@ -397,7 +397,7 @@ Public references: [Startup Safary Budapest profile](https://startupsafarybudape
 
 ### Wasabi Wallet — Bitcoin wallet communications
 
-- Bitcoin-first cryptocurrency communications: campaign work for Wasabi Wallet, a Bitcoin wallet, within the TomorrowPeople period.
+- Worked on communications campaigns for Wasabi Wallet through TomorrowPeople.
 
 ### Drone IQ and SaveSarah — startup representation
 
@@ -466,7 +466,7 @@ An international climate education and behaviour-change app, connected to an EU-
 - Led campaign strategy and creative concepts, keeping strategic decisions in-house. The agency **PersonaR** handled day-to-day production, multilingual adaptation and channel-specific assets.
 - Created **#ClimateGameOn**, led production of two campaign videos and facilitated three workshops for young ambassadors.
 - Conceived a distributed carbon-footprint quiz video: chose the questions, wrote the brief, prototyped the hand-raise format on camera and equipped creators in eight countries to film their parts locally with translated instructions.
-- Campaign results across the project's channels: **22.48 million hashtag reach** and **3 million+ video views**.
+- Consortium-wide campaign results across the project's channels: **22.48 million hashtag reach** and **3 million+ video views**.
 
 Public references:
 
@@ -479,7 +479,7 @@ Public references:
 
 ## 4. Developer education and technology ecosystems
 
-Bitcoin comes first in Kitti's work, from builder communities today to the communications she has led for Bitcoin and blockchain projects. This section covers her developer-education and ecosystem roles.
+Kitti has run developer programmes, helped new audiences learn technical topics and supported adoption through community, education and events.
 
 ### TZ Connect / Tezos — Adoption & Community Lead | Nov 2021–Mar 2023 | Berlin and international programmes
 
@@ -537,7 +537,7 @@ Helping museums learn blockchain by building with it, across three seasons of ca
 
 ## 5. Nonprofit communications, fundraising and technology adoption
 
-Campaigns for causes are the work Kitti most wants to do. She has run communications, paid social and fundraising campaigns for organisations she believes in.
+Kitti has run communications, paid social and fundraising campaigns for nonprofits, and helped teams adopt tools for outreach and donations.
 
 ### Greenpeace Hungary — Tiszta Adriát | Aug–Sep 2015
 
@@ -580,11 +580,16 @@ Campaigns for causes are the work Kitti most wants to do. She has run communicat
 
 - Contributed digital marketing training material, including presentation content, to an adapted fundraising academy.
 
-## 6. Current independent hosting, programme design and AI work
+## 6. Current independent marketing, community and events
 
 ### Independent host, programme designer and facilitator | from 2023
 
 Programme and event design, workshop facilitation, expert moderation, technology communication and community development across independent assignments, including POW Lab, WAC, Data Science Klub, Data Café and the Compass AI & Tech Summit.
+
+### Elefánt Étterem — Social media content | 2026–present
+
+- Creates Facebook and Instagram content for a restaurant in Veszprém.
+- Wrote reopening communications for December 2026 and worked on a weekly menu carousel with dish descriptions and prices.
 
 ### POW Lab Builder Calls (Bitvocation) — Lead Facilitator | Oct–Dec 2026
 
@@ -616,12 +621,9 @@ Programme and event design, workshop facilitation, expert moderation, technology
 
 ### AI-augmented marketing and operations
 
-- Works AI-native across the whole workflow: research, turning notes into briefs, producing and refining copy and content variants, reporting, prototyping interactive materials and workflow automation, with human editorial review on every output.
-- This lets one person cover content volume, reporting and production support that a small team would normally split between several roles, and deliver fast.
-- Applies 15+ years of task decomposition, specialist briefing, quality control and coordination to AI-assisted production.
-- Has built lead-management, email, funnel and automation workflows in startup engagements, including with budget-friendly tools.
-- Public example: [The Patient Funnel](https://kittiborissza.github.io/the-patient-funnel/), an interactive marketing proposal with a paid-social test planner and budget scenarios.
-- Developing interest in AI safety, and currently learning her way into the field.
+- Uses AI to structure research, turn notes into briefs, compare versions of copy and prototype interactive materials. She sets the brief, edits the material and reviews the final output.
+- Has built lead-management, email and automation workflows in startup engagements.
+- Public work sample: [The Patient Funnel](https://kittiborissza.github.io/the-patient-funnel/), an interactive marketing proposal with a paid-social test planner and budget scenarios.
 
 ## 7. Additional talks, facilitation, events and professional activities
 
@@ -695,14 +697,14 @@ Kitti has worked with and for international teams, communities and audiences acr
 - Communications strategy and plans, positioning, messaging, buyer personas, audience research, competitor analysis and segmentation, taken through to execution.
 - Social media strategy, community management, content calendars, copywriting, editorial review, creative briefs, campaign QA and approvals; launches, PR and press outreach; pitch and demo narratives; explaining complex technology in plain language.
 - Campaigns for causes: petition, fundraising and 1% tax-designation campaigns for nonprofits.
-- AI-augmented production: research, copy and content variants, reporting and workflow automation, with editorial review on every output.
+- AI-assisted work includes research, briefs, copy variants, reporting and workflow automation, with editorial review by Kitti.
 - Works to brand guidelines, and briefs and manages trusted designers, photographers, video producers and web developers for visual and creative production.
 
 ### Project management, recruitment and getting it organised
 
 - Untangling a complex topic into a plan with resources, a timeline, a clear vision and next steps, explained at whatever level of detail the team needs.
 - Project and programme management, product ownership, MVP iteration, agency and supplier management, stakeholder management and cross-team coordination.
-- Recruitment and team building: hiring and managing a product team, participant and applicant screening, recruitment funnels for courses, and onboarding. Trained junior colleagues in virtually every role.
+- Recruitment and team building: hiring and managing a product team, participant and applicant screening, recruitment funnels for courses, and onboarding. Trained junior colleagues in agency and startup roles.
 
 ### Experiments, growth and data
 
@@ -714,7 +716,7 @@ Kitti has worked with and for international teams, communities and audiences acr
 
 ### Tools and platforms
 
-- **Advertising and channels:** Facebook/Meta Ads, LinkedIn Ads, Google AdWords/Google Ads, YouTube, Instagram, Twitter, MySpace, iWiW, Foursquare.
+- **Advertising and channels:** Facebook/Meta Ads, LinkedIn Ads, Google Ads, YouTube, Instagram and X (Twitter).
 - **Measurement and experimentation:** Google Analytics, Google Tag Manager, Mixpanel, Firebase, Mouseflow, UTM tagging, conversion measurement and reporting.
 - **Email, CRM and outreach:** Mailchimp, MailMaster, HubSpot, Airtable, CRM workflows, Indiegogo, Google for Nonprofits and Ad Grants.
 - **Community and collaboration:** Discord, Slack, Zoom, Miro and collaborative document workflows.
@@ -817,9 +819,8 @@ Kitti has worked with and for international teams, communities and audiences acr
 ## What Kitti is looking for
 
 - **Role:** open to full-time, part-time and contract work, employed or freelance, from long-term roles to focused projects.
-- **Location:** remote or flexible hybrid, from Budapest, on Central European Time (CET).
-- **Teams:** startups, scale-ups and established tech companies with a strong community or mission focus.
-- **Mission areas:** Bitcoin and open technology, data and AI communities, tech for good, education and climate.
+- **Location:** based in Hungary, available for remote and in-person work on Central European time.
+- **Teams:** consumer brands, technology companies, agencies, startups and nonprofits.
 - **Role mix:** community, events, social media, marketing and facilitation.
 - **Working languages:** English and Hungarian.
 
@@ -840,9 +841,6 @@ Kitti has worked with and for international teams, communities and audiences acr
 **Why a generalist?**
 Range is a strength for teams that need one person to connect strategy, content, community and live events. Across 15+ years she has done each of these, so she sees how they fit together and can own a project from plan to follow-up.
 
-**Is she senior enough?**
-Yes. She has 15+ years across communications and tech, founded priSMa, the digital and social unit of the HG Media Group, and rose to senior community manager leading a team at Karmamedia. She has trained junior colleagues in virtually every role.
-
 **Does she do design?**
 She works to brand guidelines and briefs designers, photographers, video producers and other specialists, so the visual work is done by the right people and stays on brand.
 
@@ -852,19 +850,19 @@ Yes. She has worked with international teams, communities and audiences in 20+ c
 **What languages does she work in?**
 Hungarian (native) and English (fluent). She understands German and Spanish.
 
-**What about the recent career break?**
-She stepped back for family after TZ Connect and used the time to stay sharp. She completed the University of Nicosia Digital Currencies course and two BlueDot Impact AI safety courses, hosted the final WAC season, and hosted the Data Stage at the Compass AI & Tech Summit. She has been back hosting and facilitating since February 2025, with 19 Data Science Klub sessions and Data Café, and she is currently running social media for a small business to work hands-on with the newest platform features and tools.
+**What has she worked on recently?**
+Kitti creates social content for Elefánt Étterem, facilitates Data Science Klub's expert sessions and developed Data Café. In 2026, she hosted the Compass AI & Tech Summit's Data Stage in English and facilitated POW Lab Builder Calls.
 
 ## 11. Where Kitti fits best
 
-Kitti is a strong professional in each of these four areas, and the range is the point: she connects them. Employers and clients that need one person to cover strategy, content, community and live events get a versatile all-rounder who owns the result.
+Kitti works across marketing operations, social media, community, ecosystem programmes and events.
 
 - **Events and programme management:** hackathons, conferences, summits, retreats and meetups, from concept, speakers and participants to on-the-day delivery and follow-up. Strongest evidence: EasyA × Tezos hackathon in London (260 people, 36 hours), SummerOffice (about 100 people from five continents), Hacker Paradise, Compass Data Stage, Data Café LIVE.
-- **Marketing and communications:** strategy, positioning, launches, PR, paid media, funnels, measurement and campaigns for causes, for startups, tech and nonprofits. Strongest evidence: TomorrowPeople, the Dmlab rebrand, KÜRT Academy recruitment funnel, Climate Game On, Beachegg, Liber8, Greenpeace Hungary.
-- **Social media and community management:** content calendars, daily community management, moderation, paid social, reporting and online communities for brands, developers and builders. Strongest evidence: Karmamedia (EFFIE 2013 Bronze with the team), Bocuse d'Or, Libero, Tezos hackathon Discord, LinkedIn pages and Ads.
+- **Marketing and communications:** strategy, positioning, launches, PR, paid media, funnels and measurement for startups, technology teams and nonprofits. Strongest evidence: TomorrowPeople, the Dmlab rebrand, KÜRT Academy recruitment funnel, Climate Game On, Beachegg, Liber8, Greenpeace Hungary.
+- **Social media and community management:** current Facebook and Instagram content for Elefánt Étterem, multi-brand social operations at Karmamedia and priSMa, startup social and B2B LinkedIn campaigns, and developer community moderation for Tezos.
 - **Facilitation, hosting and workshop leadership:** peer-learning formats, participatory leadership, cohort programmes, expert talks, retreats and live MC work in English and Hungarian. Strongest evidence: WAC across three seasons, Data Café, Data Science Klub, POW Lab Builder Calls, Art of Hosting, SocialFokus, TED Circles, 7teritő.
 - **Programme and project management, product ownership and recruitment:** turning complex topics into plans, teams and next steps; hiring and managing a product team; participant and applicant screening.
-- **Experiments, data and AI-augmented delivery:** experiments that are set up, measured, evaluated and adjusted, OKRs, funnels and reporting, with AI covering research, writing, content production, reporting and automation.
-- **Sectors:** Bitcoin first; AI and data; tech for good; climate and environment; nonprofit and civil society; startups and scale-ups; culture and museums; remote work and the future of work.
-- **Working style:** listens first, brings people together to talk in their imperfection, works warmly and directly, owns outcomes and closes loops.
+- **Experiments, data and AI-assisted delivery:** sets up and reviews experiments, defines OKRs, builds reporting workflows and uses AI for research, briefs and prototyping with editorial review.
+- **Sector experience:** consumer brands, B2B technology, data and AI, developer ecosystems, education, climate, nonprofits and museums.
+- **Working style:** sets clear briefs, coordinates contributors, follows up on decisions and reviews results.
 - **Ways to work together:** full-time, part-time or contract roles, employed or freelance, as well as project sprints (a weekend, a week or a few months of focused work) and one- to two-hour consultations.
