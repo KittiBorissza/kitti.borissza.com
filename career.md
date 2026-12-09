@@ -18,6 +18,12 @@ Updated 9 December 2026.
 | Events and facilitation | [Data Café](#data-café--data-café-live--initiator--host--2026) and [EasyA × Tezos](#easya--tezos-hackathon--london-united-kingdom--2627-nov-2022) | Created Data Café and ran four online sessions and one in-person edition in Budapest. Led the Tezos side of a 36-hour London hackathon, from challenge design and onboarding to judging, prizes and follow-up. |
 | Product and campaign delivery | [Climate Game On](#climate-game-on--co-founder--product-owner--jan-2018may-2021) · 2018–2021 | Hired and managed a product team, led the first iOS release and directed campaign creative across eight countries. The app passed 3,000 downloads. |
 
+### International facilitation and sustainability research
+
+At [Hacker Paradise](#hacker-paradise--community-facilitator--may-2019mar-2020), Kitti spent **46 weeks** facilitating remote-working communities, working with about **200 people across four continents**. She hosted roughly **20 TED Circles**, led a hybrid strategy retreat in Belgrade and helped coordinate the evacuation from Colombia as borders closed.
+
+Through [My Impact.earth](#my-impactearth--sustainability-research-workshops-and-editorial), she designed a survey on digital nomads’ carbon footprints, facilitated workshops and published the findings. She also co-developed **three carbon-budget scenarios** to help readers estimate their own impact and invited them to test the calculator prototype.
+
 ## Current independent marketing, community and events
 
 ### Independent host, programme designer and facilitator | from 2023
