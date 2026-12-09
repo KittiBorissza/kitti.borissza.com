@@ -44,3 +44,38 @@
   .study-stats { grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); }
   .study-panels, .study-index-grid, .quote-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+/* Scrollable logo collections */
+.logo-panel { margin-block: var(--gap); }
+.logo-carousel { margin-block: .8rem 1rem; }
+.logo-controls { display: flex; justify-content: flex-end; gap: .75rem; margin: 0 .4rem .8rem; }
+.logo-controls .button { min-width: 3.15rem; }
+.logo-controls .button:disabled { background: var(--paper); cursor: default; transform: none; box-shadow: var(--compact-shadow); }
+.logo-track {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: min(13.5rem, 76%);
+  gap: .85rem;
+  padding: .3rem .55rem .85rem .3rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline-start: .3rem;
+  list-style: none;
+}
+.logo-tile {
+  display: grid;
+  align-content: start;
+  gap: .3rem;
+  padding: .55rem;
+  border: var(--inner-border);
+  box-shadow: var(--compact-shadow);
+  background: #fff;
+  scroll-snap-align: start;
+  font-weight: 720;
+  line-height: 1.15;
+}
+.logo-tile img { width: 100%; height: auto; filter: none; }
+.logo-tile small { font-weight: 520; }
+.logo-roster { margin-top: .75rem; }
+.logo-roster summary { font-weight: 720; }
+.logo-roster ul { margin-top: .45rem; }
