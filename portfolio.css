@@ -275,6 +275,18 @@ figcaption {
 .lead-copy h3 + p, .case-result, .proof { margin-top: .55rem; }
 :is(.lead-story, .case) .text-link { display: inline-block; margin-top: .55rem; overflow-wrap: anywhere; }
 
+/* Stretch the case study link over the card while keeping source links usable. */
+.linked-project { position: relative; isolation: isolate; }
+.linked-project .project-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  cursor: pointer;
+}
+.linked-project a:not(.project-link) { position: relative; z-index: 2; }
+.linked-project:has(.project-link:focus-visible) { outline: 3px solid var(--ink); outline-offset: 4px; }
+
 :is(.case-result, .case .proof:has(strong)) {
   margin-block: .75rem .45rem;
   padding: .55rem .65rem;
