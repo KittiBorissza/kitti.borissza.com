@@ -408,13 +408,25 @@ Kitti co-founded SocialFokus, a social-innovation community, in parallel with To
 
 ### Hacker Paradise — Community Facilitator | May 2019–Mar 2020
 
-Kitti facilitated a travelling community of remote workers across four continents. She handled participant arrivals, local orientation and city onboarding, coworking and community logistics, accommodation coordination, weekly goal-setting and skill-sharing sessions, workshops, meetups, events, participant relations and local operational budgets.
+Kitti facilitated international remote-working communities across **four continents**, working with about **200 people over 46 weeks**. Groups typically had **15–30 participants**. Her remit included arrivals and departures, city onboarding, accommodation and coworking logistics, participant relations, local operating budgets and programming.
 
-- Hosted roughly **20 TED Circles** across the group's cities.
-- Led design and facilitation of a week-long hybrid team retreat in Belgrade, including a hybrid event and ambassador-programme launch.
-- Locations: Seoul, Sicily, Lisbon, Marrakesh, Cape Town, Medellín, Bansko and Budapest.
-- Helped the Medellín group get home as borders closed in March 2020, and scheduled an online TED Circle for April 2020.
-- Separately, hosted TED Circles at Selina, Playa del Carmen (four sessions, Feb–Mar 2021).
+- Ran a weekly schedule of group lunches, orientation, goal setting, potlucks and peer-led learning, including **46 hours of goal-setting sessions** and **92 hours of skillshares**.
+- Hosted roughly **20 TED Circles** for participants, local residents and coworking members, and hosted a TEDxDanubia Conversation on learning across generations in Seoul.
+- Led the design and facilitation of a **week-long hybrid strategy retreat in Belgrade**, using Community Canvas workshops to involve the distributed team and engaged community members in shaping and validating improvements. The retreat included a hybrid event and an ambassador-programme launch.
+- Organised events with local communities to share knowledge about remote work, including a **roughly 70-person Budapest event**, a fishbowl conversation on building community outside your comfort zone with HubHub Budapest, Global Startup Awards and Arborvi, and a Hungarian culture session at Szimpla.
+- Co-hosted a coliving gathering with Hive Arena in Seoul, collaborated with Remote Year in Lisbon, Cape Town and Medellín, and co-hosted a World Café with a language and technology school in Marrakesh on developing skills for international work and travel.
+- Facilitated a **28-person Lisbon group**, moving sessions to her apartment when the coworking venue lacked a meeting room. In Cape Town, co-hosted a group Thanksgiving with local chefs. In Palermo, took over an established group mid-trip.
+- Worked with colleagues to evacuate groups from Colombia before borders closed in March 2020, then scheduled an online TED Circle for April 2020.
+- Programme locations included Seoul, Palermo, Budapest, Belgrade, Lisbon, Marrakesh, Cape Town, Medellín and Bansko. Separately, hosted four TED Circles at Selina in Playa del Carmen, Mexico (Feb–Mar 2021).
+
+[Field account of the programme and its facilitation](https://medium.com/@kittiborissza/i-completely-disoriented-myself-to-find-my-center-a-year-of-traveling-around-the-world-46db20955da2)
+
+### My Impact.earth — Sustainability research, workshops and editorial
+
+- Designed and ran a survey of digital nomads covering carbon-footprint awareness, travel, commuting, diet, perceived responsibility and willingness to change behaviour. Used estimation prompts and open-ended questions, then published charts and findings, including a footprint-estimation question answered by **49 respondents**, while flagging the overrepresentation of Americans and Hungarians in her network.
+- Hosted workshops on personal carbon footprints and used participants’ responses to identify where they struggled with units and scale. The published research explored how small changes might spread through group norms.
+- Co-developed spreadsheet-based carbon-budget scenarios with Dorothy Gál for **three lifestyles** centred on flying, driving and diet. Published the scenarios in *10-tonne lifestyle*, translating carbon accounting into practical examples and inviting readers to test the My Impact.earth calculator prototype and share feedback.
+- Wrote *Sustainable habits of digital nomads*, combining survey results and charts with published estimates on flights, diets and packaging. Also wrote about sustainable nomading for [Hacker Paradise](https://www.hackerparadise.org/blog/sustainable-nomading-paradox-or-part-of-the-solution/).
 
 ### Climate Game On — Co-founder & Product Owner | Jan 2018–May 2021
 
@@ -645,7 +657,12 @@ A consolidated view of the events and programmes Kitti has produced, hosted, fac
 | Startup Live Pannonia | Eisenstadt, Austria | Winning startup pitch for Plan@ (Climate Game On), Nov 2018 |
 | Art of Hosting | Bulgaria; Hungary | Training, then local participatory-leadership events including "Reclaim the Collective" (Jan 2017) |
 | SummerOffice | Rural Hungary | Co-creation, community programme and participatory-leadership retreat, 2017 |
-| Hacker Paradise events, workshops and TED Circles | Four continents | International hosting, facilitation and participant logistics, 2019–20 |
+| Hacker Paradise events, workshops and TED Circles | Four continents | 46 weeks of international facilitation, about 200 participants and roughly 20 TED Circles, 2019–20 |
+| TEDxDanubia Conversation | Seoul, South Korea | Hosted a discussion on cross-generational learning |
+| Hacker Paradise hybrid strategy retreat | Belgrade, Serbia and online | Led design and facilitation of week-long Community Canvas workshops |
+| Community fishbowl and Hungarian culture session | Budapest, Hungary | Co-created a participatory discussion and hosted a cultural orientation session |
+| World Café with a local language and technology school | Marrakesh, Morocco | Co-hosted a workshop on skills for international work and travel |
+| My Impact.earth carbon-footprint workshops | Digital nomad communities | Workshop host, survey designer and published research author |
 | TED Circles at Selina | Playa del Carmen, Mexico | Host, four sessions, Feb–Mar 2021 |
 | KÜRT Academy / Data Science meetups | Hungary | Recruitment and programme-linked marketing |
 | Climate Game On ambassador workshops | Eight-country European campaign | Designed and facilitated three workshops |
