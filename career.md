@@ -28,7 +28,7 @@ Programme and event design, workshop facilitation, expert moderation, technology
 
 Kitti supports a family-run restaurant in Veszprém that reopened in December 2026. The team has a small production budget. She handles the day-to-day copy, Canva layouts and short video edits herself, using available imagery.
 
-- **Competitive research:** benchmarked local restaurants' à la carte menus, lunch offers and dine-in versus delivery prices. Built an interactive dashboard to help the owners compare the market and make reopening decisions about the menu and pricing.
+- **Competitive research:** benchmarked à la carte menus, lunch offers and dine-in versus delivery prices across 20+ competing restaurants. Built an interactive dashboard to help the owners compare the market and make reopening decisions about the menu and pricing.
 - **Business intelligence:** reviewed the restaurant's eSystem item-sales export and added charts to the sales workbook. She is developing a menu-engineering model that pairs dish sales with ingredient costs as those inputs become available.
 - **Content planning:** built an annual content calendar, a brand book and a year-round photography plan to build a reusable image library. Wrote the reopening copy and produced Facebook and Instagram assets, including a weekly menu carousel and a short menu video.
 - **Content automation in development:** building a workflow that takes a voice note from an owner, generates the requested copy and assets using the brand book and image library, and schedules and publishes posts automatically. The goal is for the owners to run routine updates themselves.
@@ -106,7 +106,7 @@ Kitti led developer-adoption programmes across hackathons, education, incubation
 
 - Led go-to-market marketing and community for a zero-knowledge technology project, explaining complex technology to business audiences.
 - Developed positioning and messaging; worked on the pitch deck, website, social content and partner communication; coordinated partnerships and events with developer relations.
-- Represented Entropy at **Prague Blockchain Week**: sourced leads, logged them in the CRM and followed up.
+- Represented Entropy at **Prague Blockchain Week**, where she captured 100+ leads and handled CRM tracking and follow-up.
 - Public introduction, "Introducing Circles Entropy", Berlin, 13 Sep 2023.
 
 ### Circles Coop — marketing supervisor and mentor | 2021
@@ -273,7 +273,7 @@ Examples include managing Servo Movement's online presence, running LinkedIn Ads
 Dmlab is a data science agency.
 
 - Led the rebrand and the marketing strategy and project management.
-- Ran a workshop to set objectives and key results, then tracked progress against those OKRs with a junior marketer she trained and mentored.
+- Ran a workshop to set objectives and key results, then tracked progress with a junior marketer she trained and mentored. Dmlab used the quarterly OKRs and ROI tracking she introduced for years.
 - Worked across technical positioning, client communication, marketing operations and measurement and ROI reporting.
 - Shaped how complex data science work is communicated through content, references, white papers, social channels, campaigns and website work.
 
