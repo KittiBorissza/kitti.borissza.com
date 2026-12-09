@@ -594,6 +594,7 @@ Kitti supports a family-run restaurant in Veszprém that reopened in December 20
 - **Business intelligence:** reviewed the restaurant's eSystem item-sales export and added charts to the sales workbook. She is developing a menu-engineering model that pairs dish sales with ingredient costs as those inputs become available.
 - **Content planning:** built an annual content calendar, a brand book and a year-round photography plan to build a reusable image library. Wrote the reopening copy and produced Facebook and Instagram assets, including a weekly menu carousel and a short menu video.
 - **Content automation in development:** building a workflow that takes a voice note from an owner, generates the requested copy and assets using the brand book and image library, and schedules and publishes posts automatically. The goal is for the owners to run routine updates themselves.
+- **Facebook Page recovery:** restored the restaurant's control of its Facebook Page, which was tied to an inactive Meta Business Manager whose previous administrator was unavailable. Kitti prepared ownership documentation, troubleshot failed admin approvals and kept reopening communications moving while she lacked Page admin access.
 - **Operational setup:** documented how the team manages access to its digital channels and drafted a reservation intake and tracking workflow.
 
 ### POW Lab Builder Calls (Bitvocation) — Lead Facilitator | Oct–Dec 2026
