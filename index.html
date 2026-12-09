@@ -3,127 +3,230 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Kitti Borissza hosts events, facilitates groups and delivers digital marketing, B2B campaigns and PR.">
+  <meta name="description" content="Kitti Borissza hosts events, facilitates groups and delivers digital marketing, B2B campaigns and PR. Try her career record against a job posting.">
+  <meta name="theme-color" content="#f5f2e9">
   <title>Kitti Borissza — Events, facilitation and digital marketing</title>
-  <style>
-    :root {
-      color-scheme: light;
-      --paper: #f5f2e9;
-      --ink: #1c2822;
-      --muted: #46534b;
-      --rule: #a7afa0;
-      --accent: #d3ec9f;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      background: var(--paper);
-      color: var(--ink);
-      font: 1rem/1.6 system-ui, sans-serif;
-    }
-    a { color: inherit; text-underline-offset: .2em; }
-    a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
-    .wrap { width: min(100% - 3rem, 68rem); margin-inline: auto; }
-    header, footer {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: .75rem 1.5rem;
-      padding-block: 1.3rem;
-      border-bottom: 1px solid var(--rule);
-    }
-    header p { margin: 0; font-weight: 750; }
-    nav { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; }
-    .intro { padding-block: clamp(4rem, 11vw, 8rem) clamp(3rem, 9vw, 6rem); }
-    h1 {
-      margin: 0;
-      max-width: 13ch;
-      font: 500 clamp(3.35rem, 9vw, 7.7rem)/.95 Georgia, serif;
-      letter-spacing: -.075em;
-    }
-    .intro p {
-      max-width: 35rem;
-      margin: 1.75rem 0 0;
-      color: var(--muted);
-      font-size: clamp(1.13rem, 2.4vw, 1.4rem);
-      line-height: 1.45;
-    }
-    .cta {
-      display: inline-flex;
-      align-items: center;
-      min-height: 2.8rem;
-      margin-top: 1.65rem;
-      padding: .5rem 1rem;
-      border: 1px solid var(--ink);
-      background: var(--accent);
-      font-weight: 650;
-      text-decoration: none;
-    }
-    .cta:hover { background: var(--ink); color: var(--paper); }
-    .work { border-top: 1px solid var(--rule); padding-block: 1.5rem 3.5rem; }
-    h2 { margin: 0 0 1.1rem; font-size: 1.1rem; }
-    .projects {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
-      gap: 1rem 2rem;
-    }
-    article { border-top: 1px solid var(--rule); padding-block: 1.1rem; }
-    article h3 { margin: 0; font: 500 1.8rem/1.18 Georgia, serif; }
-    article p { max-width: 35ch; margin: .55rem 0 0; color: var(--muted); }
-    footer { border-top: 1px solid var(--rule); border-bottom: 0; }
-    @media (max-width: 33rem) {
-      .wrap { width: calc(100% - 2rem); }
-      .intro { padding-top: 3.6rem; }
-      h1 { font-size: clamp(2.95rem, 13vw, 4.65rem); }
-    }
-  </style>
+  <link rel="canonical" href="https://kitti.borissza.com/">
+  <link rel="stylesheet" href="./portfolio.css">
+  <script defer src="./portfolio.js"></script>
 </head>
 <body>
-  <div class="wrap">
-    <header>
-      <p>Kitti Borissza</p>
-      <nav aria-label="Main navigation">
-        <a href="#work">Work</a>
-        <a href="./career/">Career record</a>
-      </nav>
-    </header>
-    <main>
-      <section class="intro" aria-labelledby="intro-heading">
-        <h1 id="intro-heading">I host events. I build campaigns.</h1>
-        <p>I’m an MC, facilitator and digital marketer working across live events, social media, B2B marketing and PR.</p>
-        <a class="cta" href="https://www.linkedin.com/in/kittiborissza/">Get in touch</a>
-      </section>
-      <section class="work" id="work" aria-labelledby="work-heading">
-        <h2 id="work-heading">Selected work</h2>
-        <div class="projects">
-          <article>
-            <h3>Compass AI &amp; Tech Summit</h3>
-            <p>Hosted the English-language Data Stage at a two-day summit in Budapest.</p>
-          </article>
-          <article>
-            <h3>Hacker Paradise</h3>
-            <p>Facilitated remote-work communities across four continents and led the design and hosting of a hybrid retreat in Belgrade.</p>
-            <p><a href="https://medium.com/@kittiborissza/i-completely-disoriented-myself-to-find-my-center-a-year-of-traveling-around-the-world-46db20955da2">Read the story</a></p>
-          </article>
-          <article>
-            <h3>Dmlab</h3>
-            <p>Led a data science consultancy’s rebrand and helped the team put a quarterly marketing routine in place.</p>
-          </article>
-          <article>
-            <h3>Bocuse d’Or Hungary</h3>
-            <p>Worked on live event coverage, paid social and campaign reporting with the priSMa team.</p>
-          </article>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead wrap">
+    <a class="wordmark" href="./">Kitti Borissza<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#role-fit">Job-fit prompt</a>
+      <a href="#work">Work</a>
+      <a href="./career/">Career record</a>
+      <a class="nav-contact" href="mailto:borisszakitti@gmail.com">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="headline">
+      <div class="hero-copy">
+        <h1 id="headline">I host events.<br>I build <em>campaigns.</em></h1>
+        <p>MC, facilitator and digital marketer. I work across live events, social media, B2B marketing and PR.</p>
+        <div class="hero-links">
+          <a class="underlink" href="#work">See selected work <span aria-hidden="true">↓</span></a>
+          <a class="underlink" href="./career/">Read the career record <span aria-hidden="true">↗</span></a>
         </div>
+        <figure class="hero-portrait">
+          <img src="./assets/portfolio/compass-host.webp" width="640" height="640" alt="Kitti Borissza, credited as Host of the Data Stage" decoding="async">
+          <figcaption><a href="https://compassaitechsummit.com/speakers/">Data Stage host at Compass</a><br>Photo CraftHub</figcaption>
+        </figure>
+      </div>
+
+      <section id="role-fit" class="role-fit" aria-labelledby="fit-heading">
+        <h2 id="fit-heading">Try me against a role.</h2>
+        <p>Paste a job posting. Get a prompt that asks your AI to assess my public career record against the role.</p>
+        <form id="fit-form">
+          <label for="job-posting">Job posting</label>
+          <textarea id="job-posting" name="posting" rows="5" spellcheck="false" placeholder="Paste the job description here" required></textarea>
+          <div class="form-actions">
+            <button type="submit" class="button button-dark">Generate prompt <span aria-hidden="true">↗</span></button>
+            <a href="./career.md">View career.md</a>
+          </div>
+        </form>
+        <section id="prompt-result" class="prompt-result" aria-labelledby="prompt-label" hidden>
+          <label id="prompt-label" for="generated-prompt">Your assessment prompt</label>
+          <textarea id="generated-prompt" rows="6" readonly spellcheck="false"></textarea>
+          <div class="form-actions">
+            <button type="button" class="button button-dark" id="copy-prompt">Copy prompt</button>
+            <span class="output-hint">Paste it into your AI tool.</span>
+          </div>
+        </section>
+        <p id="prompt-status" class="status" role="status" aria-live="polite"></p>
+        <noscript><p>The generator needs JavaScript. You can paste your posting and <a href="./career.md">my public career record</a> into your AI tool.</p></noscript>
       </section>
-    </main>
-    <footer>
-      <span>Kitti Borissza</span>
-      <nav aria-label="Footer navigation">
-        <a href="https://www.linkedin.com/in/kittiborissza/">LinkedIn</a>
-        <a href="./career/">Career record</a>
-      </nav>
+    </section>
+
+    <section class="numbers-band" aria-label="Selected career numbers">
+      <dl class="wrap headline-numbers">
+        <div><dt>47+</dt><dd>sessions and hackathon editions</dd></div>
+        <div><dt>19</dt><dd>cities and towns across 15 countries</dd></div>
+        <div><dt>41</dt><dd>Facebook Pages in account records</dd></div>
+      </dl>
+    </section>
+
+    <section id="work" class="work-section wrap" aria-labelledby="work-heading">
+      <h2 class="section-title" id="work-heading">Selected work</h2>
+
+      <article class="feature stage-feature" id="compass">
+        <figure class="feature-image">
+          <img src="./assets/portfolio/compass-summit.webp" width="980" height="653" alt="Audience and venue at the Compass AI &amp; Tech Summit in Budapest" loading="eager" decoding="async">
+          <figcaption>Photo <a href="https://compassaitechsummit.com/">CraftHub / Compass</a></figcaption>
+        </figure>
+        <div class="feature-copy">
+          <p class="category">Stage hosting · Budapest</p>
+          <h3>Compass AI &amp; Tech Summit</h3>
+          <p>I hosted the English-language Data Stage, briefed speakers, wrote introductions and kept the stage moving across two days.</p>
+          <p class="project-number"><strong>1,300</strong> <span>attendees across the summit</span></p>
+          <a class="underlink" href="https://compassaitechsummit.com/speakers/">Meet the hosts <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+
+      <div class="story-pair">
+        <article class="story story-cream" id="data-cafe">
+          <p class="category">Facilitation · Peer learning</p>
+          <h3>Data Café</h3>
+          <p>I started a discussion format for Data Science Klub where participants bring the questions and work through them in small groups. I moved topic voting ahead of the event when I saw it was eating into discussion time.</p>
+          <ul class="proof-list">
+            <li><strong>~50</strong> at Data Café LIVE in Budapest</li>
+            <li><strong>19</strong> expert sessions facilitated for the club</li>
+          </ul>
+          <a class="underlink" href="https://dataklub.hu/naptar/">See the programme <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="story story-lilac" id="hacker-paradise">
+          <p class="category">Community · International events</p>
+          <h3>Hacker Paradise</h3>
+          <p>I ran week-to-week community programming for groups working and living together across four continents. In Belgrade, I led the design and hosting of a hybrid retreat with staff and community members.</p>
+          <ul class="proof-list">
+            <li><strong>46</strong> weeks facilitating groups of 15–30</li>
+            <li><strong>~20</strong> TED Circles hosted</li>
+          </ul>
+          <a class="underlink" href="https://medium.com/@kittiborissza/i-completely-disoriented-myself-to-find-my-center-a-year-of-traveling-around-the-world-46db20955da2">Read my Hacker Paradise essay <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+
+      <div class="project-grid">
+        <article class="project" id="dmlab">
+          <p class="category">B2B · Marketing operations</p>
+          <h3>Dmlab</h3>
+          <p>I led a data science consultancy’s rebrand, ran an OKR workshop and trained its in-house marketer. The team kept using the quarterly goals and ROI tracking for years.</p>
+          <p class="short-proof">Positioning · website · social · reporting</p>
+        </article>
+        <article class="project" id="elefant">
+          <p class="category">Social · Reopening</p>
+          <h3>Elefánt Étterem</h3>
+          <p>I built a year of content planning, produced the reopening work and recovered the restaurant’s Facebook Page from an inactive Business Manager. I’m now building the owners’ voice-to-publishing workflow.</p>
+          <p class="short-proof">20+ restaurants benchmarked · 1 Page recovered</p>
+        </article>
+        <article class="project" id="bocuse">
+          <p class="category">Event coverage · Paid social</p>
+          <h3>Bocuse d’Or Hungary</h3>
+          <p>With the priSMa team, I worked on live coverage, paid social and campaign reporting for the competition.</p>
+          <p class="short-proof">13 live clips · 15,411 views across those clips</p>
+        </article>
+        <article class="project" id="agency">
+          <p class="category">Agency · Multi-brand social</p>
+          <h3>Karmamedia &amp; priSMa</h3>
+          <p>I ran calendars, copy, moderation and reporting for Libero, Pedigree and Whiskas in parallel. At priSMa I tracked competitors weekly for Snickers, Whiskas and Pedigree.</p>
+          <p class="short-proof">3 concurrent accounts · weekly competitor tracking</p>
+        </article>
+      </div>
+
+      <div class="visual-cases">
+        <article class="visual-case" id="tezos">
+          <figure>
+            <img src="./assets/portfolio/easya-london.webp" width="980" height="551" alt="Participants at the EasyA and Tezos hackathon in London" loading="lazy" decoding="async">
+            <figcaption>Photo <a href="https://www.easya.io/events/tezos-x-easya-hackathon">EasyA</a></figcaption>
+          </figure>
+          <div>
+            <p class="category">Event delivery · Developer programmes</p>
+            <h3>EasyA × Tezos</h3>
+            <p>I led the Tezos side of a 36-hour London hackathon, from challenges and mentor matching to judging and follow-up.</p>
+            <p class="short-proof">260 attendees in London · 8 Tezos hackathons in the programme</p>
+            <a class="underlink" href="https://www.easya.io/events/tezos-x-easya-hackathon">Event overview <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="visual-case climate-case" id="climate-game">
+          <figure>
+            <img src="./assets/portfolio/climate-game.webp" width="450" height="900" alt="Climate Game app store artwork showing a virtual island" loading="lazy" decoding="async">
+            <figcaption><a href="https://www.ceeweb.org/climategame/mobileapp/">Climate Game app</a></figcaption>
+          </figure>
+          <div>
+            <p class="category">Product · International campaigns</p>
+            <h3>Climate Game On</h3>
+            <p>I co-founded the project, led the app’s first iOS release and shaped campaign creative that local partners could deliver across eight countries.</p>
+            <p class="short-proof">3,000+ downloads · 3M+ video views across the wider campaign</p>
+            <a class="underlink" href="https://ceeweb.org/climategame/index.php">Campaign results <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="visual-case press-case" id="pr-media">
+          <figure>
+            <img src="./assets/portfolio/agroninja.webp" width="820" height="547" alt="AgroNinja's Beefie product in use, showing a cattle outline on a tablet" loading="lazy" decoding="async">
+            <figcaption>Photo AgroNinja, via <a href="https://www.foodagribusiness.world/dairy/new-beefie-app-for-worry-free-cattle-weighing">Dairy Global</a></figcaption>
+          </figure>
+          <div>
+            <p class="category">PR · B2B · Broadcast</p>
+            <h3>From trade press to live radio</h3>
+            <p>I worked on international trade communications for AgroNinja and launch communications for Beachegg. I also hosted the live Monday morning show <em>7térítő</em> on Tilos Rádió.</p>
+            <p class="short-proof">150+ reseller contacts in the AgroNinja campaign · 2½ years of live radio</p>
+            <div class="case-links">
+              <a class="underlink" href="https://www.foodagribusiness.world/dairy/new-beefie-app-for-worry-free-cattle-weighing">Trade coverage <span aria-hidden="true">↗</span></a>
+              <a class="underlink" href="https://tilos.hu/show/7terito">Show archive <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="scope" id="numbers" aria-labelledby="scope-heading">
+      <div class="wrap scope-layout">
+        <div>
+          <h2 class="section-title" id="scope-heading">More numbers</h2>
+          <p>Open each line for the scope behind it.</p>
+        </div>
+        <div class="scope-records">
+          <details>
+            <summary><strong>5</strong> web builds and tools <span aria-hidden="true">+</span></summary>
+            <p>Four standalone pages or microsites and one interactive pricing dashboard for Elefánt. Separately, 13 client web projects and two web audits or reporting assignments across organisations including Dmlab, KÜRT Academy, Servo Movement, VinCE and Artemisszió.</p>
+          </details>
+          <details>
+            <summary><strong>41</strong> Facebook Pages in account records <span aria-hidden="true">+</span></summary>
+            <p>Historical role notices and Insights emails identify 41 distinct Pages. The level of day-to-day involvement varied. I also worked on nine additional named Facebook engagements, created five LinkedIn company Pages and ran LinkedIn Ads for Confee and Purpose&amp;Play.</p>
+          </details>
+          <details>
+            <summary><strong>7</strong> email and newsletter workstreams <span aria-hidden="true">+</span></summary>
+            <p>Campaigns or administration for Sundance Park, KAVOSZ, LifeT!LT Food and Artemisszió. Acquisition, integration or briefing for KÜRT Academy, Libero and Servo Movement. Three related CRM projects for Confee, TZ Connect and Circles Entropy.</p>
+          </details>
+          <details>
+            <summary><strong>14</strong> named startup and tech engagements <span aria-hidden="true">+</span></summary>
+            <p>Replise, Stokkin/Fathom Minds, Practify, Smartlet, Beachegg, Servo Movement, AgroNinja, Liber8/Tago arc, Confee, Wasabi Wallet, Drone IQ, SaveSarah, Climate Game On and Circles Entropy. Includes strategy, communications, product, go-to-market and startup representation.</p>
+          </details>
+          <details>
+            <summary><strong>47+</strong> sessions and hackathon editions <span aria-hidden="true">+</span></summary>
+            <p>19 Data Science Klub sessions, three individually identified Data Café editions, at least ten TEDxDanubia Conversations, four Selina TED Circles, three Climate Game On ambassador workshops and eight Tezos hackathons. The roughly 20 Hacker Paradise TED Circles are additional.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <footer class="wrap footer">
+      <div>
+        <p class="footer-name">Kitti Borissza</p>
+        <nav aria-label="Contact and career links">
+          <a href="mailto:borisszakitti@gmail.com">Email</a>
+          <a href="https://www.linkedin.com/in/kittiborissza/">LinkedIn</a>
+          <a href="./career/">Career record</a>
+          <a href="#role-fit">Job-fit prompt</a>
+        </nav>
+      </div>
     </footer>
-  </div>
+  </main>
 </body>
 </html>
