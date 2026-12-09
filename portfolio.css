@@ -137,7 +137,6 @@ nav, .hero-actions, .form-actions, .filters, .case-links {
 
 .masthead nav a, .footer nav a { min-height: 2.5rem; font-size: .85rem; background: var(--paper); }
 
-
 .hero {
   display: grid;
   padding: var(--pad);
@@ -154,9 +153,7 @@ nav, .hero-actions, .form-actions, .filters, .case-links {
   max-width: 100%;
   margin-bottom: .14em;
   font-style: normal;
-  text-decoration: underline solid var(--yellow) .085em;
-  text-underline-offset: .11em;
-  text-decoration-skip-ink: none;
+
 }
 
 .hero-copy > p { max-width: 44ch; margin-top: 1.25rem; font-size: clamp(1.08rem, 2vw, 1.35rem); font-weight: 720; }
@@ -211,9 +208,7 @@ figcaption {
   min-width: 0;
   transition: transform 130ms ease, box-shadow 130ms ease;
 }
-.marker-yellow { --marker: var(--yellow); }
-.marker-pink { --marker: var(--pink); }
-.marker-green { --marker: var(--green); }
+
 .proof-card h3 { font-size: clamp(1.3rem, 2.5vw, 1.85rem); }
 .proof-card > p { line-height: 1.24; }
 .proof-metric { align-self: end; padding-top: .65rem; border-top: var(--inner-border); font-weight: 720; }
@@ -223,12 +218,47 @@ figcaption {
   margin-bottom: .35rem;
   font: 900 clamp(2.8rem, 5.4vw, 4.5rem)/1 var(--display);
   font-variant-numeric: tabular-nums;
-  text-decoration: underline solid var(--marker) .11em;
-  text-underline-offset: .08em;
-  text-decoration-skip-ink: none;
+
 }
 .linked-project:is(:hover, :focus-visible) .project-arrow { background: var(--ink); color: var(--paper); }
 .study-text-hero.hero { grid-template-columns: minmax(0, 1fr); }
+
+/* Short translucent strokes behind text */
+.home-page {
+  --marker-yellow: linear-gradient(98deg, #39ff1466, #f7ff0099);
+  --marker-pink: linear-gradient(98deg, #f7ff0080, #ff2e9a70);
+  --marker-green: linear-gradient(98deg, #f7ff0080, #39ff1473);
+}
+.home-page .marker-yellow { --proof-marker: var(--marker-yellow); }
+.home-page .marker-pink { --proof-marker: var(--marker-pink); }
+.home-page .marker-green { --proof-marker: var(--marker-green); }
+
+.home-page a { text-decoration: none; }
+.home-page .wordmark:is(:hover, :focus-visible) { text-decoration: none; }
+.home-page :is(.text-link, .fit-shortcut, .case figcaption a),
+.home-page .wordmark:is(:hover, :focus-visible) {
+  background: var(--marker-yellow) left 88% / 100% .34em no-repeat;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+.home-page .fit-shortcut { padding-block: .12rem; }
+.home-page .hero-portrait figcaption a:is(:hover, :focus-visible),
+.home-page .role-fit summary:is(:hover, :focus-visible) > :first-child {
+  color: var(--yellow);
+}
+
+.home-page .hero h1 em { background: var(--marker-yellow) left 86% / 100% .35em no-repeat; }
+.home-page .proof-metric strong {
+  background: var(--proof-marker, var(--marker-yellow)) left 91% / 100% .32em no-repeat;
+}
+.home-page .scope-records summary:hover strong {
+  background: var(--marker-yellow) left 90% / 100% .31em no-repeat;
+}
+.home-page .filters button[aria-pressed="true"] span {
+  color: var(--ink);
+  background: var(--marker-yellow) left 87% / 100% .37em no-repeat, var(--paper);
+  padding-inline: .2em;
+}
 
 /* Portfolio filters and project cards */
 .work-section, .career-tools, .scope { margin-block: var(--gap); padding: var(--pad); }
@@ -256,10 +286,7 @@ figcaption {
 .filters button[aria-pressed="true"] {
   background: var(--graphite);
   color: var(--paper);
-  text-decoration: underline solid var(--yellow) .15em;
-  text-underline-offset: .2em;
 }
-
 
 .case {
   display: grid;
@@ -357,7 +384,7 @@ summary::-webkit-details-marker { display: none; }
 }
 
 details[open] > summary .disclosure, .scope-records details[open] summary > span[aria-hidden] { transform: rotate(45deg); }
-summary:hover > :first-child { text-decoration: underline; text-underline-offset: .18em; }
+body:not(.home-page) summary:hover > :first-child { text-decoration: underline; text-underline-offset: .18em; }
 
 .fit-panel { margin-top: 1.15rem; padding-top: 1rem; border-top: var(--inner-border); }
 .fit-panel label { display: block; margin-bottom: .35rem; font-weight: 720; }
