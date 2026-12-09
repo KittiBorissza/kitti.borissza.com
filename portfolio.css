@@ -20,7 +20,7 @@
   --shadow: 8px 8px 0 var(--ink);
   --compact-shadow: 6px 6px 0 var(--ink);
   --body: "Bricolage Grotesque", system-ui, sans-serif;
-  --display: "Bricolage Grotesque", system-ui, sans-serif;
+  --display: system-ui, sans-serif;
   --edge: clamp(1rem, 4vw, 3rem);
   --pad: clamp(1rem, 3vw, 2.25rem);
   --gap: clamp(1.25rem, 3vw, 2.25rem);
