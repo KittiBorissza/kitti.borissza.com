@@ -79,3 +79,29 @@
 .logo-roster { margin-top: .75rem; }
 .logo-roster summary { font-weight: 720; }
 .logo-roster ul { margin-top: .45rem; }
+
+/* Climate Game On artwork gallery */
+#game-artwork { margin-block: var(--gap); }
+.game-artwork {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--gap);
+  margin: .85rem 0 .4rem;
+  padding: 0;
+  list-style: none;
+}
+.game-artwork img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: contain;
+  filter: none;
+  border: var(--inner-border);
+  box-shadow: var(--compact-shadow);
+}
+@media (min-width: 38rem) {
+  .game-artwork { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 68rem) {
+  .game-artwork { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
