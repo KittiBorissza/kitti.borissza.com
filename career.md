@@ -6,7 +6,7 @@
 
 Kitti Borissza runs social media, marketing campaigns, communities and events for consumer brands, technology teams and nonprofits. She has 15+ years of experience and has worked with 50+ brands, organisations and startups across 20+ countries.
 
-Her social media work spans managing several consumer accounts at once, running social for startups and creating current content for a local business. She has also led developer programmes and hackathons, designed peer-learning formats, and hosted technical events in English and Hungarian.
+Her social media work spans managing several consumer accounts at once, running social for startups and building a content production and publishing system for a small business. She has also led developer programmes and hackathons, designed peer-learning formats, and hosted technical events in English and Hungarian.
 
 [Social media and community](#social-media-and-community-management) · [Marketing operations](#marketing-and-communications-strategy) · [Developer ecosystems](#4-developer-education-and-technology-ecosystems) · [Events and programmes](#events-and-programme-delivery)
 
@@ -47,7 +47,7 @@ Her social media work spans managing several consumer accounts at once, running 
 
 ### Social media and community management
 
-- **Current hands-on work — Elefánt Étterem (2026):** creates Facebook and Instagram content for the restaurant, including reopening copy and a weekly menu carousel.
+- **Current work — Elefánt Étterem (2026):** supports the reopening with market research, sales analysis and hands-on Facebook and Instagram production. She is building a system the owners can use to turn voice notes into social content and publish it automatically.
 - **Multi-brand social — Karmamedia and priSMa:** handled ongoing social and community work for concurrent consumer accounts, including Libero, Pedigree and Whiskas. The wider portfolio included Snickers, Libresse, Zewa and GAP. Her work included content calendars, day-to-day content and moderation, campaign handoffs, paid social and recurring client reporting.
 - **Startup and B2B social — TomorrowPeople and Circles Entropy:** handled social media as part of hands-on startup marketing. Examples include LinkedIn Ads for Confee and Purpose&Play, Servo Movement's online presence and company page, and social content for Circles Entropy's go-to-market work. At Dmlab, she worked on communicating data science services through social and other channels.
 - **Social measurement — priSMa:** monitored competing pages for Snickers, Whiskas and Pedigree with weekly snapshots and Excel histories. Delivered recurring client reporting across the SCA and MARS portfolios.
@@ -586,10 +586,15 @@ Kitti has run communications, paid social and fundraising campaigns for nonprofi
 
 Programme and event design, workshop facilitation, expert moderation, technology communication and community development across independent assignments, including POW Lab, WAC, Data Science Klub, Data Café and the Compass AI & Tech Summit.
 
-### Elefánt Étterem — Social media content | 2026–present
+### Elefánt Étterem — Reopening research, business intelligence and marketing automation | Oct 2026–present
 
-- Creates Facebook and Instagram content for a restaurant in Veszprém.
-- Wrote reopening communications for December 2026 and worked on a weekly menu carousel with dish descriptions and prices.
+Kitti supports a family-run restaurant in Veszprém that reopened in December 2026. The team has a small production budget. She handles the day-to-day copy, Canva layouts and short video edits herself, using available imagery.
+
+- **Competitive research:** benchmarked local restaurants' à la carte menus, lunch offers and dine-in versus delivery prices. Built an interactive dashboard to help the owners compare the market and make reopening decisions about the menu and pricing.
+- **Business intelligence:** reviewed the restaurant's eSystem item-sales export and added charts to the sales workbook. She is developing a menu-engineering model that pairs dish sales with ingredient costs as those inputs become available.
+- **Content planning:** built an annual content calendar, a brand book and a year-round photography plan to build a reusable image library. Wrote the reopening copy and produced Facebook and Instagram assets, including a weekly menu carousel and a short menu video.
+- **Content automation in development:** building a workflow that takes a voice note from an owner, generates the requested copy and assets using the brand book and image library, and schedules and publishes posts automatically. The goal is for the owners to run routine updates themselves.
+- **Operational setup:** documented how the team manages access to its digital channels and drafted a reservation intake and tracking workflow.
 
 ### POW Lab Builder Calls (Bitvocation) — Lead Facilitator | Oct–Dec 2026
 
@@ -851,7 +856,7 @@ Yes. She has worked with international teams, communities and audiences in 20+ c
 Hungarian (native) and English (fluent). She understands German and Spanish.
 
 **What has she worked on recently?**
-Kitti creates social content for Elefánt Étterem, facilitates Data Science Klub's expert sessions and developed Data Café. In 2026, she hosted the Compass AI & Tech Summit's Data Stage in English and facilitated POW Lab Builder Calls.
+Kitti supports Elefánt Étterem with reopening research, sales analysis and content automation, facilitates Data Science Klub's expert sessions and developed Data Café. In 2026, she hosted the Compass AI & Tech Summit's Data Stage in English and facilitated POW Lab Builder Calls.
 
 ## 11. Where Kitti fits best
 
@@ -859,10 +864,10 @@ Kitti works across marketing operations, social media, community, ecosystem prog
 
 - **Events and programme management:** hackathons, conferences, summits, retreats and meetups, from concept, speakers and participants to on-the-day delivery and follow-up. Strongest evidence: EasyA × Tezos hackathon in London (260 people, 36 hours), SummerOffice (about 100 people from five continents), Hacker Paradise, Compass Data Stage, Data Café LIVE.
 - **Marketing and communications:** strategy, positioning, launches, PR, paid media, funnels and measurement for startups, technology teams and nonprofits. Strongest evidence: TomorrowPeople, the Dmlab rebrand, KÜRT Academy recruitment funnel, Climate Game On, Beachegg, Liber8, Greenpeace Hungary.
-- **Social media and community management:** current Facebook and Instagram content for Elefánt Étterem, multi-brand social operations at Karmamedia and priSMa, startup social and B2B LinkedIn campaigns, and developer community moderation for Tezos.
+- **Social media and community management:** hands-on Facebook and Instagram content and a publishing workflow in development for Elefánt Étterem, multi-brand social operations at Karmamedia and priSMa, startup social and B2B LinkedIn campaigns, and developer community moderation for Tezos.
 - **Facilitation, hosting and workshop leadership:** peer-learning formats, participatory leadership, cohort programmes, expert talks, retreats and live MC work in English and Hungarian. Strongest evidence: WAC across three seasons, Data Café, Data Science Klub, POW Lab Builder Calls, Art of Hosting, SocialFokus, TED Circles, 7teritő.
 - **Programme and project management, product ownership and recruitment:** turning complex topics into plans, teams and next steps; hiring and managing a product team; participant and applicant screening.
-- **Experiments, data and AI-assisted delivery:** sets up and reviews experiments, defines OKRs, builds reporting workflows and uses AI for research, briefs and prototyping with editorial review.
+- **Experiments, data and AI-assisted delivery:** sets up and reviews experiments, defines OKRs, builds reporting workflows and uses AI for research, briefs and prototyping with editorial review. The Elefánt reopening combines competitive benchmarking, sales analysis and content automation.
 - **Sector experience:** consumer brands, B2B technology, data and AI, developer ecosystems, education, climate, nonprofits and museums.
 - **Working style:** sets clear briefs, coordinates contributors, follows up on decisions and reviews results.
 - **Ways to work together:** full-time, part-time or contract roles, employed or freelance, as well as project sprints (a weekend, a week or a few months of focused work) and one- to two-hour consultations.
