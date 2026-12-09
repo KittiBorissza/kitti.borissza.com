@@ -15,7 +15,7 @@ Updated 9 December 2026.
 | Marketing operations | [Elefánt Étterem](#elefánt-étterem--reopening-research-business-intelligence-and-marketing-automation--oct-2026present) · 2026–present | Built competitive research and content planning for a reopening, reviewed item sales and recovered the restaurant’s Facebook Page. The voice-to-publishing workflow is in development. |
 | Social media | [Karmamedia](#karmamedia--social-media-manager-then-senior-community-manager--through-2014), [priSMa](#prisma--prisma-digital--digital-strategist--may-2014jun-2015) and [TomorrowPeople](#tomorrowpeople--co-founder-digital-strategist--growth-consultant--jun-2015jan-2022) | Ran Libero, Pedigree and Whiskas social accounts in parallel, then worked across startup social, B2B LinkedIn campaigns, client reporting and competitor monitoring. |
 | Community and ecosystem | [TZ Connect / Tezos](#tz-connect--tezos--adoption--community-lead--nov-2021mar-2023--berlin-and-international-programmes) and [We Are Museums](#we-are-museums--wac-call-host--workshop-facilitator--20222024) · 2021–2024 | Built and moderated a developer Discord, ran adoption programmes, helped route hackathon winners to further support and coached museum teams. |
-| Events and facilitation | [Data Café](#data-café--data-café-live--initiator--host--2026) and [EasyA × Tezos](#easya--tezos-hackathon--london-united-kingdom--2627-nov-2022) | Created the Data Café format and ran its pilot and first in-person edition. Led the Tezos side of a 36-hour London hackathon, from challenge design and onboarding to judging, prizes and follow-up. |
+| Events and facilitation | [Data Café](#data-café--data-café-live--initiator--host--2026) and [EasyA × Tezos](#easya--tezos-hackathon--london-united-kingdom--2627-nov-2022) | Created Data Café and ran four online sessions and one in-person edition in Budapest. Led the Tezos side of a 36-hour London hackathon, from challenge design and onboarding to judging, prizes and follow-up. |
 | Product and campaign delivery | [Climate Game On](#climate-game-on--co-founder--product-owner--jan-2018may-2021) · 2018–2021 | Hired and managed a product team, led the first iOS release and directed campaign creative across eight countries. The app passed 3,000 downloads. |
 
 ## Current independent marketing, community and events
@@ -58,9 +58,8 @@ Kitti supports a family-run restaurant in Veszprém that reopened in December 20
 
 - Created a peer-learning format for data professionals and technically curious people. Concept development began around June 2026. Data Science Klub hosts the community.
 - Designed the session flow: participant-generated topics, advance voting, a short panel to introduce questions, small-table discussions, and a check-in and check-out.
-- Ran an online pilot in October 2026 with about 18 people, followed by the first in-person edition, Data Café LIVE, in Budapest on 25 November 2026. Participants said they felt they were both learning and contributing.
+- Ran two online pilots in the summer, followed by two more online sessions and one in-person edition in the winter programme. Data Café LIVE took place in Budapest on 25 November 2026. One online session drew about 18 participants. Participants said they felt they were both learning and contributing.
 - Improved the format after delivery, moving topic voting ahead of the session to protect discussion time.
-- Planned as of 9 December 2026: a December online edition and a longer in-person session in January 2027.
 
 ### AI-augmented marketing and operations
 
