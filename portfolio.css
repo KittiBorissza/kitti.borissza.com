@@ -237,7 +237,7 @@ figcaption {
 .home-page .wordmark:is(:hover, :focus-visible) { text-decoration: none; }
 .home-page :is(.text-link, .fit-shortcut, .case figcaption a),
 .home-page .wordmark:is(:hover, :focus-visible) {
-  background: var(--marker-yellow) left 88% / 100% .34em no-repeat;
+  background: var(--marker-yellow) left center / 100% .9em no-repeat;
   -webkit-box-decoration-break: clone;
   box-decoration-break: clone;
 }
@@ -247,16 +247,16 @@ figcaption {
   color: var(--yellow);
 }
 
-.home-page .hero h1 em { background: var(--marker-yellow) left 86% / 100% .35em no-repeat; }
+.home-page .hero h1 em { background: var(--marker-yellow) left center / 100% .9em no-repeat; }
 .home-page .proof-metric strong {
-  background: var(--proof-marker, var(--marker-yellow)) left 91% / 100% .32em no-repeat;
+  background: var(--proof-marker, var(--marker-yellow)) left center / 100% .9em no-repeat;
 }
 .home-page .scope-records summary:hover strong {
-  background: var(--marker-yellow) left 90% / 100% .31em no-repeat;
+  background: var(--marker-yellow) left center / 100% .9em no-repeat;
 }
 .home-page .filters button[aria-pressed="true"] span {
   color: var(--ink);
-  background: var(--marker-yellow) left 87% / 100% .37em no-repeat, var(--paper);
+  background: var(--marker-yellow) left center / 100% .9em no-repeat, var(--paper);
   padding-inline: .2em;
 }
 
