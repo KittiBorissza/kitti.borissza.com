@@ -39,7 +39,7 @@ h1, h2, h3, h4, p, figure, ul { margin: 0; }
 h1, h2, h3, h4 {
   font-family: var(--display);
   font-weight: 900;
-  letter-spacing: -.06em;
+  letter-spacing: normal;
   line-height: 1;
   overflow-wrap: anywhere;
 }
@@ -120,7 +120,7 @@ button, summary { cursor: pointer; }
 
 .wordmark {
   font: 900 clamp(1.25rem, 3vw, 1.8rem)/1.05 var(--display);
-  letter-spacing: -.06em;
+  letter-spacing: normal;
   text-decoration: none;
 }
 
@@ -145,7 +145,7 @@ nav, .hero-actions, .form-actions, .filters, .case-links {
 }
 
 .hero-copy, .hero-portrait, :is(.lead-story, .case), .career-tools > * { min-width: 0; }
-.hero h1 { font-size: clamp(2.8rem, 11vw, 6.3rem); line-height: .96; letter-spacing: -.078em; }
+.hero h1 { font-size: clamp(2.8rem, 11vw, 6.3rem); line-height: 1.04; letter-spacing: normal; text-wrap: balance; }
 
 .hero h1 em {
   display: block;
@@ -415,7 +415,7 @@ summary:hover > :first-child { text-decoration: underline; text-underline-offset
 
 @media (min-width: 54rem) {
   .hero { grid-template-columns: minmax(0, 1.22fr) minmax(0, .78fr); }
-  .hero h1 { font-size: clamp(3.2rem, 6.65vw, 6rem); }
+  .hero h1 { font-size: clamp(3.1rem, 5.65vw, 5.2rem); }
   .proof-strip { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
   .work-section { grid-template-columns: minmax(0, 1.17fr) minmax(0, .83fr); }
   .case-list, .scope-records { grid-template-columns: repeat(3, minmax(0, 1fr)); }
