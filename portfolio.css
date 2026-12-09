@@ -221,7 +221,7 @@ figcaption {
   background: var(--paper);
 }
 .work-heading, .work-contact, .case-list, .case-list > h3 { grid-column: 1 / -1; }
-.case-list:not(:has(> article:not([hidden]))) { display: none; }
+.case-list:not(:has(> .case:not([hidden]))) { display: none; }
 
 .work-heading {
   display: flex;
@@ -275,17 +275,11 @@ figcaption {
 .lead-copy h3 + p, .case-result, .proof { margin-top: .55rem; }
 :is(.lead-story, .case) .text-link { display: inline-block; margin-top: .55rem; overflow-wrap: anywhere; }
 
-/* Stretch the case study link over the card while keeping source links usable. */
-.linked-project { position: relative; isolation: isolate; }
-.linked-project .project-link::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  cursor: pointer;
-}
-.linked-project a:not(.project-link) { position: relative; z-index: 2; }
-.linked-project:has(.project-link:focus-visible) { outline: 3px solid var(--ink); outline-offset: 4px; }
+/* A single pressable link covers each case study card. */
+.linked-project { text-decoration: none; }
+.linked-project .project-arrow { display: inline-block; line-height: 1; }
+.linked-project:is(:hover, :focus-visible) .project-arrow { background: var(--yellow); }
+.linked-project:active { transform: translate(4px, 4px); box-shadow: 2px 2px 0 var(--ink); }
 
 :is(.case-result, .case .proof:has(strong)) {
   margin-block: .75rem .45rem;
@@ -416,7 +410,7 @@ summary:hover > :first-child { text-decoration: underline; text-underline-offset
     box-shadow: 4px 4px 0 var(--ink);
   }
 
-  :is(.lead-story, .case):hover { transform: translate(-2px, -2px); box-shadow: 10px 10px 0 var(--ink); }
+  :is(.lead-story, .case):hover:not(:active) { transform: translate(-2px, -2px); box-shadow: 10px 10px 0 var(--ink); }
 }
 
 /* Tablet and desktop grids */
