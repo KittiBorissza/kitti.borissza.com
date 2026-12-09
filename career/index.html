@@ -41,7 +41,9 @@ body {
 .contact a { color: var(--link); }
 .tools { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; }
 .toc { margin: 28px 0 8px; max-width: 70ch; }
-.toc h2 { font-size: 1em; margin: 0 0 8px; border: 0; padding: 0; }
+.toc summary { font-weight: 600; cursor: pointer; margin: 0 0 8px; }
+.md blockquote { max-width: 70ch; margin: 0 0 16px; padding-left: 1em; border-left: 3px solid var(--border); color: var(--muted); }
+.md blockquote p:last-child { margin-bottom: 0; }
 .toc ol { margin: 0; padding-left: 1.2em; }
 .toc a { color: var(--link); }
 .top {
@@ -110,11 +112,14 @@ body {
       <p class="contact"><a href="https://www.linkedin.com/in/kittiborissza">LinkedIn</a> · <a href="mailto:borisszakitti@gmail.com">borisszakitti@gmail.com</a></p>
     </div>
     <div class="tools">
-      <button type="button" id="copy">Copy Markdown</button>
-      <a href="../career.md" download="kitti-borissza-career.md">Download</a>
+      <button type="button" id="copy">Copy for AI</button>
+      <a href="../career.md" download="kitti-borissza-career.md">Download Markdown</a>
     </div>
   </header>
-  <nav class="toc" id="toc" aria-label="Sections" hidden></nav>
+  <details class="toc" id="toc" hidden>
+    <summary>Contents</summary>
+    <nav aria-label="Sections"></nav>
+  </details>
   <article id="record" class="md"></article>
 </div>
 <a class="top" href="#top">Back to top</a>
@@ -130,7 +135,7 @@ body {
   }
   function inline(s) {
     s = esc(s);
-    s = s.replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g, function (_, t, u) {
+    s = s.replace(/\[([^\]]+)\]\(((?:https?:\/\/|mailto:|#)[^)\s]+)\)/g, function (_, t, u) {
       return '<a href="' + u + '">' + t + "</a>";
     });
     s = s.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
@@ -139,6 +144,15 @@ body {
   function isHeading(line) { return /^(#{1,6})\s+\S/.test(line); }
   function isList(line) { return /^-\s+/.test(line); }
   function isTable(line) { return /^\|/.test(line); }
+  function isQuote(line) { return /^>(?:\s|$)/.test(line); }
+  function headingId(title, used) {
+    var base = title.toLowerCase().replace(/[^\p{L}\p{N}\p{M}\s_-]/gu, "").replace(/\s/g, "-") || "section";
+    var id = base;
+    var suffix = 1;
+    while (used.has(id)) { id = base + "-" + suffix++; }
+    used.add(id);
+    return id;
+  }
   function splitRow(line) {
     var cells = line.split("|");
     if (cells.length && cells[0].trim() === "") cells.shift();
@@ -151,6 +165,7 @@ body {
   function render(md) {
     var lines = md.replace(/\r\n/g, "\n").split("\n");
     var out = [];
+    var usedIds = new Set();
     var i = 0;
     while (i < lines.length) {
       var line = lines[i];
@@ -159,8 +174,8 @@ body {
         var m = /^(#{1,6})\s+(.*)$/.exec(line);
         var level = m[1].length;
         if (level === 1) { i++; continue; }
-        var id = level === 2 ? " id=\"sec-" + (out.filter(function (x) { return x.indexOf("<h2") === 0; }).length + 1) + "\"" : "";
-        out.push("<h" + level + id + ">" + inline(m[2]) + "</h" + level + ">");
+        var id = headingId(m[2], usedIds);
+        out.push("<h" + level + " id=\"" + id + "\">" + inline(m[2]) + "</h" + level + ">");
         i++;
         continue;
       }
@@ -193,8 +208,20 @@ body {
         }
         continue;
       }
+      if (isQuote(line)) {
+        var quote = [];
+        while (i < lines.length && isQuote(lines[i])) {
+          quote.push(lines[i].replace(/^>\s?/, ""));
+          i++;
+        }
+        var paragraphs = quote.join("\n").split(/\n{2,}/).filter(Boolean);
+        out.push("<blockquote>" + paragraphs.map(function (paragraph) {
+          return "<p>" + inline(paragraph.replace(/\n/g, " ")) + "</p>";
+        }).join("") + "</blockquote>");
+        continue;
+      }
       var para = [line.trim()];
-      while (i + 1 < lines.length && lines[i + 1].trim() && !isHeading(lines[i + 1]) && !isList(lines[i + 1]) && !isTable(lines[i + 1])) {
+      while (i + 1 < lines.length && lines[i + 1].trim() && !isHeading(lines[i + 1]) && !isList(lines[i + 1]) && !isTable(lines[i + 1]) && !isQuote(lines[i + 1])) {
         i++;
         para.push(lines[i].trim());
       }
@@ -238,12 +265,24 @@ body {
     record.innerHTML = render(career);
     var heads = record.querySelectorAll("h2");
     if (heads.length) {
-      var nav = document.getElementById("toc");
-      var list = "<h2>Contents</h2><ol>" + Array.prototype.map.call(heads, function (h) {
-        return "<li><a href=\"#" + h.id + "\">" + h.textContent + "</a></li>";
-      }).join("") + "</ol>";
-      nav.innerHTML = list;
-      nav.hidden = false;
+      var contents = document.getElementById("toc");
+      var list = document.createElement("ol");
+      heads.forEach(function (heading) {
+        var item = document.createElement("li");
+        var link = document.createElement("a");
+        link.href = "#" + heading.id;
+        link.textContent = heading.textContent;
+        item.appendChild(link);
+        list.appendChild(item);
+      });
+      contents.querySelector("nav").appendChild(list);
+      contents.hidden = false;
+    }
+    if (location.hash) {
+      var target = Array.from(record.querySelectorAll("[id]")).find(function (heading) {
+        return location.hash === "#" + heading.id || location.hash === "#" + encodeURIComponent(heading.id);
+      });
+      if (target) target.scrollIntoView();
     }
   }).catch(function () {
     record.textContent = "The record did not load. Use Download.";
@@ -261,7 +300,7 @@ body {
       if (!ok) return;
       copyBtn.textContent = "Copied";
       window.clearTimeout(timer);
-      timer = window.setTimeout(function () { copyBtn.textContent = "Copy Markdown"; }, 1600);
+      timer = window.setTimeout(function () { copyBtn.textContent = "Copy for AI"; }, 1600);
     });
   });
 })();
