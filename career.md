@@ -272,7 +272,7 @@ The portfolio also includes **Hungarian Telekom, McDonald's, CIB, Fundamenta and
 
 Kitti co-founded TomorrowPeople, a Budapest and Barcelona freelance marketing and communications collective, in parallel with SocialFokus. Her work combined campaign planning with hands-on execution for startup clients, including social media, paid acquisition, content, reporting and coordination with specialists. Colleagues covered complementary strategy, copywriting, account management and creative work. The collective also offered email marketing, websites, crowdfunding, PR and workshops.
 
-Examples include managing Servo Movement's online presence, running LinkedIn Ads for Confee and Purpose&Play, and working across content and social channels for Dmlab. Kitti created LinkedIn company pages for TomorrowPeople, Sparklab by NN and Purpose&Play. She tested messaging and acquisition ideas, reviewed results and adjusted campaigns. Public reference: [TomorrowPeople](https://www.facebook.com/tmrwppl/).
+Examples include managing Servo Movement's online presence, running LinkedIn Ads for Confee and Purpose&Play, and working across content and social channels for Dmlab. Kitti created LinkedIn company pages for TomorrowPeople, Sparklab by NN and Purpose&Play. She tested messaging and acquisition ideas, reviewed results and adjusted campaigns. [TomorrowPeople case study](./work/tomorrowpeople/)
 
 ### Dmlab — B2B data science and technology consultancy marketing
 
@@ -371,7 +371,7 @@ Public references: [Startup Safary Budapest profile](https://startupsafarybudape
 
 ### Wasabi Wallet — Bitcoin wallet communications
 
-- Worked on communications campaigns for Wasabi Wallet through TomorrowPeople.
+- Worked on communications strategy for Wasabi Wallet through TomorrowPeople.
 
 ### Drone IQ and SaveSarah — startup representation
 
