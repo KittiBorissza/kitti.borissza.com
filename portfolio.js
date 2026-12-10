@@ -116,6 +116,7 @@
     draftVersion += 1;
     posting.setCustomValidity('');
     result.hidden = true;
+    generate.textContent = 'Generate prompt';
     resetCopyButton();
     status.textContent = '';
   });
@@ -140,6 +141,7 @@
     output.value = buildPrompt(job, careerRecord, mode);
     resetCopyButton();
     result.hidden = false;
+    generate.textContent = 'Generated ↓';
     status.textContent = careerRecord
       ? 'Prompt ready. The full public career record is included.'
       : 'Prompt ready with the link to the public career record.';
