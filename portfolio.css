@@ -76,7 +76,7 @@ button, summary { cursor: pointer; }
 
 .skip:focus { transform: none; }
 
-.masthead, .hero, .work-section, .case-list, .career-tools, .scope, .footer,
+.masthead, .hero, .work-section, .career-tools, .scope, .footer,
 :is(.proof-card, .case), .role-fit, .scope-records details {
   border: var(--border);
   box-shadow: var(--shadow);
@@ -338,8 +338,10 @@ figcaption {
   overflow-wrap: anywhere;
 }
 
-.case-list { padding: var(--pad); background: var(--paper); }
 .case-list > h3 { font-size: clamp(1.9rem, 4.8vw, 3.5rem); }
+.broadcast-project { padding-top: var(--gap); border-top: 1px solid var(--graphite); }
+.broadcast-project h3 { font-size: clamp(1.6rem, 3vw, 2.25rem); }
+.broadcast-project p { margin-top: .55rem; }
 
 /* Career links and interactive job-fit form */
 .career-tools {
