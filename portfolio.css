@@ -358,6 +358,16 @@ body:not(.home-page) summary:hover > :first-child { text-decoration: underline; 
 .fit-mode-options small { display: block; font-weight: 520; line-height: 1.25; }
 .form-actions, .prompt-result { margin-top: .9rem; }
 .status:not(:empty) { margin-top: .65rem; font-weight: 720; }
+#copy-prompt {
+  min-width: 9rem;
+  touch-action: manipulation;
+  transition: transform 110ms ease, box-shadow 110ms ease, background-color 140ms ease;
+}
+#copy-prompt:is(:active, [data-state="copying"], [data-state="copied"]) {
+  transform: translate(4px, 4px);
+  box-shadow: 2px 2px 0 var(--ink);
+}
+#copy-prompt[data-state="copied"] { background-color: var(--green); }
 
 /* Expandable counts */
 .scope-records {
@@ -465,5 +475,5 @@ body:not(.home-page) summary:hover > :first-child { text-decoration: underline; 
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .button, .filters button, .masthead nav a, .footer nav a, .proof-card { transition: none; }
+  .button, .filters button, .masthead nav a, .footer nav a, .proof-card, #copy-prompt { transition: none; }
 }

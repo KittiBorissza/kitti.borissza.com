@@ -107,11 +107,16 @@
 
   loadCareerRecord();
 
+  function resetCopyButton() {
+    delete copy.dataset.state;
+    copy.textContent = 'Copy prompt';
+  }
+
   form.addEventListener('input', () => {
     draftVersion += 1;
     posting.setCustomValidity('');
     result.hidden = true;
-    copy.textContent = 'Copy prompt';
+    resetCopyButton();
     status.textContent = '';
   });
 
@@ -133,7 +138,7 @@
       if (version !== draftVersion) return;
     }
     output.value = buildPrompt(job, careerRecord, mode);
-    copy.textContent = 'Copy prompt';
+    resetCopyButton();
     result.hidden = false;
     status.textContent = careerRecord
       ? 'Prompt ready. The full public career record is included.'
@@ -141,29 +146,43 @@
     copy.focus();
   });
 
+  function selectPrompt() {
+    output.focus({ preventScroll: true });
+    output.select();
+    output.setSelectionRange(0, output.value.length);
+  }
+
   copy.addEventListener('click', async () => {
     const prompt = output.value;
+    if (!prompt || result.hidden || copy.dataset.state === 'copying') return;
     const version = draftVersion;
+    copy.dataset.state = 'copying';
+    copy.textContent = 'Copying…';
+
+    // Try the selected text while still in the original tap handler.
+    selectPrompt();
+    let copied = false;
     try {
-      await navigator.clipboard.writeText(prompt);
+      copied = document.execCommand('copy');
     } catch {
-      if (version !== draftVersion) return;
-      output.focus();
-      output.select();
-      output.setSelectionRange(0, prompt.length);
-      let copied = false;
+      // Some browsers only expose the async Clipboard API.
+    }
+    if (!copied && navigator.clipboard?.writeText) {
       try {
-        copied = document.execCommand('copy');
+        await navigator.clipboard.writeText(prompt);
+        copied = true;
       } catch {
-        // Keep the text selected when automatic copying is unavailable.
+        // The text remains available for manual copying.
       }
-      if (!copied) {
-        status.textContent = 'The prompt is selected. Use your device’s Copy command.';
-        return;
-      }
-      copy.focus();
     }
     if (version !== draftVersion) return;
+    if (!copied) {
+      resetCopyButton();
+      status.textContent = 'Automatic copy was blocked. The prompt is selected. Use your device’s Copy command.';
+      return;
+    }
+    copy.focus({ preventScroll: true });
+    copy.dataset.state = 'copied';
     copy.textContent = 'Copied';
     status.textContent = 'Paste the prompt into your AI tool.';
   });
