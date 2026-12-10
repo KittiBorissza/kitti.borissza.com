@@ -276,6 +276,8 @@ Examples include managing Servo Movement's online presence, running LinkedIn Ads
 
 ### Dmlab — B2B data science and technology consultancy marketing
 
+[Case study](./work/dmlab/)
+
 Dmlab is a data science agency.
 
 - Led the rebrand and the marketing strategy and project management.
@@ -403,6 +405,8 @@ Kitti co-founded SocialFokus, a social-innovation community, in parallel with To
 - **Communications:** SocialFokus media outreach (2016) and nonprofit technology support, including Google for Nonprofits and Ad Grants coordination with NIOK (CivilTech, 2017).
 
 ### SummerOffice — Co-creator, pop-up coliving and community programme | Jun–Sep 2017
+
+[Case study](./work/summeroffice/)
 
 - Co-created, with the SocialFokus team, a three-month pop-up coliving community in rural Hungary (Kővágóörs, Káli Medence) for international remote workers. It brought together about **100 people from five continents**.
 - Handled kickoff communications, programme and community facilitation, coworking, workshops and retreats.
