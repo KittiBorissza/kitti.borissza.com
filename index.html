@@ -18,6 +18,32 @@
   <link rel="stylesheet" href="./work/case-studies.css?v=tech-events-1">
   <script defer src="./work/logo-carousel.js"></script>
   <script defer src="./portfolio.js?v=3"></script>
+  <style>
+    /* Homepage editorial archive: preserve the existing palette and typography. */
+    .home-page a, .home-page a:is(:hover, :focus-visible, :active) { text-decoration: none; }
+    .press-section { display: grid; gap: var(--gap); margin-block: var(--gap); padding: var(--pad); border: var(--border); box-shadow: var(--shadow); }
+    .press-intro { display: grid; align-content: start; gap: .75rem; min-width: 0; }
+    .press-kicker { font-weight: 720; font-size: .82rem; letter-spacing: .07em; text-transform: uppercase; }
+    .press-intro h2 { font-size: clamp(2.6rem, 6vw, 4.65rem); line-height: 1.04; }
+    .press-intro h2 span { background: var(--marker-pink) left center / 100% .87em no-repeat; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+    .press-intro p { max-width: 34ch; }
+    .press-list { list-style: none; padding: 0; min-width: 0; }
+    .press-list li { border-top: 2px solid var(--ink); }
+    .press-list li:last-child { border-bottom: 2px solid var(--ink); }
+    .press-entry { display: grid; grid-template-columns: 3.2rem minmax(0, 1fr) 1.5rem; gap: .55rem; padding: .8rem 0; align-items: start; }
+    .press-year { font-weight: 720; font-variant-numeric: tabular-nums; font-size: .85rem; padding-top: .13rem; }
+    .press-entry strong { display: inline; font: 900 clamp(1.05rem, 2.4vw, 1.5rem)/1.15 var(--display); overflow-wrap: anywhere; }
+    .press-entry small { display: block; font-size: .83rem; margin-top: .28rem; line-height: 1.35; }
+    .press-arrow { font: 900 1.25rem/1.1 var(--display); text-align: center; }
+    .press-entry:is(:hover, :focus-visible) strong { background: var(--marker-yellow) left center / 100% .85em no-repeat; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+    .press-entry:is(:hover, :focus-visible) .press-arrow { background: var(--ink); color: var(--paper); }
+    .press-archive { margin-top: .9rem; }
+    .press-archive summary { width: fit-content; list-style: none; font-weight: 720; padding: .25rem .15rem; background: var(--marker-green) left center / 100% .85em no-repeat; }
+    .press-archive summary::after { content: " +"; }
+    .press-archive[open] summary::after { content: " −"; }
+    .press-archive .press-list { margin-top: .7rem; }
+    @media (min-width: 54rem) { .press-section { grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); } }
+  </style>
 </head>
 <body class="home-page">
   <a class="skip" href="#main">Skip to content</a>
@@ -271,6 +297,34 @@
             <small>Eisenstadt · Winning pitch for Plan@</small>
           </li>
         </ul>
+      </div>
+    </section>
+
+    <!-- Personal media and public speaking, part of the homepage story -->
+    <section class="press-section wrap" aria-labelledby="press-heading">
+      <div class="press-intro">
+        <p class="press-kicker">In print · On air · On stage</p>
+        <h2 id="press-heading">On the <span>record.</span></h2>
+        <p>From early social media research to digital nomad communities and live radio. A few things I’ve talked and written about along the way.</p>
+      </div>
+      <div>
+        <ul class="press-list" role="list">
+          <li><a class="press-entry" href="https://www.kobo.com/es/es/ebook/fdn-life-freelance-digital-nomad-magazine-issue-1-may-june-2019-1"><span class="press-year">2019</span><span><strong>Digital Nomad: Kitti Borissza</strong><small>FDN Life Magazine · International profile · Issue listing</small></span><span class="press-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a class="press-entry" href="https://www.hrenko.hu/blog/ne-legy-egy-a-milliobol-digital-branding-a-kastely-falai-kozott"><span class="press-year">2017</span><span><strong>Mission-driven marketing</strong><small>HRENKO · Digital Branding Conference · Talk recap</small></span><span class="press-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a class="press-entry" href="https://tilos.hu/show/7terito"><span class="press-year">Radio</span><span><strong>7térítő</strong><small>Tilos Rádió · Live radio host · Show archive</small></span><span class="press-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a class="press-entry" href="https://m.kreativ.hu/cikk/a_bankreklamok_alig_mobilizalnak"><span class="press-year">2010</span><span><strong>Bank Buzz</strong><small>Kreatív / Sanoma · Financial communications conference · Speaker</small></span><span class="press-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+        <details class="press-archive">
+          <summary>More from the archive</summary>
+          <ul class="press-list" role="list">
+          <li><a class="press-entry" href="https://compassaitechsummit.com/speakers/"><span class="press-year">2026</span><span><strong>Compass AI &amp; Tech Summit</strong><small>English Data Stage · Host</small></span><span class="press-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a class="press-entry" href="https://medium.com/plan-blog/sustainable-habits-of-digital-nomads-5b0733794a98"><span class="press-year">2020</span><span><strong>Sustainable habits of digital nomads</strong><small>Medium · Article</small></span><span class="press-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a class="press-entry" href="https://medium.com/@kittiborissza/i-completely-disoriented-myself-to-find-my-center-a-year-of-traveling-around-the-world-46db20955da2"><span class="press-year">2020</span><span><strong>A year of traveling around the world as a community facilitator</strong><small>Medium · Article</small></span><span class="press-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a class="press-entry" href="https://m.kreativ.hu/szerzo.php?w_id=10752"><span class="press-year">2016</span><span><strong>A társadalmi vállalkozásokba is lehet pénzt fektetni</strong><small>Kreatív · Profile · Publication archive</small></span><span class="press-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a class="press-entry" href="https://tilos.hu/show/3-utas/mixes"><span class="press-year">2015</span><span><strong>Borissza Kitti és Nagy Ákos – a kutyákról</strong><small>Tilos Rádió · 3. utas · Guest appearance</small></span><span class="press-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a class="press-entry" href="https://medium.com/@kittiborissza"><span class="press-year">2015–20</span><span><strong>Personal writing</strong><small>Medium · Author archive</small></span><span class="press-arrow" aria-hidden="true">↗</span></a></li>
+          </ul>
+        </details>
       </div>
     </section>
 
