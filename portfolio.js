@@ -155,24 +155,31 @@
   copy.addEventListener('click', async () => {
     const prompt = output.value;
     if (!prompt || result.hidden || copy.dataset.state === 'copying') return;
+    if (copy.dataset.state === 'select') {
+      selectPrompt();
+      return;
+    }
+
     const version = draftVersion;
     copy.dataset.state = 'copying';
     copy.textContent = 'Copying…';
 
+    let timeout;
     try {
-      const clipboard = navigator.clipboard;
-      if (clipboard?.write && typeof ClipboardItem === 'function') {
-        const text = new Blob([prompt], { type: 'text/plain' });
-        await clipboard.write([new ClipboardItem({ 'text/plain': text })]);
-      } else {
-        await clipboard.writeText(prompt);
-      }
+      const write = navigator.clipboard.writeText(prompt);
+      const deadline = new Promise((_, reject) => {
+        timeout = setTimeout(() => reject(new Error('Clipboard write timed out')), 1500);
+      });
+      await Promise.race([write, deadline]);
     } catch {
       if (version !== draftVersion) return;
-      resetCopyButton();
+      copy.dataset.state = 'select';
+      copy.textContent = 'Select prompt';
       selectPrompt();
-      status.textContent = 'Automatic copy was blocked. The prompt is selected. Use your device’s Copy command.';
+      status.textContent = 'The prompt is selected. Use your device’s Copy command.';
       return;
+    } finally {
+      clearTimeout(timeout);
     }
     if (version !== draftVersion) return;
     copy.dataset.state = 'copied';
