@@ -76,7 +76,7 @@ button, summary { cursor: pointer; }
 
 .skip:focus { transform: none; }
 
-.masthead, .hero, .career-tools, .scope, .footer,
+.masthead, .hero, .scope, .footer,
 .proof-card, .role-fit, .scope-records details {
   border: var(--border);
   box-shadow: var(--shadow);
@@ -145,7 +145,7 @@ nav, .hero-actions, .form-actions, .filters {
   background: var(--paper);
 }
 
-.hero-copy, .hero-portrait, .career-tools > * { min-width: 0; }
+.hero-copy, .hero-portrait { min-width: 0; }
 .hero h1 { font-size: clamp(2.8rem, 11vw, 6.3rem); line-height: 1.04; letter-spacing: normal; text-wrap: balance; }
 
 .hero h1 em {
@@ -257,7 +257,7 @@ figcaption {
 }
 
 /* Portfolio filters and project cards */
-.career-tools, .scope { margin-block: var(--gap); padding: var(--pad); }
+.scope { margin-block: var(--gap); padding: var(--pad); }
 .work-section { margin-block: var(--gap); }
 .work-section .filters { margin-bottom: var(--gap); }
 
@@ -288,23 +288,15 @@ figcaption {
 
 .linked-project:active { transform: translate(4px, 4px); box-shadow: 2px 2px 0 var(--ink); }
 
-/* Career links and interactive job-fit form */
-.career-tools {
-  display: grid;
-  gap: var(--gap);
-  align-items: start;
-  background: var(--paper);
-}
-
+/* Job-fit prompts */
 .role-fit {
-  padding: clamp(.85rem, 2.5vw, 1.5rem);
+  margin-block: var(--gap);
   background: var(--paper);
 }
 
 .role-fit summary {
   min-height: 3rem;
-  padding: .65rem;
-  border: var(--inner-border);
+  padding: var(--pad);
   background: var(--graphite);
   color: var(--paper);
   display: grid;
@@ -333,23 +325,37 @@ summary::-webkit-details-marker { display: none; }
 details[open] > summary .disclosure, .scope-records details[open] summary > span[aria-hidden] { transform: rotate(45deg); }
 body:not(.home-page) summary:hover > :first-child { text-decoration: underline; text-underline-offset: .18em; }
 
-.fit-panel { margin-top: 1.15rem; padding-top: 1rem; border-top: var(--inner-border); }
+.fit-panel { padding: var(--pad); }
 .fit-panel label { display: block; margin-bottom: .35rem; font-weight: 720; }
 
 .fit-panel textarea {
   display: block;
-  width: calc(100% - 6px);
+  width: 100%;
   min-height: 7rem;
   padding: .65rem;
-  border: var(--border);
+  border: 2px solid var(--ink);
   border-radius: 0;
-  box-shadow: var(--compact-shadow);
   background: var(--paper);
   color: var(--ink);
   resize: vertical;
 }
 
-.fit-panel textarea::placeholder { opacity: 1; color: var(--ink); }
+.fit-panel textarea::placeholder { color: #555; }
+.fit-modes { min-width: 0; margin: .9rem 0 0; padding: 0; border: 0; }
+.fit-modes legend { margin-bottom: .35rem; padding: 0; font-weight: 720; }
+.fit-mode-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem; }
+.fit-mode-options label {
+  display: flex;
+  align-items: start;
+  gap: .4rem;
+  margin: 0;
+  padding: .5rem;
+  border: 1px solid var(--ink);
+  cursor: pointer;
+}
+.fit-mode-options label:has(input:checked) { background: var(--marker-yellow); }
+.fit-mode-options input { margin: .32rem 0 0; accent-color: var(--ink); }
+.fit-mode-options small { display: block; font-weight: 520; line-height: 1.25; }
 .form-actions, .prompt-result { margin-top: .9rem; }
 .status:not(:empty) { margin-top: .65rem; font-weight: 720; }
 

@@ -14,10 +14,10 @@
   <meta property="og:image" content="https://kitti.borissza.com/assets/portfolio/compass-host.webp">
   <meta property="og:image:alt" content="Kitti Borissza, Data Stage host at Compass AI &amp; Tech Summit">
   <link rel="preload" href="./assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="./portfolio.css?v=project-filters-1">
+  <link rel="stylesheet" href="./portfolio.css?v=assess-modes-1">
   <link rel="stylesheet" href="./work/case-studies.css?v=tech-events-1">
   <script defer src="./work/logo-carousel.js"></script>
-  <script defer src="./portfolio.js?v=3"></script>
+  <script defer src="./portfolio.js?v=assess-modes-1"></script>
   <style>
     /* Homepage editorial archive: preserve the existing palette and typography. */
     .home-page a, .home-page a:is(:hover, :focus-visible, :active) { text-decoration: none; }
@@ -75,6 +75,46 @@
       </figure>
     </section>
 
+    <details class="role-fit wrap" id="role-fit" open>
+      <summary>
+        <span>Assess my fit for your role</span>
+        <span class="fit-summary-description">Create an AI prompt from your job posting and my public career record.</span>
+        <span class="disclosure" aria-hidden="true">+</span>
+      </summary>
+      <div class="fit-panel">
+        <form id="fit-form">
+          <label for="job-posting">Job posting</label>
+          <textarea id="job-posting" name="posting" rows="4" spellcheck="false" placeholder="Paste the job description here" required></textarea>
+          <fieldset class="fit-modes">
+            <legend>Assessment style</legend>
+            <div class="fit-mode-options">
+              <label>
+                <input type="radio" name="mode" value="objective" checked>
+                <span><strong>Objective</strong><small>What I’d bring and what to verify</small></span>
+              </label>
+              <label>
+                <input type="radio" name="mode" value="advocate">
+                <span><strong>Advocate</strong><small>The strongest case for hiring me</small></span>
+              </label>
+            </div>
+          </fieldset>
+          <div class="form-actions">
+            <button type="submit" class="button">Generate prompt</button>
+            <a class="text-link" href="./career.md">View career.md</a>
+          </div>
+        </form>
+        <div id="prompt-result" class="prompt-result" hidden>
+          <label for="generated-prompt">Your assessment prompt</label>
+          <textarea id="generated-prompt" rows="6" readonly spellcheck="false"></textarea>
+          <div class="form-actions">
+            <button type="button" class="button" id="copy-prompt">Copy prompt</button>
+          </div>
+        </div>
+        <p id="prompt-status" class="status" role="status"></p>
+        <noscript><p>Paste your job posting and <a href="./career.md">my public career record</a> into your AI tool to assess the match.</p></noscript>
+      </div>
+    </details>
+
     <section id="work" class="work-section wrap" aria-label="Projects">
       <div class="filters" role="group" aria-label="Filter projects" aria-controls="project-grid" hidden>
         <button type="button" data-filter="all" aria-pressed="true"><span>All work</span></button>
@@ -131,38 +171,6 @@
         </a>
       </div>
     </section>
-
-    <!-- Job-fit prompt generator -->
-    <section class="career-tools wrap" aria-label="Job-fit tool">
-      <details class="role-fit" id="role-fit">
-        <summary>
-          <span>Assess my full career record against your job description</span>
-          <span class="fit-summary-description">Paste a job description to generate an assessment prompt using my public career record.</span>
-          <span class="disclosure" aria-hidden="true">+</span>
-        </summary>
-        <div class="fit-panel">
-          <form id="fit-form">
-            <label for="job-posting">Job posting</label>
-            <textarea id="job-posting" name="posting" rows="5" spellcheck="false" placeholder="Paste the job description here" required></textarea>
-            <div class="form-actions">
-              <button type="submit" class="button">Generate prompt</button>
-              <a class="text-link" href="./career.md">View career.md</a>
-            </div>
-          </form>
-          <div id="prompt-result" class="prompt-result" hidden>
-            <label for="generated-prompt">Your assessment prompt</label>
-            <textarea id="generated-prompt" rows="6" readonly spellcheck="false"></textarea>
-            <div class="form-actions">
-              <button type="button" class="button" id="copy-prompt">Copy prompt</button>
-              <span>Paste it into your AI tool.</span>
-            </div>
-          </div>
-          <p id="prompt-status" class="status" role="status"></p>
-          <noscript><p>Paste your job posting and <a href="./career.md">my public career record</a> into your AI tool to assess the match.</p></noscript>
-        </div>
-      </details>
-    </section>
-
 
     <section class="study-panel tech-events wrap" id="tech-events" aria-labelledby="tech-events-heading">
       <h2 class="section-title" id="tech-events-heading">Tech events</h2>
