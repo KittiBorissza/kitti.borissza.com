@@ -15,6 +15,22 @@
   <link rel="stylesheet" href="../../portfolio.css?v=neon-white-1">
   <link rel="stylesheet" href="../../work/case-studies.css">
   <style>
+    .data-cafe-portrait { width: 100%; max-width: 24rem; justify-self: center; }
+    .data-cafe-portrait-window { position: relative; overflow: hidden; aspect-ratio: 4 / 3; }
+    /* Show the 224 × 168 region at (680, 318) of the gallery's 1040 × 780 frame. */
+    .data-cafe-portrait-source {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 464.2857%;
+      transform: translate(-65.3846%, -40.7692%);
+    }
+    .data-cafe-portrait-source img {
+      display: block;
+      aspect-ratio: auto;
+      border: 0;
+      box-shadow: none;
+    }
     .data-cafe-photos figure { margin: 0; }
     .data-cafe-photos img { display: block; width: 100%; height: auto; }
     .data-cafe-photo-frame { position: relative; border: var(--inner-border); }
@@ -54,12 +70,21 @@
   <main id="main" class="studies wrap">
     <div class="study-nav"><a class="text-link" href="../../#work">Back to selected work</a></div>
     <article aria-labelledby="study-title">
-      <section class="hero study-text-hero" aria-labelledby="study-title">
+      <section class="hero" aria-labelledby="study-title">
         <div class="hero-copy">
           <div class="study-meta"><p class="category">Data Café</p><p class="category">2026</p></div>
           <h1 id="study-title">The audience brings the questions</h1>
           <p>I designed and hosted a peer-learning format for Data Science Klub, from online pilots to a live edition in Budapest.</p>
         </div>
+        <figure class="hero-portrait data-cafe-portrait">
+          <div class="data-cafe-portrait-window">
+            <div class="data-cafe-portrait-source">
+              <img class="data-cafe-photo-monochrome" src="../../assets/portfolio/data-cafe/budapest-panel-detail.webp" width="2080" height="1560" alt="Kitti Borissza smiling at the lectern during the Data Café LIVE panel" fetchpriority="high" decoding="async">
+              <img class="data-cafe-panel-colour" src="../../assets/portfolio/data-cafe/budapest-panel-detail.webp" width="2080" height="1560" alt="" aria-hidden="true" decoding="async">
+            </div>
+          </div>
+          <figcaption>Data Café LIVE · Budapest, 25 November 2026</figcaption>
+        </figure>
       </section>
 
       <div class="study-panels">
