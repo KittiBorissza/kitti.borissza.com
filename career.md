@@ -550,8 +550,9 @@ Kitti has run communications, paid social and fundraising campaigns for nonprofi
 
 - BA in International and Business Communication, Budapest College of Communication (now Budapest Metropolitan University), 2009.
 - KÜRT Academy Data Science training, 2016.
-- University of Nicosia, Digital Currencies MOOC, 2026 (96.5%).
-- BlueDot Impact AI safety courses: AGI Strategy and The Future of AI.
+- University of Nicosia, Mastering Web3 (Introductory Track), certificate issued 15 April 2026 (score 96.5).
+- Unit University, Unit Masters, Cohort 6, certificate of completion with distinction, 2021.
+- BlueDot Impact, AGI Strategy, in progress.
 - !gen social-enterprise founding course.
 - Art of Hosting training in Bulgaria, followed by Hungarian local events.
 - Languages: Hungarian (native), English (fluent). Understands German and Spanish.

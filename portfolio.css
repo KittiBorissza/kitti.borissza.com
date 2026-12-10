@@ -76,7 +76,7 @@ button, summary { cursor: pointer; }
 
 .skip:focus { transform: none; }
 
-.masthead, .hero, .scope, .footer,
+.masthead, .hero, .footer,
 .proof-card, .role-fit, .scope-records details {
   border: var(--border);
   box-shadow: var(--shadow);
@@ -257,7 +257,7 @@ figcaption {
 }
 
 /* Portfolio filters and project cards */
-.scope { margin-block: var(--gap); padding: var(--pad); }
+.scope, .schools { margin-block: var(--gap); }
 .work-section { margin-block: var(--gap); }
 .work-section .filters { margin-bottom: var(--gap); }
 
@@ -359,16 +359,13 @@ body:not(.home-page) summary:hover > :first-child { text-decoration: underline; 
 .form-actions, .prompt-result { margin-top: .9rem; }
 .status:not(:empty) { margin-top: .65rem; font-weight: 720; }
 
-/* Expandable statistics and contact links */
-.scope { background: var(--paper); }
-.scope-layout { display: grid; gap: var(--gap); }
-.scope-layout > div > p { margin-top: .45rem; }
-
+/* Expandable counts */
 .scope-records {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   align-items: start;
   gap: var(--gap);
+  margin-top: var(--gap);
 }
 
 .scope-records details { min-width: 0; padding: .7rem; background: var(--paper); }
@@ -394,7 +391,52 @@ body:not(.home-page) summary:hover > :first-child { text-decoration: underline; 
 }
 
 .scope-records summary > span[aria-hidden] { position: absolute; inset: .1rem 0 auto auto; }
-.scope-records details p { margin-top: .7rem; padding-top: .65rem; border-top: var(--inner-border); overflow-wrap: anywhere; }
+.scope-records details > :is(p, ul) { margin-top: .7rem; padding-top: .65rem; border-top: var(--inner-border); overflow-wrap: anywhere; }
+.scope-records details > ul { padding-inline-start: 1.15rem; }
+.scope-records li + li { margin-top: .45rem; }
+
+/* Schools and certificate scans */
+.school-records, .certificate-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  gap: var(--gap);
+}
+.school-records { padding: 0; margin-top: var(--gap); list-style: none; }
+.school-records li { padding-top: .6rem; border-top: 2px solid var(--ink); }
+.school-records :is(strong, span) { display: block; }
+.school-records strong { font-size: 1.12rem; }
+.schools > h3 { margin: var(--gap) 0 .85rem; font-size: clamp(1.6rem, 3vw, 2.4rem); }
+.certificate {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  min-width: 0;
+  border: var(--inner-border);
+  box-shadow: var(--compact-shadow);
+}
+.certificate-mat {
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  place-items: center;
+  aspect-ratio: 1.45;
+  padding: clamp(.85rem, 3vw, 2rem);
+  background: var(--certificate-mat);
+}
+.certificate-unic { --certificate-mat: #e4f4de; }
+.certificate-unit { --certificate-mat: #f0e9fb; }
+.certificate-mat img {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: contain;
+  filter: none;
+}
+.certificate-caption { padding: clamp(.8rem, 2.5vw, 1.25rem); }
+.certificate-caption > span:first-child { font-size: .88rem; font-weight: 720; }
+.certificate-caption h4 { margin: .4rem 0 .55rem; font-size: clamp(1.35rem, 2.6vw, 2rem); }
+.certificate-caption h4 small { display: block; margin-top: .25rem; font: 520 1rem/1.3 var(--body); }
+.certificate-result { font-weight: 720; }
+.certificate-caption .text-link { display: table; margin-top: .55rem; }
+
 .footer { margin-block: var(--gap) calc(var(--gap) + .5rem); background: var(--graphite); color: var(--paper); }
 
 @media (hover: hover) and (pointer: fine) {
