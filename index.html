@@ -14,7 +14,7 @@
   <meta property="og:image" content="https://kitti.borissza.com/assets/portfolio/compass-host.webp">
   <meta property="og:image:alt" content="Kitti Borissza, Data Stage host at Compass AI &amp; Tech Summit">
   <link rel="preload" href="./assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="./portfolio.css?v=project-layout-1">
+  <link rel="stylesheet" href="./portfolio.css?v=project-filters-1">
   <link rel="stylesheet" href="./work/case-studies.css?v=tech-events-1">
   <script defer src="./work/logo-carousel.js"></script>
   <script defer src="./portfolio.js?v=3"></script>
@@ -75,71 +75,61 @@
       </figure>
     </section>
 
-    <!-- Proof cards and links to the longer stories -->
-    <section id="work" class="work-section wrap" aria-labelledby="work-heading">
-      <div class="work-heading">
-        <h2 class="section-title" id="work-heading">Selected work</h2>
-        <div class="filters" role="group" aria-label="Filter projects" hidden>
-          <button type="button" data-filter="all" aria-pressed="true"><span>All work</span></button>
-          <button type="button" data-filter="events" aria-pressed="false"><span>Hosting &amp; facilitation</span></button>
-          <button type="button" data-filter="digital" aria-pressed="false"><span>Social &amp; digital</span></button>
-          <button type="button" data-filter="comms" aria-pressed="false"><span>B2B, PR &amp; media</span></button>
-        </div>
-        <p id="filter-status" class="visually-hidden" role="status"></p>
+    <section id="work" class="work-section wrap" aria-label="Projects">
+      <div class="filters" role="group" aria-label="Filter projects" aria-controls="project-grid" hidden>
+        <button type="button" data-filter="all" aria-pressed="true"><span>All work</span></button>
+        <button type="button" data-filter="events" aria-pressed="false"><span>Hosting &amp; facilitation</span></button>
+        <button type="button" data-filter="digital" aria-pressed="false"><span>Social &amp; digital</span></button>
+        <button type="button" data-filter="comms" aria-pressed="false"><span>B2B, PR &amp; media</span></button>
       </div>
+      <p id="filter-status" class="visually-hidden" role="status"></p>
 
-      <div class="proof-grid">
+      <div class="proof-grid" id="project-grid">
         <a class="proof-card linked-project marker-yellow" id="compass" data-topics="events" href="https://compassaitechsummit.com/speakers/">
-          <h3>Compass AI &amp; Tech Summit <span class="project-arrow" aria-hidden="true">↗</span></h3>
+          <h2>Compass AI &amp; Tech Summit <span class="project-arrow" aria-hidden="true">↗</span></h2>
           <p>I hosted the English-language Data Stage.</p>
           <p class="proof-metric"><strong>~1,300</strong> attendees across the summit</p>
         </a>
         <a class="proof-card linked-project marker-pink" id="data-cafe" data-topics="events" href="./work/data-cafe/">
-          <h3>Data Café <span class="project-arrow" aria-hidden="true">→</span></h3>
+          <h2>Data Café <span class="project-arrow" aria-hidden="true">→</span></h2>
           <p>I designed and hosted a peer-learning format for Data Science Klub, online and in person.</p>
           <p class="proof-metric"><strong>~50</strong> attendees at Budapest LIVE</p>
         </a>
         <a class="proof-card linked-project marker-green" id="hacker-paradise" data-topics="events" href="https://medium.com/@kittiborissza/i-completely-disoriented-myself-to-find-my-center-a-year-of-traveling-around-the-world-46db20955da2">
-          <h3>Hacker Paradise <span class="project-arrow" aria-hidden="true">↗</span></h3>
+          <h2>Hacker Paradise <span class="project-arrow" aria-hidden="true">↗</span></h2>
           <p>I facilitated international remote-working communities.</p>
           <p class="proof-metric"><strong>46</strong> weeks across four continents</p>
         </a>
         <a class="proof-card linked-project marker-yellow" id="tezos" data-topics="events" href="./work/tezos/">
-          <h3>EasyA × Tezos <span class="project-arrow" aria-hidden="true">→</span></h3>
+          <h2>EasyA × Tezos <span class="project-arrow" aria-hidden="true">→</span></h2>
           <p>I led the Tezos side of the London hackathon, from challenge design to team follow-up.</p>
           <p class="proof-metric"><strong>260</strong> hackathon attendees</p>
         </a>
-      </div>
-
-      <section class="case-list story-list" aria-labelledby="stories-heading">
-        <h3 id="stories-heading">More case studies</h3>
-        <a class="case linked-project" id="climate-game" data-topics="digital" href="./work/climate-game-on/">
-          <h4>Climate Game On <span class="project-arrow" aria-hidden="true">→</span></h4>
+        <a class="proof-card linked-project" id="climate-game" data-topics="digital" href="./work/climate-game-on/">
+          <h2>Climate Game On <span class="project-arrow" aria-hidden="true">→</span></h2>
           <p>I led the first iOS release of a climate education game built with eight NGO partners.</p>
         </a>
-        <a class="case linked-project" id="agency" data-topics="digital" href="./work/karmamedia-prisma/">
-          <h4>Karmamedia &amp; priSMa <span class="project-arrow" aria-hidden="true">→</span></h4>
+        <a class="proof-card linked-project" id="agency" data-topics="digital" href="./work/karmamedia-prisma/">
+          <h2>Karmamedia &amp; priSMa <span class="project-arrow" aria-hidden="true">→</span></h2>
           <p>I led social media across Karmamedia’s client portfolio and went on to co-found priSMa within HG Media Group.</p>
         </a>
-        <a class="case linked-project" id="tomorrowpeople" data-topics="digital comms" href="./work/tomorrowpeople/">
-          <h4>TomorrowPeople <span class="project-arrow" aria-hidden="true">→</span></h4>
+        <a class="proof-card linked-project" id="tomorrowpeople" data-topics="digital comms" href="./work/tomorrowpeople/">
+          <h2>TomorrowPeople <span class="project-arrow" aria-hidden="true">→</span></h2>
           <p>I co-founded a collective working on tech launches, startup growth and nonprofit campaigns.</p>
         </a>
-        <a class="case linked-project" id="elefant" data-topics="digital comms" href="./work/elefant/">
-          <h4>Elefánt Étterem <span class="project-arrow" aria-hidden="true">→</span></h4>
+        <a class="proof-card linked-project" id="elefant" data-topics="digital comms" href="./work/elefant/">
+          <h2>Elefánt Étterem <span class="project-arrow" aria-hidden="true">→</span></h2>
           <p>I researched the market, built a brand book and recovered a family-run bistro’s Facebook Page for its reopening.</p>
         </a>
-        <a class="case linked-project" id="wac" data-topics="events" href="./work/we-are-museums/">
-          <h4>We Are Museums <span class="project-arrow" aria-hidden="true">→</span></h4>
+        <a class="proof-card linked-project" id="wac" data-topics="events" href="./work/we-are-museums/">
+          <h2>We Are Museums <span class="project-arrow" aria-hidden="true">→</span></h2>
           <p>I facilitated three seasons of WAC and helped two cohorts turn ideas into projects.</p>
         </a>
-      </section>
-
-      <section class="broadcast-project" id="pr-media" data-topics="comms" aria-labelledby="more-work">
-        <h3 id="more-work">Tilos Rádió</h3>
-        <p>I hosted the Monday morning show <em>7térítő</em> live for about 2½ years.</p>
-        <p><a class="text-link" href="https://tilos.hu/show/7terito">Show archive <span aria-hidden="true">↗</span></a></p>
-      </section>
+        <a class="proof-card linked-project" id="pr-media" data-topics="comms" href="https://tilos.hu/show/7terito">
+          <h2 id="more-work">Tilos Rádió <span class="project-arrow" aria-hidden="true">↗</span></h2>
+          <p>I hosted the Monday morning show <em>7térítő</em> live for about 2½ years.</p>
+        </a>
+      </div>
     </section>
 
     <!-- Job-fit prompt generator -->
