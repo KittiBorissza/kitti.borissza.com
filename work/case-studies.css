@@ -2,6 +2,15 @@
 .studies { margin-block: var(--gap); }
 .studies .hero { align-items: start; }
 .studies .hero h1 { font-size: clamp(2.45rem, 6.5vw, 5rem); }
+.studies .hero-portrait {
+  align-self: center;
+  padding: 0;
+  border: 0;
+  box-shadow: none;
+  background: transparent;
+  color: var(--graphite);
+}
+.studies .hero-portrait img { border: 0; box-shadow: none; }
 .study-meta { display: flex; flex-wrap: wrap; gap: .3rem .6rem; margin-bottom: .65rem; }
 .study-meta .category { margin: 0; }
 .study-meta .category:first-child { background: var(--yellow); }

@@ -13,7 +13,7 @@
   <title>Data Café — The audience brings the questions | Kitti Borissza</title>
   <link rel="canonical" href="https://kitti.borissza.com/work/data-cafe/">
   <link rel="stylesheet" href="../../portfolio.css?v=neon-white-1">
-  <link rel="stylesheet" href="../../work/case-studies.css">
+  <link rel="stylesheet" href="../../work/case-studies.css?v=single-frame-1">
   <style>
     .data-cafe-portrait { width: 100%; max-width: 24rem; justify-self: center; }
     .data-cafe-portrait-window { position: relative; overflow: hidden; aspect-ratio: 4 / 3; }
@@ -28,17 +28,17 @@
     .data-cafe-portrait-source img {
       display: block;
       aspect-ratio: auto;
-      border: 0;
-      box-shadow: none;
     }
+    .data-cafe-photos { margin-bottom: 0; }
     .data-cafe-photos figure { margin: 0; }
     .data-cafe-photos img { display: block; width: 100%; height: auto; }
-    .data-cafe-photo-frame { position: relative; border: var(--inner-border); }
+    .data-cafe-photo-frame { position: relative; }
     .data-cafe-photo-monochrome { filter: grayscale(1); }
     .data-cafe-panel-colour {
       position: absolute;
       inset: 0;
       pointer-events: none;
+      filter: none;
       /* Trace the host and the opening around the laptop. */
       clip-path: polygon(
         70.67% 61.15%, 70.87% 59.36%, 70.77% 58.08%, 71.15% 56.15%,
