@@ -178,7 +178,7 @@
       copy.dataset.state = 'select';
       copy.textContent = 'Select prompt';
       selectPrompt();
-      status.textContent = 'The prompt is selected. Use your device’s Copy command.';
+      status.textContent = 'Use your device’s Copy command. Then paste the prompt into ChatGPT or another AI assistant and send it.';
       return;
     } finally {
       clearTimeout(timeout);
@@ -186,6 +186,6 @@
     if (version !== draftVersion) return;
     copy.dataset.state = 'copied';
     copy.textContent = 'Copied';
-    status.textContent = 'Paste the prompt into your AI tool.';
+    status.textContent = 'Paste the copied prompt into ChatGPT or another AI assistant and send it.';
   });
 })();
