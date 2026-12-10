@@ -8,7 +8,7 @@
   <meta property="og:title" content="Data Café — The audience brings the questions | Kitti Borissza">
   <meta property="og:description" content="I created and piloted Data Café, a peer-learning format for Data Science Klub. Around 50 people joined the Budapest edition.">
   <meta property="og:url" content="https://kitti.borissza.com/work/data-cafe/">
-  <meta property="og:image" content="https://kitti.borissza.com/assets/portfolio/data-cafe/budapest-panel.webp">
+  <meta property="og:image" content="https://kitti.borissza.com/assets/portfolio/data-cafe/budapest-host-portrait.webp">
   
   <title>Data Café — The audience brings the questions | Kitti Borissza</title>
   <link rel="canonical" href="https://kitti.borissza.com/work/data-cafe/">
@@ -18,7 +18,28 @@
     .data-cafe-hero .study-image { width: 100%; max-width: 24rem; justify-self: center; }
     .data-cafe-hero .study-image img { aspect-ratio: auto; }
     .data-cafe-photos figure { margin: 0; }
-    .data-cafe-photos img { display: block; width: 100%; height: auto; border: var(--inner-border); }
+    .data-cafe-photos img { display: block; width: 100%; height: auto; }
+    .data-cafe-photo-frame { position: relative; border: var(--inner-border); }
+    .data-cafe-photo-monochrome { filter: grayscale(1); }
+    .data-cafe-panel-colour {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      /* Trace the host and the opening around the laptop. */
+      clip-path: polygon(
+        70.67% 61.15%, 70.87% 59.36%, 70.77% 58.08%, 71.15% 56.15%,
+        71.92% 54.62%, 72.12% 53.85%, 73.08% 53.21%, 73.17% 51.92%,
+        72.69% 51.03%, 72.5% 50.26%, 72.5% 49.23%, 72.4% 48.85%,
+        72.6% 48.08%, 72.88% 47.56%, 72.79% 46.54%, 73.17% 45.64%,
+        72.98% 44.74%, 73.17% 43.72%, 73.75% 42.95%, 74.52% 42.44%,
+        75.19% 42.69%, 75.87% 42.95%, 76.25% 43.59%, 76.92% 43.46%,
+        76.73% 44.36%, 77.02% 45.38%, 76.63% 46.15%, 76.83% 47.05%,
+        77.02% 48.21%, 76.92% 49.87%, 77.31% 50.64%, 78.17% 51.79%,
+        79.23% 52.44%, 80.1% 53.72%, 80.58% 55.64%, 80.96% 56.79%,
+        80.87% 57.69%, 81.25% 58.59%, 81.15% 60%, 81.25% 61.15%,
+        80.29% 61.15%, 80% 56.54%, 73.17% 56.54%, 72.98% 61.15%
+      );
+    }
   </style>
 </head>
 <body>
@@ -42,7 +63,7 @@
           <p>I designed and hosted a peer-learning format for Data Science Klub, from online pilots to a live edition in Budapest.</p>
         </div>
         <figure class="hero-portrait study-image">
-          <img src="../../assets/portfolio/data-cafe/budapest-host.webp" width="750" height="1000" alt="Kitti Borissza standing at the lectern in front of attendees at Data Café LIVE" fetchpriority="high" decoding="async">
+          <img src="../../assets/portfolio/data-cafe/budapest-host-portrait.webp" width="960" height="720" alt="Kitti Borissza at the lectern at Data Café LIVE" fetchpriority="high" decoding="async">
           <figcaption>Data Café LIVE · Budapest, 25 November 2026</figcaption>
         </figure>
       </section>
@@ -65,11 +86,16 @@
         <h2 id="photos-heading">Data Café LIVE</h2>
         <div class="study-panels data-cafe-photos">
           <figure>
-            <img src="../../assets/portfolio/data-cafe/budapest-panel.webp" width="1040" height="780" alt="Panellists speaking at the front of the room, with participants listening from their tables" loading="lazy" decoding="async">
+            <div class="data-cafe-photo-frame">
+              <img class="data-cafe-photo-monochrome" src="../../assets/portfolio/data-cafe/budapest-panel.webp" width="1040" height="780" alt="Panellists speaking at the front of the room, with participants listening from their tables" loading="lazy" decoding="async">
+              <img class="data-cafe-panel-colour" src="../../assets/portfolio/data-cafe/budapest-panel.webp" width="1040" height="780" alt="" aria-hidden="true" loading="lazy" decoding="async">
+            </div>
             <figcaption>A short panel opened the discussion.</figcaption>
           </figure>
           <figure>
-            <img src="../../assets/portfolio/data-cafe/budapest-discussions.webp" width="1040" height="780" alt="Data Café participants talking in small groups around tables" loading="lazy" decoding="async">
+            <div class="data-cafe-photo-frame">
+              <img class="data-cafe-photo-monochrome" src="../../assets/portfolio/data-cafe/budapest-discussions.webp" width="1040" height="780" alt="Data Café participants talking in small groups around tables" loading="lazy" decoding="async">
+            </div>
             <figcaption>Participants compared experiences in small groups.</figcaption>
           </figure>
         </div>
