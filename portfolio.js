@@ -159,29 +159,22 @@
     copy.dataset.state = 'copying';
     copy.textContent = 'Copying…';
 
-    // Try the selected text while still in the original tap handler.
-    selectPrompt();
-    let copied = false;
     try {
-      copied = document.execCommand('copy');
-    } catch {
-      // Some browsers only expose the async Clipboard API.
-    }
-    if (!copied && navigator.clipboard?.writeText) {
-      try {
-        await navigator.clipboard.writeText(prompt);
-        copied = true;
-      } catch {
-        // The text remains available for manual copying.
+      const clipboard = navigator.clipboard;
+      if (clipboard?.write && typeof ClipboardItem === 'function') {
+        const text = new Blob([prompt], { type: 'text/plain' });
+        await clipboard.write([new ClipboardItem({ 'text/plain': text })]);
+      } else {
+        await clipboard.writeText(prompt);
       }
-    }
-    if (version !== draftVersion) return;
-    if (!copied) {
+    } catch {
+      if (version !== draftVersion) return;
       resetCopyButton();
+      selectPrompt();
       status.textContent = 'Automatic copy was blocked. The prompt is selected. Use your device’s Copy command.';
       return;
     }
-    copy.focus({ preventScroll: true });
+    if (version !== draftVersion) return;
     copy.dataset.state = 'copied';
     copy.textContent = 'Copied';
     status.textContent = 'Paste the prompt into your AI tool.';
