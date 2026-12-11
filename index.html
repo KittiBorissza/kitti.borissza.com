@@ -17,8 +17,12 @@
   <link rel="stylesheet" href="./portfolio.css?v=copy-feedback-1">
   <link rel="stylesheet" href="./work/case-studies.css?v=tech-events-1">
   <script defer src="./work/logo-carousel.js"></script>
-  <script defer src="./portfolio.js?v=prompt-instructions-1"></script>
+  <script defer src="./portfolio.js?v=ai-choice-1"></script>
   <style>
+    .fit-ai-options { display: flex; flex-wrap: wrap; gap: .45rem .9rem; margin-bottom: 1rem; padding: 0; list-style: none; }
+    .fit-ai-options a { display: inline-flex; align-items: center; gap: .35rem; min-height: 2rem; font-size: .9rem; font-weight: 720; }
+    .fit-ai-options a:is(:hover, :focus-visible) span { background: var(--marker-yellow) left center / 100% .9em no-repeat; }
+    .fit-ai-options img { filter: none; }
     /* Homepage editorial archive: preserve the existing palette and typography. */
     .home-page a, .home-page a:is(:hover, :focus-visible, :active) { text-decoration: none; }
     .press-section { display: grid; gap: var(--gap); margin-block: var(--gap); padding: var(--pad); border: var(--border); box-shadow: var(--shadow); }
@@ -79,10 +83,16 @@
     <details class="role-fit wrap" id="role-fit" open>
       <summary>
         <span>Assess my fit for your role</span>
-        <span class="fit-summary-description">Paste a job description and choose an assessment style. Generate and copy the prompt, then paste it into ChatGPT or another AI assistant and send it as a message.</span>
+        <span class="fit-summary-description">Your role, my track record, your AI of choice. Paste the job description here, then copy the generated prompt into a chat with your favourite AI and hit send.</span>
         <span class="disclosure" aria-hidden="true">+</span>
       </summary>
       <div class="fit-panel">
+        <ul class="fit-ai-options" aria-label="AI assistants" role="list">
+          <li><a href="https://claude.ai/" target="_blank" rel="noopener noreferrer"><img src="./assets/portfolio/ai/claude.svg" width="20" height="20" alt=""><span>Claude</span></a></li>
+          <li><a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer"><img src="./assets/portfolio/ai/chatgpt.svg" width="20" height="20" alt=""><span>ChatGPT</span></a></li>
+          <li><a href="https://grok.com/" target="_blank" rel="noopener noreferrer"><img src="./assets/portfolio/ai/grok.svg" width="20" height="20" alt=""><span>Grok</span></a></li>
+          <li><a href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer"><img src="./assets/portfolio/ai/gemini.svg" width="20" height="20" alt=""><span>Gemini</span></a></li>
+        </ul>
         <form id="fit-form">
           <label for="job-posting">Job posting</label>
           <textarea id="job-posting" name="posting" rows="4" spellcheck="false" placeholder="Paste the job description here" required></textarea>
