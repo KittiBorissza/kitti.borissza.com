@@ -21,6 +21,7 @@
   <script defer src="./toolset.js"></script>
   <script defer src="./portfolio.js?v=ai-choice-1"></script>
   <style>
+    .fit-instructions { margin-bottom: .6rem; }
     .fit-ai-options { display: flex; flex-wrap: wrap; gap: .45rem .9rem; margin-bottom: 1rem; padding: 0; list-style: none; }
     .fit-ai-options a { display: inline-flex; align-items: center; justify-content: center; min-width: 2.75rem; min-height: 2.75rem; }
     .fit-ai-options a:is(:hover, :focus-visible) { background: var(--marker-yellow); }
@@ -84,11 +85,12 @@
 
     <details class="role-fit wrap" id="role-fit" open>
       <summary>
-        <span>Assess my fit for your role</span>
-        <span class="fit-summary-description">Your role, my track record, your AI of choice. Paste the job description here, then copy the generated prompt into a chat with your favourite AI and hit send.</span>
+        <span>You’d put my CV into an AI anyway.</span>
+        <span class="fit-summary-description">I brought the prompt and my full career record.</span>
         <span class="disclosure" aria-hidden="true">+</span>
       </summary>
       <div class="fit-panel">
+        <p class="fit-instructions">Paste the job description, choose a mode and generate a prompt. Copy it into your AI of choice and hit send.</p>
         <ul class="fit-ai-options" aria-label="AI assistants" role="list">
           <li><a href="https://claude.ai/" target="_blank" rel="noopener noreferrer"><img src="./assets/portfolio/ai/claude.svg" width="24" height="24" alt="Claude"></a></li>
           <li><a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer"><img src="./assets/portfolio/ai/chatgpt.svg" width="24" height="24" alt="ChatGPT"></a></li>
