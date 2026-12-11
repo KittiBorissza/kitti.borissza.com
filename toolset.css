@@ -1,0 +1,40 @@
+.toolset { margin-block: var(--gap); }
+.toolset-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 2rem;
+  margin-bottom: .35rem;
+}
+.toolset-header h2 { font-size: .9rem; }
+.toolset-toggle {
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: 720 .9rem/1 var(--body);
+}
+.toolset-window {
+  overflow-x: auto;
+  border-block: 1px solid var(--ink);
+  scrollbar-width: thin;
+}
+.toolset-track { display: flex; width: max-content; }
+.toolset-list { display: flex; margin: 0; padding: 0; list-style: none; }
+.toolset-list li { display: grid; width: 46px; height: 42px; place-items: center; }
+.toolset-list img { width: 20px; height: 20px; object-fit: contain; filter: none; }
+.toolset.is-moving .toolset-window { overflow: hidden; }
+.toolset.is-moving .toolset-track {
+  animation: toolset-scroll var(--toolset-duration) linear infinite;
+}
+.toolset-window:is(:hover, :focus-within) .toolset-track,
+.toolset.is-paused .toolset-track { animation-play-state: paused; }
+@keyframes toolset-scroll {
+  to { transform: translateX(-50%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .toolset.is-moving .toolset-window { overflow-x: auto; }
+  .toolset.is-moving .toolset-track { animation: none; }
+  .toolset-list[aria-hidden="true"], .toolset-toggle { display: none; }
+}
