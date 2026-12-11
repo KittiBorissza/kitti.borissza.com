@@ -20,8 +20,8 @@
   <script defer src="./portfolio.js?v=ai-choice-1"></script>
   <style>
     .fit-ai-options { display: flex; flex-wrap: wrap; gap: .45rem .9rem; margin-bottom: 1rem; padding: 0; list-style: none; }
-    .fit-ai-options a { display: inline-flex; align-items: center; gap: .35rem; min-height: 2rem; font-size: .9rem; font-weight: 720; }
-    .fit-ai-options a:is(:hover, :focus-visible) span { background: var(--marker-yellow) left center / 100% .9em no-repeat; }
+    .fit-ai-options a { display: inline-flex; align-items: center; justify-content: center; min-width: 2.75rem; min-height: 2.75rem; }
+    .fit-ai-options a:is(:hover, :focus-visible) { background: var(--marker-yellow); }
     .fit-ai-options img { filter: none; }
     /* Homepage editorial archive: preserve the existing palette and typography. */
     .home-page a, .home-page a:is(:hover, :focus-visible, :active) { text-decoration: none; }
@@ -88,10 +88,10 @@
       </summary>
       <div class="fit-panel">
         <ul class="fit-ai-options" aria-label="AI assistants" role="list">
-          <li><a href="https://claude.ai/" target="_blank" rel="noopener noreferrer"><img src="./assets/portfolio/ai/claude.svg" width="20" height="20" alt=""><span>Claude</span></a></li>
-          <li><a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer"><img src="./assets/portfolio/ai/chatgpt.svg" width="20" height="20" alt=""><span>ChatGPT</span></a></li>
-          <li><a href="https://grok.com/" target="_blank" rel="noopener noreferrer"><img src="./assets/portfolio/ai/grok.svg" width="20" height="20" alt=""><span>Grok</span></a></li>
-          <li><a href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer"><img src="./assets/portfolio/ai/gemini.svg" width="20" height="20" alt=""><span>Gemini</span></a></li>
+          <li><a href="https://claude.ai/" target="_blank" rel="noopener noreferrer"><img src="./assets/portfolio/ai/claude.svg" width="24" height="24" alt="Claude"></a></li>
+          <li><a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer"><img src="./assets/portfolio/ai/chatgpt.svg" width="24" height="24" alt="ChatGPT"></a></li>
+          <li><a href="https://grok.com/" target="_blank" rel="noopener noreferrer"><img src="./assets/portfolio/ai/grok.svg" width="24" height="24" alt="Grok"></a></li>
+          <li><a href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer"><img src="./assets/portfolio/ai/gemini.svg" width="24" height="24" alt="Gemini"></a></li>
         </ul>
         <form id="fit-form">
           <label for="job-posting">Job posting</label>
