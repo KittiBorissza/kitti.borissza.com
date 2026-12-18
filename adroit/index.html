@@ -1,0 +1,592 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fbfbfd">
+<meta name="color-scheme" content="light">
+<title>You’d put my CV into an AI anyway. · Kitti Borissza</title>
+<meta name="description" content="Kitti Borissza, applying for Marketing Operations Manager at Adroit Group. The prompt, and the record it needs.">
+<link rel="canonical" href="https://kitti.borissza.com/adroit/">
+<meta name="author" content="Kitti Borissza">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:Figtree;font-style:normal;font-weight:300 900;font-display:swap;src:url("fonts/figtree-latin-ext.woff2") format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Figtree;font-style:normal;font-weight:300 900;font-display:swap;src:url("fonts/figtree-latin.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{
+  --canvas:#fbfbfd;
+  --ink:#212124;
+  --ink-2:#62626a;
+  --ink-3:#62626a;
+  --line:#e7e7ec;
+  --lavender:#dcccff;
+  --mint:#c5f8c0;
+  --peach:#f8d2b0;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--canvas);
+  color:var(--ink);
+  font-family:Figtree,Arial,sans-serif;
+  font-size:17px;
+  font-weight:300;
+  line-height:1.6;
+  text-align:left;
+  -webkit-font-smoothing:antialiased;
+}
+.skip{
+  position:absolute;
+  left:16px;
+  top:0;
+  transform:translateY(-120%);
+  background:var(--ink);
+  color:#fff;
+  padding:8px 16px;
+  border-radius:999px;
+  z-index:5;
+  text-decoration:none;
+}
+.skip:focus{transform:none;top:16px}
+body{position:relative}
+.aurora{position:absolute;top:0;left:0;width:100%;height:100%;z-index:0;overflow:hidden;pointer-events:none}
+.aurora i{position:absolute;display:block;border-radius:50%;opacity:.25;filter:blur(110px);will-change:transform}
+.aurora .a{background:var(--lavender);top:-25vw;left:-20vw;width:60vw;height:60vw;animation:sky-a 18s ease-in-out infinite alternate}
+.aurora .b{background:var(--mint);top:10vh;right:-25vw;width:55vw;height:55vw;animation:sky-b 22s ease-in-out infinite alternate}
+.aurora .c{background:var(--peach);bottom:-25vw;left:20vw;width:50vw;height:50vw;animation:sky-c 26s ease-in-out infinite alternate}
+.aurora .a2{top:38%;left:-15vw}
+.aurora .b2{top:62%;right:-20vw}
+.aurora .c2{top:auto;bottom:8%;left:8vw}
+@keyframes sky-a{to{transform:translate(18vw,14vh) scale(1.2)}}
+@keyframes sky-b{to{transform:translate(-22vw,18vh) scale(.85)}}
+@keyframes sky-c{to{transform:translate(-16vw,-16vh) scale(1.15)}}
+.column{
+  position:relative;
+  z-index:1;
+  max-width:640px;
+  margin:0 auto;
+  padding:80px max(16px,env(safe-area-inset-right)) 64px max(16px,env(safe-area-inset-left));
+  display:flex;
+  flex-direction:column;
+  gap:56px;
+}
+main{display:flex;flex-direction:column;gap:56px;min-width:0}
+.wordmark{margin:0;font-size:20px;font-weight:500;letter-spacing:-.02em;line-height:1.2}
+h1,h2{
+  margin:0;
+  font-size:28px;
+  font-weight:400;
+  letter-spacing:-.02em;
+  line-height:1.2;
+  text-wrap:balance;
+}
+h1{font-size:26px}
+.wordmark,.tabs button,.md strong,.copy{font-weight:500}
+.intro p{margin:16px 0 0;color:var(--ink-2)}
+.mark{
+  background-image:linear-gradient(to right,var(--lavender),var(--mint));
+  border-radius:2px;
+  padding:.05em .3em;
+  font-weight:500;
+  color:var(--ink);
+  -webkit-box-decoration-break:clone;
+  box-decoration-break:clone;
+}
+a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line)}
+a:hover{border-bottom-color:var(--ink)}
+:focus{outline:none}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.tabs{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:baseline;
+  gap:8px 20px;
+  margin:0;
+  padding:0;
+}
+.tabs button{
+  font:inherit;
+  font-size:14px;
+  line-height:1.4;
+  color:var(--ink-3);
+  background:none;
+  border:0;
+  border-bottom:1px solid transparent;
+  padding:2px 0;
+  cursor:pointer;
+}
+.tabs button:hover{color:var(--ink)}
+.tabs button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--ink)}
+.count{margin-left:auto;font-size:14px;color:var(--ink-3);font-variant-numeric:tabular-nums}
+.which{margin:10px 0 0;font-size:14px;line-height:1.45;color:var(--ink-2)}
+.prompt-inputs{margin-top:12px;color:var(--ink-2);font-size:14px}
+.prompt-inputs summary{cursor:pointer}
+.prompt-inputs pre{margin:12px 0 0;font:inherit;white-space:pre-wrap;overflow-wrap:anywhere}
+.panel{
+  margin-top:16px;
+  border-radius:16px;
+  border:1px solid rgba(255,255,255,.7);
+  background:rgba(255,255,255,.6);
+  -webkit-backdrop-filter:blur(12px);
+  backdrop-filter:blur(12px);
+  box-shadow:0 1px 2px rgba(33,33,36,.06);
+}
+.prompt{
+  margin:0;
+  height:160px;
+  overflow:hidden;
+  padding:24px 24px 0;
+  font-family:inherit;
+  font-size:15px;
+  line-height:1.55;
+  color:var(--ink);
+  white-space:pre-wrap;
+  overflow-wrap:anywhere;
+  -webkit-mask-image:linear-gradient(to bottom,#000 35%,transparent 100%);
+  mask-image:linear-gradient(to bottom,#000 35%,transparent 100%);
+}
+.toolbar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 20px 20px}
+.expand{
+  font:inherit;
+  font-size:14px;
+  font-weight:400;
+  color:var(--ink-2);
+  background:none;
+  border:0;
+  border-bottom:1px solid var(--line);
+  padding:8px 0;
+  cursor:pointer;
+}
+.expand:hover{color:var(--ink);border-bottom-color:var(--ink)}
+.prompt.is-open{
+  height:auto;
+  overflow:visible;
+  padding-bottom:8px;
+  -webkit-mask-image:none;
+  mask-image:none;
+}
+.copy{
+  font:inherit;
+  font-size:14px;
+  font-weight:500;
+  line-height:1.2;
+  color:#fff;
+  background:var(--ink);
+  border:0;
+  border-radius:999px;
+  min-height:44px;
+  padding:12px 20px;
+  cursor:pointer;
+}
+.copy:active{transform:scale(.97)}
+.copy:focus-visible{outline-color:#212124}
+.note{margin:12px 0 0;color:var(--ink-2)}
+.md{margin-top:18px;overflow-wrap:anywhere}
+.md-fade{
+  max-height:220px;
+  overflow:hidden;
+  -webkit-mask-image:linear-gradient(to bottom,#000 42%,transparent 100%);
+  mask-image:linear-gradient(to bottom,#000 42%,transparent 100%);
+}
+.md h3{margin:0 0 .6em;font-size:22px;font-weight:500;letter-spacing:-.02em;line-height:1.25}
+.md h4{margin:1.35em 0 .45em;font-size:18px;font-weight:500;letter-spacing:-.02em;line-height:1.3}
+.md h5{margin:1.15em 0 .35em;font-size:17px;font-weight:500;line-height:1.35}
+.md h6{margin:1em 0 .3em;font-size:15px;font-weight:500;line-height:1.4}
+.md p{margin:.65em 0;color:var(--ink-2)}
+.md ul{margin:.35em 0 .9em;padding:0;list-style:none}
+.md li{margin:0;padding:.45em 0;border-bottom:1px solid var(--line);color:var(--ink-2)}
+.md li:last-child{border-bottom:0}
+.md strong{font-weight:600;color:var(--ink)}
+.md table{width:100%;border-collapse:collapse;margin:.8em 0 1.2em;font-size:15px}
+.md th,.md td{text-align:left;vertical-align:top;padding:10px 16px 10px 0;border-bottom:1px solid var(--line);color:var(--ink-2)}
+.md th{font-weight:500;color:var(--ink)}
+.actions{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:14px}
+.actions button,.actions a{
+  font:inherit;
+  font-size:14px;
+  color:var(--ink-2);
+  background:none;
+  border:0;
+  border-bottom:1px solid var(--line);
+  padding:6px 0;
+  cursor:pointer;
+  text-decoration:none;
+}
+.actions button:hover,.actions a:hover{color:var(--ink);border-bottom-color:var(--ink)}
+.cv-cards{display:grid;grid-template-columns:1fr;gap:12px;list-style:none;margin:18px 0 0;padding:0}
+.cv-cards li{min-width:0;padding:16px;border:1px solid var(--line);border-radius:8px;background:var(--canvas)}
+.cv-cards h3{margin:0;font:inherit;font-weight:500;line-height:1.3}
+.cv-cards p{margin:6px 0 0;color:var(--ink-2)}
+footer{border-top:1px solid var(--line);padding-top:28px;display:flex;flex-direction:column;gap:8px}
+footer p{margin:0;font-size:14px;color:var(--ink-2)}
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media (min-width:640px){
+  .cv-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  h1{font-size:28px;line-height:1.15}
+  h2{font-size:32px;line-height:1.15}
+}
+@media (max-width:639px){
+  .column{padding-top:48px;padding-bottom:48px;gap:40px}
+  main{gap:40px}
+  .prompt{padding:20px 16px 0;font-size:16px}
+  .md table,.md thead,.md tbody,.md tr,.md th,.md td{display:block}
+  .md thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+  .md tr{padding:8px 0;border-bottom:1px solid var(--line)}
+  .md td{border-bottom:0;padding:2px 0}
+  .md td:first-child{font-weight:500;color:var(--ink);padding-top:10px}
+  .toolbar{padding:14px 16px 16px}
+}
+@media (prefers-reduced-motion:reduce){
+  .aurora i{animation:none}
+  .copy:active{transform:none}
+}
+::selection{background:#dcccff}
+</style>
+<link rel="stylesheet" href="/campaign-nav.css">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kitti.borissza.com/adroit/">
+<meta property="og:title" content="You’d put my CV into an AI anyway. · Kitti Borissza">
+<meta property="og:description" content="Kitti Borissza, applying for Marketing Operations Manager at Adroit Group. The prompt, and the record it needs.">
+<meta property="og:image" content="https://kitti.borissza.com/assets/portfolio/kitti-borissza.jpeg">
+<meta property="og:image:alt" content="Kitti Borissza">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="You’d put my CV into an AI anyway. · Kitti Borissza">
+<meta name="twitter:description" content="Kitti Borissza, applying for Marketing Operations Manager at Adroit Group. The prompt, and the record it needs.">
+<meta name="twitter:image" content="https://kitti.borissza.com/assets/portfolio/kitti-borissza.jpeg">
+<meta name="twitter:image:alt" content="Kitti Borissza">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="aurora" aria-hidden="true"><i class="a"></i><i class="b"></i><i class="c"></i><i class="a a2"></i><i class="b b2"></i><i class="c c2"></i></div>
+<header class="masthead wrap">
+    <a class="wordmark" href="/">Kitti Borissza</a>
+    <nav aria-label="Main navigation">
+      <a href="/work/">Work</a>
+      <a href="/career/">Career record</a>
+      <a href="/assets/Kitti_Borissza_CV.pdf" download="Kitti_Borissza_CV.pdf">CV</a>
+      <a class="assess" href="/#role-fit">Check my fit for your role</a>
+      <a class="talk" href="https://calendly.com/borisszakitti/30min" target="_blank" rel="noopener noreferrer">Let’s talk</a>
+    </nav>
+  </header>
+<div class="column">
+<header>
+  <p class="wordmark">Kitti Borissza · <a href="https://www.linkedin.com/in/kittiborissza">LinkedIn</a> · <a href="./Kitti_Borissza_Adroit_CV.pdf">CV (PDF)</a></p>
+</header>
+<main id="main">
+  <div class="intro">
+    <h1>You’d put my CV into an AI anyway.</h1>
+    <p>I brought the prompt and my full career record.</p>
+    <p>I spent an unreasonable number of tokens making the application. Worth it.</p>
+    <p><strong class="mark">Thanks for the idea. If I don’t get the job, I’m keeping the format.</strong></p>
+    <p>I’m applying for the Marketing Operations Manager role. I like the work that keeps marketing moving every week, from getting posts out to running events and making sense of the numbers.</p>
+  </div>
+
+  <section aria-labelledby="prompt-heading">
+    <h2 id="prompt-heading" class="sr">The evaluation prompt.</h2>
+    <div class="tabs" role="tablist" aria-label="Prompt versions">
+      <button type="button" role="tab" id="tab-advocate" data-k="advocate" aria-selected="true" aria-controls="prompt-panel" tabindex="0">Advocate</button>
+      <button type="button" role="tab" id="tab-generous" data-k="generous" aria-selected="false" aria-controls="prompt-panel" tabindex="-1">Generous</button>
+      <button type="button" role="tab" id="tab-objective" data-k="objective" aria-selected="false" aria-controls="prompt-panel" tabindex="-1">Objective</button>
+      <span class="count" id="tokens"></span>
+    </div>
+    <p class="which">Run Advocate, Generous, then Objective in the same chat to build on each assessment.</p>
+    <div class="panel" role="tabpanel" id="prompt-panel" aria-labelledby="tab-advocate">
+<pre id="p-advocate" class="prompt">Review Kitti Borissza’s application for Adroit Group’s Marketing Operations Manager, Social and Community role.
+Write a short internal note making the strongest evidence-backed case for a first interview.
+
+Read the full job posting and career record below. If either is inaccessible or incomplete, ask for the full text before assessing.
+
+Choose the three strongest examples of work she has already done that matches the role. Start with recent hands-on work and use earlier experience where it shows a track record. For each example, name the project, state what she personally did, and connect it to a specific responsibility in the posting. Keep team results and work in progress accurately attributed.
+
+Open with your interview recommendation and why. If the evidence falls short, say what would change your recommendation. Close with one unexpected, work-related detail from elsewhere in her record that would make for a good interview opener. Keep the note under 200 words.</pre>
+<pre id="p-generous" class="prompt" hidden>Review Kitti Borissza’s application for Adroit Group’s Marketing Operations Manager, Social and Community role.
+Identify where experience from a different role, industry, or setting could help her do this job.
+
+Read the full job posting and career record below. If either is inaccessible or incomplete, ask for the full text before assessing.
+
+Focus on requirements where the closest match may be easy to miss. Look across her agency, technology, product, and other work for specific things she personally did. Explain how each would translate into a task she would own at Adroit, and where the transfer has limits. Give credit for direct experience wherever the record supports it. If a screening note appears earlier in this chat, cite different projects.
+
+Return up to four rows with these columns: Adroit responsibility | Evidence from another setting | How it transfers | What remains to learn. Use a different project for each row and prioritise examples that change how the hiring team would assess her fit.</pre>
+<pre id="p-objective" class="prompt" hidden>Review Kitti Borissza’s application for Adroit Group’s Marketing Operations Manager, Social and Community role.
+Identify the gaps and open questions that could affect the hiring team’s decision.
+
+Read the full job posting and career record below. If either is inaccessible or incomplete, ask for the full text before assessing.
+
+Use the criteria in the posting and weigh requirements and nice-to-haves accordingly. Check the strongest relevant evidence before flagging an issue. For each issue, state what the record shows, what remains unverified, and how much it matters for this role. Treat missing evidence as an open question. If earlier assessments appear in this chat, add findings they missed and revisit an example only if it changes the assessment.
+
+Return up to four findings in order of hiring impact. For each, include one specific interview question or work sample request that would resolve it. End by identifying which finding, if any, could change whether you invite her.</pre>
+      <div class="toolbar">
+        <button type="button" class="expand" id="expand" aria-expanded="false" aria-controls="prompt-panel">Expand prompt</button>
+        <button type="button" class="copy" id="copy" disabled>Loading record…</button>
+      </div>
+    </div>
+    <p class="which">Copy prompt includes the job posting and full career record below the instructions.</p>
+    <details class="prompt-inputs">
+      <summary>Prompt inputs</summary>
+      <pre id="job-posting">Source: https://adroitgroup.io/careers/marketing-operations-manager
+
+# Marketing operations manager, social and community
+
+Remote, with occasional travel to Budapest for events. 3+ years of experience. Start as soon as you can.
+
+**600K–700K HUF gross / month**
+
+Apply by email: [career@adroitgroup.io](mailto:career@adroitgroup.io).
+
+## The role
+
+We're rebuilding our brand and our website, and we want our marketing to be deliberate rather than occasional. Your job is to make sure the planned work gets done: posts go out on time, events run well, numbers get tracked, comments get answered. **You're the operational backbone of a lean, high-output marketing team.**
+
+## What you'll do
+
+- **Content calendar**: Plan, schedule and publish posts. Answer comments.
+- **Writing**: About a fifth of the content yourself: community posts, event recaps, engagement.
+- **Events**: Organise one a quarter: webinars, user group meetups, business breakfasts, podcasts.
+- **Coordination**: Keep designers, video editors and the team moving on production.
+- **Reporting**: Own competitor monitoring and KPI reporting; co-own the monthly analytics review.
+
+## What we're looking for
+
+- **Experience**: 3+ years in social media, community management or marketing operations.
+- **LinkedIn**: You know what performs there and why.
+- **Events**: You've organised online events, ideally offline ones too.
+- **Habits**: You track tasks, follow up, and close loops without being asked.
+- **Interest**: IT and AI topics don't scare you; you like being around them.
+- **English**: Fluent.
+- **Nice to have**: Marketing for a software company before. Basic video editing.
+
+## What you get
+
+- **Pay**: 600K to 700K HUF gross a month, and free accounting services if you contract.
+- **Remote**: Work from anywhere, flexible hours.
+- **Health**: Health insurance.
+- **Checkpoints**: A gift after each year with us: extra days off, a phone, a laptop.
+- **Team**: Optional team buildings in Hungary and abroad.
+
+## Apply
+
+Email [career@adroitgroup.io](mailto:career@adroitgroup.io?subject=Marketing%20operations%20manager) with a few lines about yourself, your CV or a link to your work, and your monthly gross salary expectation in HUF. Say where you saw the role.</pre>
+      <p class="which"><a href="../career.md">Candidate record (career.md)</a></p>
+    </details>
+  </section>
+
+  <section aria-labelledby="role-heading">
+    <h2 id="role-heading">My CV, minus the scroll.</h2>
+    <ul class="cv-cards" role="list">
+      <li>
+        <h3>Dmlab · B2B technology rebrand and marketing operations</h3>
+        <p>I led Dmlab’s rebrand, working across positioning, the website and social content. I trained a junior marketer and set up quarterly OKRs and ROI tracking that the team used for years.</p>
+      </li>
+      <li>
+        <h3>Elefánt Étterem · Current marketing operations</h3>
+        <p>I built the annual content calendar, benchmarked 20+ competing restaurants, produced Facebook and Instagram content and recovered the restaurant’s Facebook Page. I’m building a workflow that lets the owners publish routine updates from a voice note.</p>
+      </li>
+      <li>
+        <h3>Karmamedia and priSMa · Multi-brand social and reporting</h3>
+        <p>I ran Libero, Pedigree and Whiskas accounts in parallel, including content, moderation and client reporting. At priSMa, I monitored competitor pages and produced recurring reports for client teams.</p>
+      </li>
+      <li>
+        <h3>TomorrowPeople · B2B technology and LinkedIn</h3>
+        <p>I ran LinkedIn Ads for Confee and Purpose&amp;Play, and coordinated the agencies and suppliers for KÜRT Academy’s recruitment campaigns.</p>
+      </li>
+      <li>
+        <h3>Data Science Klub · Online and in-person events</h3>
+        <p>I facilitate the club’s online expert sessions. I created Data Café and ran four online sessions and one in-person edition in Budapest. I also hosted the Compass AI &amp; Tech Summit’s Data Stage in English.</p>
+      </li>
+    </ul>
+    <p class="note"><a href="https://youtu.be/4G9rfsY9PAQ">Work sample: Climate Game On campaign video</a>. I conceived the format and wrote the brief so creators in eight countries could film locally.</p>
+    <div class="actions">
+      <a href="../career/">Read the full record</a>
+    </div>
+  </section>
+
+  <section aria-labelledby="record-heading">
+    <h2 id="record-heading">More than fits on a CV.</h2>
+    <p class="note">I’ve put more than 15 years of work in one file, and I’m sure I’ve still left things out. Let your AI do the reading. Ask it what you actually want to know.</p>
+    <div class="actions">
+      <button type="button" id="copy-record" disabled>Loading record…</button>
+      <a href="../career.md" download="kitti-borissza-career.md">Download</a>
+    </div>
+  </section>
+
+</main>
+<footer>
+  <p><a href="mailto:borisszakitti@gmail.com">borisszakitti@gmail.com</a> · <a href="https://www.linkedin.com/in/kittiborissza">LinkedIn</a></p>
+  <p>Applying for Marketing Operations Manager at Adroit Group.</p>
+</footer>
+</div>
+<p id="live" class="sr" aria-live="polite"></p>
+<script>
+(function () {
+  var JOB_MARK = "--- JOB POSTING ---";
+  var RECORD_MARK = "--- CANDIDATE RECORD (career.md) ---";
+  var RECORD_SOURCE = "Source: https://raw.githubusercontent.com/KittiBorissza/kitti.borissza.com/main/career.md";
+  var posting = document.getElementById("job-posting").textContent.trim();
+  var career = "";
+
+  var tabs = Array.prototype.slice.call(document.querySelectorAll("[role=tab]"));
+  var prompts = {
+    advocate: document.getElementById("p-advocate"),
+    generous: document.getElementById("p-generous"),
+    objective: document.getElementById("p-objective")
+  };
+  var current = "advocate";
+  var panel = document.getElementById("prompt-panel");
+  var tokenEl = document.getElementById("tokens");
+  var live = document.getElementById("live");
+  var copyBtn = document.getElementById("copy");
+  var copyRecordBtn = document.getElementById("copy-record");
+  var copyTimer = 0;
+  var recordTimer = 0;
+
+  function textOf(name) {
+    return prompts[name].textContent.replace(/^\s+/, "").replace(/\s+$/, "");
+  }
+
+  function bundle(name) {
+    return [textOf(name), JOB_MARK, posting, RECORD_MARK, RECORD_SOURCE, career].join("\n\n");
+  }
+
+  function approxTokens(text) {
+    // Approximate, not a model tokenizer.
+    // A word or number counts as max(1, round(letters / 4)).
+    // Each punctuation mark or symbol counts as 1.
+    // Whitespace is not counted.
+    var n = 0;
+    var re = /[\p{L}\p{N}]+|[^\s\p{L}\p{N}]/gu;
+    var m;
+    while ((m = re.exec(text))) {
+      n += /[\p{L}\p{N}]/u.test(m[0]) ? Math.max(1, Math.round(m[0].length / 4)) : 1;
+    }
+    return n;
+  }
+
+  function show(name) {
+    current = name;
+    Object.keys(prompts).forEach(function (key) {
+      prompts[key].hidden = key !== name;
+    });
+    tabs.forEach(function (tab) {
+      var on = tab.getAttribute("data-k") === name;
+      tab.setAttribute("aria-selected", on ? "true" : "false");
+      tab.tabIndex = on ? 0 : -1;
+    });
+    panel.setAttribute("aria-labelledby", "tab-" + name);
+    var n = approxTokens(textOf(name)).toLocaleString("en-US");
+    tokenEl.textContent = "~" + n + " tokens, approx.";
+    tokenEl.title = "Approximate count of this prompt only. A word counts as one token per four letters, at least one. Punctuation counts as one. Not a model tokenizer.";
+  }
+
+  function announce(msg) {
+    live.textContent = "";
+    window.setTimeout(function () { live.textContent = msg; }, 30);
+  }
+
+  function setCopyButtons(disabled, promptLabel, recordLabel) {
+    copyBtn.disabled = copyRecordBtn.disabled = disabled;
+    copyBtn.textContent = promptLabel;
+    copyRecordBtn.textContent = recordLabel;
+  }
+
+  function loadCareer() {
+    setCopyButtons(true, "Loading record…", "Loading record…");
+    fetch("../career.md", { cache: "no-cache" }).then(function (res) {
+      if (!res.ok || res.status === 206) throw new Error("Career record unavailable");
+      return res.text();
+    }).then(function (text) {
+      if (!/^#\s+\S/.test(text)) throw new Error("Expected Markdown");
+      career = text;
+      setCopyButtons(false, "Copy prompt", "Copy record");
+      announce("Career record ready to copy.");
+    }).catch(function () {
+      setCopyButtons(false, "Retry loading record", "Retry loading record");
+      announce("The career record could not load. Retry loading it before copying.");
+    });
+  }
+
+  function copyText(text) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      return navigator.clipboard.writeText(text).then(function () { return true; }, fallback);
+    }
+    return fallback();
+    function fallback() {
+      return new Promise(function (resolve) {
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.left = "-9999px";
+        document.body.appendChild(ta);
+        ta.select();
+        var ok = false;
+        try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+        ta.remove();
+        resolve(ok);
+      });
+    }
+  }
+
+  tabs.forEach(function (tab) {
+    tab.addEventListener("click", function () { show(tab.getAttribute("data-k")); });
+    tab.addEventListener("keydown", function (e) {
+      var keys = ["ArrowRight", "ArrowLeft", "Home", "End"];
+      if (keys.indexOf(e.key) === -1) return;
+      e.preventDefault();
+      var i = tabs.findIndex(function (t) { return t.getAttribute("data-k") === current; });
+      var n = i;
+      if (e.key === "ArrowRight") n = (i + 1) % tabs.length;
+      if (e.key === "ArrowLeft") n = (i + tabs.length - 1) % tabs.length;
+      if (e.key === "Home") n = 0;
+      if (e.key === "End") n = tabs.length - 1;
+      show(tabs[n].getAttribute("data-k"));
+      tabs[n].focus();
+    });
+  });
+
+  copyBtn.addEventListener("click", function () {
+    if (!career) {
+      loadCareer();
+      return;
+    }
+    var label = current.charAt(0).toUpperCase() + current.slice(1);
+    copyText(bundle(current)).then(function (ok) {
+      announce(ok ? "Copied the " + label + " prompt and the record." : "Copy failed. Select the prompt and copy it manually.");
+      if (!ok) return;
+      copyBtn.textContent = "Copied";
+      window.clearTimeout(copyTimer);
+      copyTimer = window.setTimeout(function () { copyBtn.textContent = "Copy prompt"; }, 1600);
+    });
+  });
+
+  var expandBtn = document.getElementById("expand");
+  var expanded = false;
+  expandBtn.addEventListener("click", function () {
+    expanded = !expanded;
+    Object.keys(prompts).forEach(function (key) {
+      prompts[key].classList.toggle("is-open", expanded);
+    });
+    expandBtn.setAttribute("aria-expanded", expanded ? "true" : "false");
+    expandBtn.textContent = expanded ? "Collapse prompt" : "Expand prompt";
+  });
+
+  copyRecordBtn.addEventListener("click", function () {
+    if (!career) {
+      loadCareer();
+      return;
+    }
+    copyText(career).then(function (ok) {
+      announce(ok ? "Copied the record." : "Copy failed. Download the file instead.");
+      if (!ok) return;
+      copyRecordBtn.textContent = "Copied";
+      window.clearTimeout(recordTimer);
+      recordTimer = window.setTimeout(function () { copyRecordBtn.textContent = "Copy record"; }, 1600);
+    });
+  });
+
+  show("advocate");
+  loadCareer();
+})();
+</script>
+</body>
+</html>
