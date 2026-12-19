@@ -17,6 +17,18 @@ I lead marketing campaigns and design and host live programmes for tech teams, f
 
 The visual system is deliberately bold: Bricolage Grotesque, black-and-white editorial layouts, marker highlights and thick borders.
 
+## Explore the site
+
+| Page | Source |
+| --- | --- |
+| [Case studies](https://kitti.borissza.com/work/) | [work/](work/) |
+| [Career record](https://kitti.borissza.com/career/) | [career/](career/) |
+| [How I work with AI](https://kitti.borissza.com/ai/) | [ai/](ai/) |
+| [RedStone · TokenizeThis 2027](https://kitti.borissza.com/RedStone/) | [RedStone/](RedStone/) |
+| [Apex Lab · Events and social media](https://kitti.borissza.com/apex-lab/) | [apex-lab/](apex-lab/) |
+| [Csernok Gyula · Portfólióvázlat](https://kitti.borissza.com/gyula/) | [gyula/](gyula/) |
+| [Adroit · Marketing work sample](https://kitti.borissza.com/adroit/) | [adroit/](adroit/) |
+
 ## Under the hood
 
 Static HTML, CSS and JavaScript with GitHub Pages hosting. No build step is required to review the static pages locally.
