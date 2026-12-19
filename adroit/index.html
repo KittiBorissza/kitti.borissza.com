@@ -44,10 +44,73 @@ main p a{line-height:1.35}
 @media(max-width:420px){.hero,.section-head,.workshop,.comparison,.teaser,.about,.cols{grid-template-columns:minmax(0,1fr)}.stat strong{font-size:40px}.slide-strip{grid-template-columns:repeat(5,minmax(0,1fr))}.slide-thumb{min-width:44px;min-height:44px}.bar-label span{min-width:0}.hero .actions .btn{max-width:100%}}
 .qualify{margin-top:24px}.qualify h3{font-size:clamp(1.35rem,2.4vw,1.8rem)}.qualify p{max-width:none}
 html,body{overflow-x:clip}main,.demo,.demo iframe{max-width:100%}
-@media(max-width:420px){.event-list li{grid-template-columns:minmax(0,1fr)}.event-list .when{overflow-wrap:anywhere}.qualify{padding:18px}}</style>
+@media(max-width:420px){.event-list li{grid-template-columns:minmax(0,1fr)}.event-list .when{overflow-wrap:anywhere}.qualify{padding:18px}}
+/* Two visual treatments of the same work sample. Adroit palette restored from the 8 Dec 2026 application. */
+@font-face{font-family:Figtree;font-style:normal;font-weight:300 900;font-display:swap;src:url("fonts/figtree-latin-ext.woff2") format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Figtree;font-style:normal;font-weight:300 900;font-display:swap;src:url("fonts/figtree-latin.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+.theme-switch{display:flex;align-items:center;justify-content:flex-end;gap:8px;max-width:1220px;margin:auto;padding:0 28px 8px;font-size:.8rem}
+.theme-switch[hidden]{display:none}
+.theme-switch-label{font-weight:650;color:var(--muted)}
+.theme-options{display:inline-flex;align-items:center;border:1px solid var(--ink);border-radius:8px;padding:2px;gap:2px;background:#fff}
+.theme-options button{background:transparent;border:0;border-radius:5px;color:var(--ink);font:650 .8rem/1.2 Bricolage,Arial,sans-serif;cursor:pointer;padding:7px 10px;min-height:44px;white-space:nowrap}
+.theme-options button[aria-pressed=true]{background:var(--ink);color:#fff}
+section{scroll-margin-top:155px}
+@media(max-width:620px){.theme-switch{justify-content:center;flex-wrap:wrap;padding:0 18px 8px;gap:5px}.theme-options button{padding:7px 9px}}
+body[data-theme="adroit"]{--paper:#fbfbfd;--ink:#212124;--muted:#62626a;--line:#e7e7ec;--lav:#dcccff;--lime:#c5f8c0;--peach:#f8d2b0;--yellow:#dcccff;--pink:#f8d2b0;--border:1px solid var(--line);--shadow:0 1px 2px rgba(33,33,36,.06);background:radial-gradient(ellipse at 2% 2%,rgba(220,204,255,.36),transparent 30%),radial-gradient(ellipse at 100% 9%,rgba(197,248,192,.35),transparent 28%),radial-gradient(ellipse at 20% 62%,rgba(248,210,176,.25),transparent 35%),var(--paper);background-attachment:fixed;font:400 17px/1.6 Figtree,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+[data-theme="adroit"] .top{background:rgba(251,251,253,.94);backdrop-filter:blur(12px)}
+[data-theme="adroit"] .theme-options{border-color:var(--line);border-radius:999px}
+[data-theme="adroit"] .theme-options button{font-family:Figtree,Arial,sans-serif;border-radius:999px;font-weight:500}
+[data-theme="adroit"] .brand{font-weight:500;letter-spacing:-.02em}
+[data-theme="adroit"] .nav{font-weight:500}
+[data-theme="adroit"] main{max-width:1080px}
+[data-theme="adroit"] .mast,[data-theme="adroit"] .theme-switch{max-width:1080px}
+[data-theme="adroit"] h1,[data-theme="adroit"] h2,[data-theme="adroit"] h3{font-weight:500;letter-spacing:-.035em;line-height:1.13}
+[data-theme="adroit"] h1{font-size:clamp(2.7rem,5.6vw,5.4rem);max-width:15ch}
+[data-theme="adroit"] h2{font-size:clamp(2rem,4vw,3rem)}
+[data-theme="adroit"] h3{font-size:clamp(1.3rem,2.1vw,1.8rem)}
+[data-theme="adroit"] .meta{font-weight:500;letter-spacing:.015em;text-transform:none;color:var(--muted)}
+[data-theme="adroit"] .highlight{background:linear-gradient(to right,#dcccff,#c5f8c0);border-radius:3px;padding:0 .06em}
+[data-theme="adroit"] .highlight.pink{background:linear-gradient(to right,#dcccff,#f8d2b0)}
+[data-theme="adroit"] .highlight.green{background:linear-gradient(to right,#c5f8c0,#dcccff)}
+[data-theme="adroit"] .btn,[data-theme="adroit"] .nav .contact,[data-theme="adroit"] .post .copy-btn{border:1px solid #d5d5dc;background:rgba(255,255,255,.78);border-radius:999px;box-shadow:none;font-weight:500;padding:10px 18px;transform:none}
+[data-theme="adroit"] .btn.primary,[data-theme="adroit"] .nav .contact{background:var(--ink);border-color:var(--ink);color:white}
+[data-theme="adroit"] .btn:hover,[data-theme="adroit"] .post .copy-btn:hover{box-shadow:0 2px 6px rgba(33,33,36,.12);transform:none}
+[data-theme="adroit"] .hero .intro,[data-theme="adroit"] .hero-aside p{color:var(--muted)}
+[data-theme="adroit"] .card,[data-theme="adroit"] .stats,[data-theme="adroit"] .demo{background:rgba(255,255,255,.66);border-radius:16px;box-shadow:var(--shadow);overflow:hidden}
+[data-theme="adroit"] .slide{border-radius:12px;overflow:hidden}
+[data-theme="adroit"] .takeaway:nth-child(n){background:rgba(255,255,255,.66)}
+[data-theme="adroit"] .stat:nth-child(n){background:transparent}
+[data-theme="adroit"] .stat strong,[data-theme="adroit"] .takeaway strong{font-weight:600;letter-spacing:-.04em}
+[data-theme="adroit"] .stat span,[data-theme="adroit"] .kicker,[data-theme="adroit"] .little{font-weight:500}
+[data-theme="adroit"] .kicker::before{width:9px;height:9px;border:0;border-radius:50%;background:#a591da}
+[data-theme="adroit"] .profile,[data-theme="adroit"] .post-copy p:first-child{font-weight:600}
+[data-theme="adroit"] .avatar{border:0;border-radius:50%}
+[data-theme="adroit"] .voice-check,[data-theme="adroit"] .week-one{background:rgba(220,204,255,.25);border:1px solid #e1d9f6;border-radius:12px}
+[data-theme="adroit"] .week-one{background:rgba(197,248,192,.25);border-color:#d6ead3}
+[data-theme="adroit"] .evidence{background:#fff;color:var(--ink);border-radius:16px;box-shadow:var(--shadow)}
+[data-theme="adroit"] .evidence .note{color:var(--muted)}
+[data-theme="adroit"] .finding{border:1px solid var(--line);border-radius:10px}
+[data-theme="adroit"] .finding strong{color:var(--ink);font-weight:600}
+[data-theme="adroit"] .label-note{background:#f4f0fc;color:var(--ink);border-left:3px solid #a591da;border-radius:4px}
+[data-theme="adroit"] .verdict-badge{background:#fae3d8;color:#633322;border:1px solid #edc0ae;border-radius:999px;font-weight:600}
+[data-theme="adroit"] .track{background:#eeeef2;border-radius:999px;overflow:hidden}
+[data-theme="adroit"] .fill{background:#66a85c}
+[data-theme="adroit"] .bar-row:nth-of-type(2) .fill{background:#b19bdd}
+[data-theme="adroit"] .bar-row:nth-of-type(3) .fill{background:#d7aa82}
+[data-theme="adroit"] .funnel{border-radius:8px;overflow:hidden}
+[data-theme="adroit"] .funnel div{border-right:1px solid #fff;font-weight:600}
+[data-theme="adroit"] .legend span::before{border:0;border-radius:3px}
+[data-theme="adroit"] .score{background:#e2f5df;border:1px solid #d4e8d1;border-radius:999px;font-weight:600}
+[data-theme="adroit"] .event-list li,[data-theme="adroit"] .agenda li{border-color:var(--line)}
+[data-theme="adroit"] .event-list strong{font-weight:600}
+[data-theme="adroit"] .teaser{background:linear-gradient(120deg,rgba(220,204,255,.45),rgba(197,248,192,.4),rgba(248,210,176,.35));border-radius:16px;box-shadow:none}
+[data-theme="adroit"] a:focus-visible,[data-theme="adroit"] button:focus-visible,[data-theme="adroit"] summary:focus-visible{outline:2px solid #7054b2;outline-offset:3px}
+@media(max-width:420px){[data-theme="adroit"] .hero h1{font-size:clamp(2.5rem,10vw,3.8rem)}}
+
+</style>
 </head>
-<body>
-<header class="top"><div class="mast"><a class="brand" href="https://kitti.borissza.com/">Kitti Borissza</a><nav class="nav" aria-label="Work sample navigation"><a href="#linkedin">LinkedIn</a><a href="#workshop">Workshop</a><a href="#prototype">Prototype</a><a href="#pr">PR & events</a><a class="contact" href="https://calendly.com/borisszakitti/30min">Let's talk</a></nav></div></header>
+<body data-theme="kitti">
+<header class="top"><div class="mast"><a class="brand" href="https://kitti.borissza.com/">Kitti Borissza</a><nav class="nav" aria-label="Work sample navigation"><a href="#linkedin">LinkedIn</a><a href="#workshop">Workshop</a><a href="#prototype">Prototype</a><a href="#pr">PR & events</a><a class="contact" href="https://calendly.com/borisszakitti/30min">Let's talk</a></nav></div><div class="theme-switch" id="theme-switch" role="group" aria-label="View it in" hidden><span class="theme-switch-label">View it in:</span><div class="theme-options"><button type="button" data-view="kitti" aria-pressed="true">Kittish design</button><button type="button" data-view="adroit" aria-pressed="false">Adroit design</button></div></div></header>
 <main>
 <div class="hero"><div><p class="meta">Adroit Group · Marketing Operations Manager · Work sample</p><h1>I speak tech.<br>I make it <span class="highlight">matter.</span></h1><p class="intro">Four assignments and two live experiments built around one question: how do you turn technical work into useful business conversations?</p><div class="actions"><a class="btn primary" href="#prototype">Try my prototype</a><a class="btn" href="#linkedin">Explore the work</a></div></div><aside class="hero-aside"><p class="little">Kitti Borissza · December 2026</p><p>I lead marketing campaigns and design and host live programmes for tech teams. I plan the job and I do it.</p><a href="https://kitti.borissza.com/">Portfolio and career record</a></aside></div>
 <section class="cto-strip" aria-labelledby="cto-heading"><h2 id="cto-heading">What a CTO should take away</h2><div class="cto-grid">
@@ -117,6 +180,20 @@ html,body{overflow-x:clip}main,.demo,.demo iframe{max-width:100%}
 <footer class="footer"><p>Kitti Borissza · Work sample for review · December 2026</p><a href="README.md">Work-sample overview</a><a href="https://www.linkedin.com/in/kittiborissza/">LinkedIn</a></footer>
 </main>
 <script>
+// Default to Kitti's original design on every new page visit.
+const themeSwitch=document.getElementById('theme-switch');
+if(themeSwitch){
+  const themeButtons=[...themeSwitch.querySelectorAll('[data-view]')];
+  function setTheme(theme){
+    document.body.dataset.theme=theme;
+    themeButtons.forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.view===theme)));
+    document.querySelector('meta[name="theme-color"]').setAttribute('content',theme==='adroit'?'#fbfbfd':'#fcfcfa');
+  }
+  themeButtons.forEach(button=>button.addEventListener('click',()=>setTheme(button.dataset.view)));
+  setTheme('kitti');
+  themeSwitch.hidden=false;
+}
+
 document.querySelectorAll('[data-copy]').forEach(button=>button.addEventListener('click',async()=>{
 const post=document.getElementById(button.dataset.copy);const status=button.nextElementSibling;
 const value=post.innerText.trim();
@@ -124,3 +201,4 @@ try{await navigator.clipboard.writeText(value);status.textContent='Draft copied.
 }));
 </script>
 </body></html>
+
