@@ -1,6 +1,0 @@
-Verified original export SHA-256: 61cfcdfd473a7479d83020edb016e2e4f92caa774c954acf3bb7eb19a35ece7c
-TF-IDF + logistic regression: complete 711/711 | test 405/520 = 77.88% | median 1.2 ms | frozen policy auto=337, wrong=32
-jev-1.16.0: complete 711/711 | test 345/520 = 66.35% | median 72.7 ms | frozen policy auto=0, wrong=0
-claude-haiku-5-5: complete 711/711 | test 338/520 = 65.00% | median 1156.9 ms | frozen policy auto=0, wrong=0
-Retrospective cascade .95: 279 Claude calls bypassed, 339/520 correct, mean 601.2 ms, cost $0.03696 vs $0.06478 (42.9% saving).
-PASS: 2,133 completed prediction records; same test IDs and labels; model IDs, scores, accuracy, macro-F1, median latency, frozen policy and cascade verified.
