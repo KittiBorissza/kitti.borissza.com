@@ -31,14 +31,14 @@ The submission is organised around a single approach: original engineering evide
 | Jev 1.16.0 | 345/520 · 66.35% | 72.7 ms HTTP |
 | Claude Haiku 5.5 | 338/520 · 65.00% | 1,156.9 ms HTTP |
 
-- [Offline verification output](benchmark-verification.txt): 2,133 completed prediction records, matched test IDs and labels, accuracy, macro-F1, median latency, frozen policy and .95 cascade.
-- [Held-out row-by-row comparison](benchmark-test-rows.csv): 520 rows with predicted labels, scores, timing and estimated API costs.
-- [Provenance and SHA-256 manifest](benchmark-manifest.json): original export fingerprint and original run references (private Actions links may require access).
-- **[Download benchmark-evidence.zip](benchmark-evidence.zip):** original compressed Actions export, model status/metrics, dataset reports, Python preparation and runners, workflow references, FOSDEM lexical baseline evidence and offline verification script. The folder structure and README inside the archive tell you how to inspect and reproduce the saved results.
+- [Offline verification output](evidence/benchmark-verification.txt): 2,133 completed prediction records, matched test IDs and labels, accuracy, macro-F1, median latency, frozen policy and .95 cascade.
+- [Held-out row-by-row comparison](evidence/benchmark-test-rows.csv): 520 rows with predicted labels, scores, timing and estimated API costs.
+- [Provenance and SHA-256 manifest](evidence/benchmark-manifest.json): original export fingerprint and original run references (private Actions links may require access).
+- **[Download benchmark-evidence.zip](evidence/benchmark-evidence.zip):** original compressed Actions export, model status/metrics, dataset reports, Python preparation and runners, workflow references, FOSDEM lexical baseline evidence and offline verification script. The folder structure and README inside the archive tell you how to inspect and reproduce the saved results.
 
 Run the offline verification after downloading and extracting the archive:
 
-    unzip benchmark-evidence.zip
+    unzip evidence/benchmark-evidence.zip
     cd benchmark-evidence
     python3 verify.py
 

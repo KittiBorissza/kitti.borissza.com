@@ -23,11 +23,11 @@ I evaluated Jev twice: matching conference tracks (117 held-out FOSDEM talks) an
 | --- | --- |
 | [Research method & limitations](RESEARCH-METHOD.md) | Dataset selection, evaluation, source notes and decisions |
 | [Fintech benchmark plan](FINTECH-BENCHMARK-PLAN.md) | Candidate datasets, verified BANKING77 subset, controls and fresh-data plan |
-| [Held-out test rows](benchmark-test-rows.csv) | 520 paired predictions and observed timing/cost estimates |
-| [Verification output](benchmark-verification.txt) · [Manifest](benchmark-manifest.json) | Offline checks on 2,133 completed prediction records and provenance |
-| [Evidence archive](benchmark-evidence.zip) | Original export, evaluation metrics, Python code, historical workflow references, FOSDEM lexical baseline and verification script |
+| [Held-out test rows](evidence/benchmark-test-rows.csv) | 520 paired predictions and observed timing/cost estimates |
+| [Verification output](evidence/benchmark-verification.txt) · [Manifest](evidence/benchmark-manifest.json) | Offline checks on 2,133 completed prediction records and provenance |
+| [Evidence archive](evidence/benchmark-evidence.zip) | Original export, evaluation metrics, Python code, historical workflow references, FOSDEM lexical baseline and verification script |
 | [Technical simulators](https://kitti.borissza.com/adroit/03-Decision-Desk-Demo.html#technical-background) | Optional cascade and business-volume scenarios; not measured business impact |
 
-Download and extract the [evidence archive](benchmark-evidence.zip) and run `python3 verify.py` from its extracted folder. This checks saved outputs without new model calls or credentials.
+Download and extract the [evidence archive](evidence/benchmark-evidence.zip) and run `python3 verify.py` from its extracted folder. This checks saved outputs without new model calls or credentials.
 
 The raw per-request FOSDEM API exports, raw ticket text, private contacts, API credentials and commercial roadmap are not included. The public research is independent; the proposed workshop, event activation and fintech pilot have not been executed. I directed the research, use-case choices, evaluation criteria and editorial judgement, with AI-assisted research, code and drafting.

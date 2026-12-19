@@ -34,7 +34,7 @@ In a retrospective replay, a Jev score threshold of .95 bypassed Claude on 279/5
 
 On this measured replay, the saving across 520 tickets is roughly $0.03 (about $0.064 for Claude-only versus about $0.037 for the cascade). An illustrative linear projection, using the same per-call cost and bypass rate and excluding infrastructure, staff and retries, puts the saving at about $0.53 a month at 10,000 tickets, about $5.30 at 100,000, and about $53 at a million.
 
-On this run, the cheaper cascade saved about three US cents across 520 tickets. At a million tickets a month that is roughly $50, which is rounding error next to one hour of an engineer's time. The reason to look at Jev is speed and control: its median response was 15.9× faster than Claude's, and its typed probability scores let you decide which tickets go straight to a human-reviewed suggestion and which need a second model. Cost per API call is not the business case here; review time and routing quality are.
+The reason to consider Jev is speed and control: review time and routing quality matter more than inference cost.
 
 These are sequential replay estimates on previously inspected data, not a live integrated test or statistical proof of equivalent quality. The hardest cases and the value of the fallback require fresh validation. Model confidence is not calibrated correctness.
 

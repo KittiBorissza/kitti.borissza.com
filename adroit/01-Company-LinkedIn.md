@@ -10,7 +10,7 @@ AI changes the cost of finding those rules. It doesn't remove the need to check 
 
 That is how we approach legacy work at Adroit: AI traces dependencies and documents what the old software actually does, then our engineers move it across in stages and check that the parts you rely on still work.
 
-Before rewriting anything, answer three questions first:
+Before rewriting, establish what must survive:
 • What dependencies and business rules must survive?
 • Who can validate those rules against the real process?
 • Which tests will protect critical behaviour during a staged migration?
@@ -23,4 +23,10 @@ Source: Ensono, 2026 State of IT Modernization Report, 15 September 2026.
 
 Primary source: https://www.ensono.com/insights-and-news/newsroom-and-press/ensono-research-finds-78-of-it-leaders-see-growing-value-in-legacy-systems-as-ai-reshapes-modernization/
 
-Audience: technology leaders responsible for legacy systems. Survey by IT-services provider; UK/US, self-reported. Suggested visual: two labelled numbers, 78% and 52%. No publication without approval.
+Audience: technology leaders responsible for legacy systems. Survey by IT-services provider; UK/US, self-reported.
+
+## LinkedIn execution note
+
+- Visual: a two-number graphic (78% and 52%) with the source in the caption.
+- Publish: company page; ask a delivery engineer to add a concrete migration lesson.
+- First hour: I reply to migration questions and invite the engineer into technical threads.
