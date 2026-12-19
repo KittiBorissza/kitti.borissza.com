@@ -1,1 +1,26 @@
-# kitti.borissza.com
+# Kitti Borissza — portfolio
+
+> **From “what is it?” to “I'm in.”**
+
+I lead marketing campaigns and design and host live programmes for tech teams, founders and agencies. This website is both my portfolio and an experiment in making a career record genuinely useful to people and AI.
+
+**[Visit the portfolio ↗](https://kitti.borissza.com/) · [Case studies ↗](https://kitti.borissza.com/work/) · [How I work with AI ↗](https://kitti.borissza.com/ai/)**
+
+<img src="assets/portfolio/compass-host.webp" alt="Kitti hosting at Compass" width="100%">
+
+## What I built
+
+- **Editorial portfolio:** case studies, an interactive map, recommendations and my toolset.
+- **Assess me:** a role-fit workflow that lets recruiters work with my career record and a structured AI prompt.
+- **AI workflow demos:** examples of how I use AI to research, design, build and iterate.
+- **Targeted project pages:** practical proposals and application-specific work, not generic cover letters.
+
+The visual system is deliberately bold: Bricolage Grotesque, black-and-white editorial layouts, marker highlights and thick borders.
+
+## Under the hood
+
+Static HTML, CSS and JavaScript with GitHub Pages hosting. No build step is required to review the static pages locally.
+
+Run `python3 -m http.server 8000` and open [localhost:8000](http://localhost:8000). Start with `index.html`; `work/`, `career/` and `ai/` contain the deeper portfolio sections. The machine-readable career record lives in [career.md](career.md).
+
+Site content and original assets are portfolio material, not a blanket open-source license.
