@@ -8,7 +8,7 @@ Four assignments and two live experiments built around one question: how do you 
 
 ## What a CTO should take away
 
-- **77.9% vs 66.3%:** the trained baseline beat zero-shot Jev on 520 tickets. Neither zero-shot model met the frozen routing-risk criterion. [Decision Desk](03-Decision-Desk-Demo.html).
+- **77.9% vs 66.3%:** the trained baseline beat zero-shot Jev on 520 tickets. Neither zero-shot model met the frozen routing-risk criterion, selected on development data and evaluated on the held-out test. [Decision Desk](03-Decision-Desk-Demo.html).
 - **€21.25 → €14.27:** illustrative cost per verified PR review (−32.8%), assuming equal quality. [AI Value Calculator](02-AI-Value-Calculator.html).
 - **60-minute CTO workshop:** each attendee leaves with a proposed test or clear reason to wait. [Workshop deck](02-Webinar-Deck.pdf).
 
