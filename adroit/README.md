@@ -1,54 +1,40 @@
 # Less hype. More evidence.
 
-**Kitti Borissza · Marketing Operations Manager — work sample for Adroit Group · December 2026**
+**Kitti Borissza · Adroit Group — Marketing Operations Manager hiring exercise · December 2026**
 
-I turn complex technology into business conversations worth having. I lead marketing campaigns and design and host live programmes for technology teams. I plan the job and I do it.
+[Open the live submission →](https://kitti.borissza.com/adroit/) · [Research method and benchmark evidence](RESEARCH-METHOD.md)
 
-**[Open the live work sample →](https://kitti.borissza.com/adroit/)**
+One communication concept: turn engineering evidence into qualified buyer conversations. Make the technical claim useful, let buyers test it, and take the evidence to the right people.
 
-Four assignments, two working demos and one proposed enterprise pilot built around one question: how do you turn technical work into useful business conversations?
+## Four assignments
 
-## What a CTO should take away
-
-- **77.9% vs 66.3%:** the trained baseline beat zero-shot Jev on 520 tickets. Neither zero-shot model met the frozen routing-risk criterion, selected on development data and evaluated on the held-out test. [Decision Desk](https://kitti.borissza.com/adroit/03-Decision-Desk-Demo.html).
-- **€21.25 → €14.27:** illustrative cost per verified PR review (−32.8%), assuming equal quality. [AI Value Calculator](https://kitti.borissza.com/adroit/02-AI-Value-Calculator.html).
-- **60-minute CTO workshop:** each attendee leaves with a proposed test or clear reason to wait. [Workshop deck](02-Webinar-Deck.pdf).
-
-| **270** | **20** | **2** | **520** |
-| :---: | :---: | :---: | :---: |
-| Events reviewed | Datasets screened for business relevance | Exploratory benchmarks | Held-out enterprise tickets |
-
-## The four deliverables
-
-| Assignment | What I made | Open |
+| Assignment | What I delivered | Review |
 | --- | --- | --- |
-| **01 / LinkedIn** | Two distinct research-led voices: enterprise modernisation and changing build-versus-buy economics. Both give technology leaders a concrete decision to consider. | [Company post](01-Company-LinkedIn.md) · [Executive post](01-Executive-LinkedIn.md) |
-| **02 / Webinar** | **More code. More value?** — a free, limited-seat working session for technology leaders. An interactive AI Value Calculator, a paired challenge, shared takeaways, and a personal test plan participants take home. | [Workshop & mini-campaign](workshop-plan.html) · [10-slide deck](02-Webinar-Deck.pdf) · [Calculator](02-AI-Value-Calculator.html) |
-| **03 / System One** | **Decision Desk** — an interactive enterprise IT-routing prototype comparing a traditional classifier, Jev and Claude. Quality, latency, cost and human review, grounded in measured results. | [Case study](03-Decision-Desk-Case-Study.md) · [Download HTML demo](03-Decision-Desk-Demo.html) |
-| **04 / PR & events** | A buyer-led scoring framework, five representative Europe/US conference opportunities, earned-media routes, comparable consultancy examples and one activation mini-playbook. | [Research and recommendations](04-PR-and-Conference-Research.md) |
+| **01 / LinkedIn** | Two distinct research-led voices: enterprise modernisation and changing build-versus-buy economics. | [Company draft](01-Company-LinkedIn.md) · [Executive draft](01-Executive-LinkedIn.md) |
+| **02 / Webinar** | **More code. More value?** A 60-minute, limited-seat workshop: test a real workflow and leave with a personal test plan. | [Workshop plan](https://kitti.borissza.com/adroit/workshop-plan.html) · [10-slide deck](02-Webinar-Deck.pdf) · [Calculator](https://kitti.borissza.com/adroit/02-AI-Value-Calculator.html) |
+| **03 / System One** | **Decision Desk for fintech operations (proposed):** payment-exception triage, structured suggestions, human approval and audit trail. Two working demos informed the concept. | [Case study](https://kitti.borissza.com/adroit/case-study.html) · [Working replay](https://kitti.borissza.com/adroit/03-Decision-Desk-Demo.html) · [Evidence](RESEARCH-METHOD.md#inspect-the-benchmark) |
+| **04 / PR & events** | Original engineering evidence → earned visibility → qualified buyer conversations. Scored 270 events; selected five representative Europe/US opportunities and an activation example. | [PR research](https://kitti.borissza.com/adroit/pr-research.html) · [Research notes & sources](04-PR-and-Conference-Research.md) |
 
-> **Try the prototype:** Download the HTML demo from GitHub and open it in your browser. It's a self-contained replay of recorded benchmark results, not a hosted API. No credentials needed.
+## Two working demos, one proposed next build
 
-## Two demos I built; one proposed next build
+- [AI Value Calculator](https://kitti.borissza.com/adroit/02-AI-Value-Calculator.html): test workflow economics. Prefilled numbers are illustrative; equal quality is assumed.
+- [Decision Desk](https://kitti.borissza.com/adroit/03-Decision-Desk-Demo.html): interactive offline replay of measured IT-routing predictions. No API credentials, no live model calls.
+- **Proposed with Adroit (not built):** enterprise payment-exception triage, with permissioned case queues, rules and model suggestions, human approval and an audit trail. Measure time to correct assignment, review effort, rework and cost per verified outcome.
 
-- **AI Value Calculator:** a working workshop tool for testing workflow economics.
-- **Decision Desk:** an offline replay of measured IT-routing predictions, following an earlier FOSDEM classification benchmark.
-- **Proposed with Adroit (not built):** a permissioned enterprise Decision Desk for payment-exception triage, with rules, model suggestions, human approval and audit trail. Measure time to correct assignment, rework and cost per verified outcome. No automated payment decisions.
+## Evidence and reproducibility
 
-## What the research changed
+| Open | What is inside |
+| --- | --- |
+| [Research method](RESEARCH-METHOD.md) | Research decisions behind all four assignments, source links, interpretation and limitations. |
+| [Verification output](benchmark-verification.txt) | Offline check of 2,133 recorded predictions, frozen risk policy and retrospective cascade. |
+| [Held-out results](benchmark-test-rows.csv) | Row-by-row comparison on 520 test tickets. |
+| [Provenance](benchmark-manifest.json) | Saved export checksums and historic run references. |
+| [Benchmark evidence archive](benchmark-evidence.zip) | Original export, evaluation metrics, research code, historical workflow references, dataset reports and verification script, with a guide inside. |
 
-- **AI-native delivery:** Faster implementation shifts the challenge toward verification, integration, ownership and measurable outcomes.
-- **Decision intelligence:** In my enterprise benchmark, Jev was much faster and cheaper than Claude, but a trained conventional classifier was more accurate. I recommend human-reviewed triage assistance only, pending fresh validation.
-- **Marketing:** A live working session has a different purpose from a video recording. Design for participation and a useful take-away, measure engagement and qualified follow-up, and test the hypothesis before expanding.
+**Key finding:** 77.88% trained baseline, 66.35% zero-shot Jev, 65.00% zero-shot Claude. Neither zero-shot model met the frozen autonomous routing-risk target. Jev’s median HTTP response was 15.9× faster than Claude’s; investigate human-reviewed assistance, not autonomous routing. See the [limitations](03-Decision-Desk-Case-Study.md).
 
-## Beyond the brief: a paid entry point
+## Scope
 
-**AI Decision Architecture Assessment.** A potential new, paid, fixed-scope service for enterprise teams that need to decide where AI creates value, what should remain with people, and what is worth implementing. A clear first engagement could open the door to Adroit's delivery services.
+Beyond the brief, I propose a fixed-scope AI Decision Architecture Assessment as a potential paid entry point to Adroit’s delivery services. The public work sample keeps private contact data, raw ticket text, API credentials and full commercial roadmap outside the reviewer pack.
 
-I have explored how this and other diagnostic formats could be packaged and distributed. I'd like to discuss which opportunity fits Adroit's clients and commercial model — and develop the offer together.
-
-**What we’d validate in week 1:** Buyer fit, speaker availability, qualification and pipeline baselines, plus a matched, permissioned workflow test. I have intentionally withheld the full commercial GTM strategy and event inventory.
-
-**[Kitti Borissza](https://kitti.borissza.com/)** · Work sample for review · Prepared for Adroit’s hiring exercise; independent analysis, not endorsed by Adroit.
-
-**Working method:** I led the research, use-case choices, evaluation criteria, editorial judgement and presentation; AI tools assisted with research, code and drafting.
+Prepared for Adroit’s hiring exercise; independent analysis, not endorsed by Adroit. I led the research, use-case choices, evaluation criteria and editorial judgement, with AI-assisted research, code and drafting.
