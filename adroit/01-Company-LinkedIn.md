@@ -1,0 +1,24 @@
+# Company page — draft for review
+
+Your legacy system might be your biggest AI asset.
+
+Ensono's September 2026 survey of IT decision-makers in the UK and US found that 78% see their existing legacy systems as more important today than two years ago. 52% are opting to extend and improve existing systems rather than replace them outright.
+
+That makes sense. A 15-year-old application may contain the business rules that make a company work. Some are documented. Many live in the code.
+
+AI changes the cost of finding those rules. It doesn't remove the need to check them.
+
+Before rewriting anything, run a focused modernization assessment:
+• Map dependencies and extract the business logic.
+• Validate the findings with the people who own the process.
+• Protect critical behaviour with tests, then migrate in stages.
+
+The output should be a decision: what to retain, what to modernize, and what to replace — with evidence, not a rewrite reflex.
+
+What would you preserve if you were starting your migration tomorrow?
+
+Source: Ensono, 2026 State of IT Modernization Report, 15 September 2026.
+
+Primary source: https://www.ensono.com/insights-and-news/newsroom-and-press/ensono-research-finds-78-of-it-leaders-see-growing-value-in-legacy-systems-as-ai-reshapes-modernization/
+
+Audience: technology leaders responsible for legacy systems. Survey by IT-services provider; UK/US, self-reported. Suggested visual: two labelled numbers, 78% and 52%. No publication without approval.
