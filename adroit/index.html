@@ -97,6 +97,51 @@ body[data-theme="adroit"]{--paper:#fbfbfd;--ink:#212124;--muted:#62626a;--line:#
 [data-theme="adroit"] a:focus-visible,[data-theme="adroit"] button:focus-visible,[data-theme="adroit"] summary:focus-visible{outline:2px solid #7054b2;outline-offset:3px}
 @media(max-width:420px){[data-theme="adroit"] .hero h1{font-size:clamp(2.5rem,10vw,3.8rem)}}
 
+
+/* Mobile layout: retain section access and prevent narrow-screen clipping. */
+@media(max-width:850px){
+  [data-theme="adroit"] .mast{position:relative;display:grid;grid-template-columns:minmax(0,1fr);gap:0;padding:8px 18px 0}
+  [data-theme="adroit"] .brand{width:fit-content;max-width:calc(100% - 112px);min-height:44px}
+  [data-theme="adroit"] .nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid var(--line);margin-top:5px;width:100%;font-size:.84rem}
+  [data-theme="adroit"] .nav a:not(.contact){display:flex;justify-content:center;text-align:center;line-height:1.2;padding:4px 2px;min-width:0;min-height:44px;white-space:normal}
+  [data-theme="adroit"] .nav .contact{position:absolute;top:8px;right:18px;min-height:44px;padding:8px 15px}
+  [data-theme="adroit"] section{scroll-margin-top:120px}
+  [data-theme="adroit"] .hero{align-items:start}
+}
+@media(max-width:620px){
+  [data-theme="adroit"]{background-attachment:scroll;background-image:radial-gradient(ellipse at 0 0,rgba(220,204,255,.40),transparent 460px),radial-gradient(ellipse at 100% 160px,rgba(197,248,192,.35),transparent 480px)}
+  [data-theme="adroit"] .hero{padding:28px 0 24px;gap:18px}
+  [data-theme="adroit"] .hero h1{font-size:clamp(2.35rem,10vw,3.8rem);line-height:1.12;max-width:none;overflow-wrap:normal}
+  [data-theme="adroit"] .hero .intro{font-size:1.12rem;line-height:1.5}
+  [data-theme="adroit"] .hero-aside{padding-top:12px}
+  [data-theme="adroit"] .hero-aside p{max-width:none}
+  [data-theme="adroit"] .section-head{margin-bottom:16px}
+  [data-theme="adroit"] .section-head h2,[data-theme="adroit"] .teaser h2{overflow-wrap:break-word}
+  [data-theme="adroit"] .card,[data-theme="adroit"] .evidence,[data-theme="adroit"] .teaser{padding:18px}
+  [data-theme="adroit"] .takeaway strong,[data-theme="adroit"] .stat strong{font-size:clamp(1.8rem,8vw,2.2rem);line-height:1.12;overflow-wrap:anywhere}
+  [data-theme="adroit"] .stat{padding:14px;min-width:0}
+  [data-theme="adroit"] .stats{margin-bottom:38px}
+  [data-theme="adroit"] .actions,[data-theme="adroit"] .case-links{gap:9px}
+  [data-theme="adroit"] .btn{min-width:0;white-space:normal;text-align:center}
+  [data-theme="adroit"] .demo iframe{height:clamp(480px,75vh,770px)}
+  [data-theme="adroit"] .demo-head a{width:100%}
+  [data-theme="adroit"] .slide-strip{grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}
+  [data-theme="adroit"] .slide-thumb{min-width:0;min-height:44px}
+  [data-theme="adroit"] .funnel div{min-width:28px}
+  [data-theme="adroit"] .funnel{width:100%}
+  [data-theme="adroit"] .bar-label{display:flex;flex-wrap:wrap}
+  [data-theme="adroit"] .agenda li{grid-template-columns:4.7rem minmax(0,1fr)}
+}
+@media(max-width:360px){
+  [data-theme="adroit"] main{padding-inline:14px}
+  [data-theme="adroit"] .mast{padding-inline:14px}
+  [data-theme="adroit"] .nav .contact{right:14px}
+  [data-theme="adroit"] .nav a:not(.contact){font-size:.78rem}
+  [data-theme="adroit"] .hero .actions .btn{width:100%}
+  [data-theme="adroit"] .card,[data-theme="adroit"] .evidence,[data-theme="adroit"] .teaser{padding:15px}
+  [data-theme="adroit"] .stat{padding:11px}
+}
+
 </style>
 </head>
 <body data-theme="adroit">
