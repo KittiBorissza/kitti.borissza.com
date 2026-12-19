@@ -27,6 +27,6 @@ Audience: technology leaders responsible for legacy systems. Survey by IT-servic
 
 ## LinkedIn execution note
 
-- Visual: a two-number graphic (78% and 52%) with the source in the caption.
+- Visual: [Ready-to-publish PNG](assets/linkedin-company.png) — a two-number graphic (78% and 52%) with the source in the caption.
 - Publish: company page; ask a delivery engineer to add a concrete migration lesson.
 - First hour: I reply to migration questions and invite the engineer into technical threads.

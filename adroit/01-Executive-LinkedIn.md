@@ -30,6 +30,6 @@ May 4–June 8, 2026, 1,719 respondents in 97 nations; weighted survey. Proposed
 
 ## LinkedIn execution note
 
-- Visual: a simple build-versus-buy decision graphic, with the 32% source in the caption.
+- Visual: [Ready-to-publish PNG](assets/linkedin-executive.png) — a simple build-versus-buy decision graphic, with the 32% source in the caption.
 - Publish: Ádám’s profile after voice review; company page adds a relevant delivery perspective.
 - First hour: Ádám responds personally to build-versus-buy experiences; I flag technical follow-ups.
