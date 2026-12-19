@@ -6,7 +6,7 @@ I turn complex technology into business conversations worth having. I lead marke
 
 **[Open the live work sample →](https://kitti.borissza.com/adroit/)** · [CV](Kitti_Borissza_Adroit_CV.pdf)
 
-Four assignments and two live experiments built around one question: how do you turn technical work into useful business conversations?
+Four assignments, two working demos and one proposed enterprise pilot built around one question: how do you turn technical work into useful business conversations?
 
 ## What a CTO should take away
 
@@ -25,9 +25,15 @@ Four assignments and two live experiments built around one question: how do you 
 | **01 / LinkedIn** | Two distinct research-led voices: enterprise modernisation and changing build-versus-buy economics. Both give technology leaders a concrete decision to consider. | [Company post](01-Company-LinkedIn.md) · [Executive post](01-Executive-LinkedIn.md) |
 | **02 / Webinar** | **More code. More value?** — a free, limited-seat working session for technology leaders. An interactive AI Value Calculator, a paired challenge, a collective harvest, and a personal test plan participants take home. | [Workshop & mini-campaign](02-Webinar-Plan.md) · [10-slide deck](02-Webinar-Deck.pdf) · [Calculator](02-AI-Value-Calculator.html) |
 | **03 / System One** | **Decision Desk** — an interactive enterprise IT-routing prototype comparing a traditional classifier, Jev and Claude. Quality, latency, cost and human review, grounded in measured results. | [Case study](03-Decision-Desk-Case-Study.md) · [Download HTML demo](03-Decision-Desk-Demo.html) |
-| **04 / PR & events** | A buyer-led scoring framework, five representative conference opportunities, earned-media routes, comparable consultancy examples and one activation mini-playbook. | [Research and recommendations](04-PR-and-Conference-Research.md) |
+| **04 / PR & events** | A buyer-led scoring framework, five representative Europe/US conference opportunities, earned-media routes, comparable consultancy examples and one activation mini-playbook. | [Research and recommendations](04-PR-and-Conference-Research.md) |
 
 > **Try the prototype:** Download the HTML demo from GitHub and open it in your browser. It's a self-contained replay of recorded benchmark results, not a hosted API. No credentials needed.
+
+## Two demos I built; one proposed next build
+
+- **AI Value Calculator:** a working workshop tool for testing workflow economics.
+- **Decision Desk:** an offline replay of measured IT-routing predictions, following an earlier FOSDEM classification benchmark.
+- **Proposed with Adroit (not built):** a permissioned enterprise Decision Desk for payment-exception triage, with rules, model suggestions, human approval and audit trail. Measure time to correct assignment, rework and cost per verified outcome. No automated payment decisions.
 
 ## What the research changed
 
@@ -39,10 +45,17 @@ Four assignments and two live experiments built around one question: how do you 
 
 | Cadence | Proposed routine |
 | --- | --- |
-| Daily | Keep scheduled posts moving, own my share of the writing, respond to comments and route technical questions. |
-| Weekly | Review the content calendar, brief designers and editors, chase approvals and monitor competitors. Keep owners and deadlines clear. |
+| Daily | Keep scheduled posts moving, write roughly one fifth of the content myself, respond to comments and route technical questions. |
+| Weekly | Review the content calendar, brief designers and video editors, chase approvals and monitor competitors. Keep owners and deadlines clear. |
 | Monthly | Review channel, community and event KPIs; report what worked, what is blocked and which changes to test. |
 | Quarterly | Deliver one buyer-focused event, from format and speaker briefing to promotion, facilitation, recap and permissioned follow-up. |
+
+### First 30 days
+
+- Week 1: meet sales, delivery and marketing; audit calendar, approvals, competitors and KPI baselines.
+- Week 2: set the rolling editorial calendar, technical review and publishing rhythm.
+- Week 3: write, brief design/video and coordinate the next quarterly event plan.
+- Week 4: review reach, engagement, qualified conversations and event funnel; agree next tests.
 
 ## Beyond the brief: a paid entry point
 
@@ -52,4 +65,6 @@ I have explored how this and other diagnostic formats could be packaged and dist
 
 **What we’d validate in week 1:** Buyer fit, speaker availability, qualification and pipeline baselines, plus a matched, permissioned workflow test. I have intentionally withheld the full commercial GTM strategy and event inventory.
 
-**[Kitti Borissza](https://kitti.borissza.com/)** · Work sample for review · Independent work sample, not commissioned or endorsed by Adroit.
+**[Kitti Borissza](https://kitti.borissza.com/)** · Work sample for review · Prepared for Adroit’s hiring exercise; independent analysis, not endorsed by Adroit.
+
+**Working method:** I led the research, use-case choices, evaluation criteria, editorial judgement and presentation; AI tools assisted with research, code and drafting.

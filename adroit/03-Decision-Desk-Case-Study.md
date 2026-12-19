@@ -52,6 +52,12 @@ The replay uses 520 held-out prediction records and 36 curated short display sni
 
 ## Where this could go
 
+**Next build: an enterprise Decision Desk for fintech operations (proposed, not built).** I would build this with Adroit’s engineers, not pretend the trial-task replay is a production system. Start with one reversible, high-volume workflow: payment-exception triage, where a bank or payments team needs to investigate, prioritise and assign cases without automating payment approvals.
+
+Connect a permissioned case queue and internal knowledge base; compare deterministic rules, a trained baseline and Jev; route uncertain cases to an LLM for suggested context and to a human for approval. Record evidence, confidence, overrides and outcomes in an audit trail. No autonomous money movement or customer decisions.
+
+Measure time to correct assignment, human review effort, rework and cost per verified outcome against the existing workflow on fresh labelled cases. Agree risk limits and security requirements with the client before any integration; expand only after a controlled pilot meets them.
+
 An evidence-led enterprise decision architecture assessment: choose one reversible workflow, compare simple automation, structured decisions, LLMs and human review on fresh permissioned client data, then measure time to correct assignment and rework alongside API cost. Expand only if the result supports it.
 
 **What we’d validate in week 1:** Get fresh, permissioned tickets with reviewed optimal queues, agree acceptable risk and rework costs, and compare the trained baseline with reviewed Jev + Claude assistance under a pre-registered test.
