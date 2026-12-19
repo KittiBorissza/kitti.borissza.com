@@ -26,6 +26,23 @@ Eleven A-tier event dates were confirmed during research; two remained condition
 
 **Time-sensitive:** The AI Engineer Europe CFP closes before expected January feedback; flag for Adroit’s decision now. No submission is assumed.
 
+## Top 10 by research score
+
+Ranking from 270 events screened on 19 December 2026. Ties share the same rank; Money20/20 USA is a conditional strategic exception, not a top-ten score. Dates below are start dates or remain unconfirmed.
+
+| Rank | Conference | Score | Location / start date |
+| ---: | --- | ---: | --- |
+| 1 | [WeAreDevelopers World Congress](https://www.wearedevelopers.com/world-congress/) | 89/100 | Berlin · 14 Jul 2027 |
+| 2 | [MoneyLIVE Summit](https://moneylive-insights.com/events/summit/) | 88/100 | London · 2 Mar 2027 |
+| 2 | [AI Engineer Europe](https://ai.engineer/) | 88/100 | London · 17 Feb 2027 |
+| 4 | [Gartner Data & Analytics Summit London](https://www.gartner.com/en/conferences/hub/data-analytics-conferences) | 83/100 | London · 10 May 2027 |
+| 5 | [Money20/20 Europe](https://europe.money2020.com/) | 82/100 | Amsterdam · 8 Jun 2027 |
+| 5 | [Digital Banking CEE Summit](https://www.bancee.eu/digital-summit) | 82/100 | Budapest · 17 Jun 2027 |
+| 5 | [QCon London](https://qconlondon.com/schedule/apr2027) | 82/100 | London · 13 Apr 2027 |
+| 5 | [Craft Conference](https://craft-conf.com/2027/blog/craft-conference-2027-from-promises-to-value/) | 82/100 | Budapest · 3 Jun 2027 |
+| 5 | [AWS Summit London](https://aws.amazon.com/events/summits/london/) | 82/100 | London · 2027 date unconfirmed |
+| 10 | [Insurtech Insights Europe](https://www.insurtechinsights.com/europe/) | 80/100 | London · 3 Mar 2027 |
+
 ## Selection and prioritisation
 
 I would prioritise the opportunities above in score order, breaking the tie between AI Engineer Europe and MoneyLIVE in favour of a technical speaking route. I would flag AI Engineer Europe's early CFP deadline immediately, while treating MoneyLIVE as a buyer-led alternative if supplier access and meetings justify the investment. Digital Banking CEE offers a lower-travel fintech opportunity. Money20/20 USA remains conditional on partner access, named buyer meetings and approved economics.
