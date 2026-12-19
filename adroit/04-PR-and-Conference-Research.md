@@ -18,18 +18,18 @@ Eleven A-tier event dates were confirmed during research; two remained condition
 
 | Event / audience | Date / place | Score | Recommended entry and evidence |
 | --- | --- | ---: | --- |
-| [WeAreDevelopers World Congress](https://www.wearedevelopers.com/world-congress/call-for-speakers) — software leaders | 14–16 Jul, Berlin | 89 | Open CFP through February 2027; submit an engineering case with original metrics and lessons, not a service pitch. |
-| [AI Engineer Europe](https://ai.engineer/europe/2027) — AI engineering leaders | 17–19 Feb, London | 88 | CFP open; deadline 31 Dec 2026, 11:59 pm Pacific. A substantive architecture or evaluation talk. No assumed vendor sponsorship, free tickets or confirmed placement. |
-| [MoneyLIVE Summit](https://moneylive-insights.com/events/summit/) — senior banking and payments decision-makers | 2–3 Mar, London | 88 | [Speaker application](https://moneylive-insights.com/events/summit/speaker-application/) is selective; a permissioned modernisation/customer case. Verify supplier-access conditions before committing. |
-| [Digital Banking CEE Summit](https://www.bancee.eu/digital-summit) — regional bank leadership | 17–18 Jun, Budapest | 82 | Focused buyer gathering; request details on vendor participation and speaker selection. No public CFP verified. |
-| [transport logistic](https://transportlogistic.de/en/) — logistics, mobility, IT and supply chain | 26–29 Apr, Munich | 79 | Vertical opportunity: industry-specific systems modernisation or workflow AI. Attend only when the relevant buyer access is established. No open CFP verified. |
+| [WeAreDevelopers World Congress](https://www.wearedevelopers.com/world-congress) — developers and engineering leaders | 14–16 Jul 2027, Berlin (CityCube / Messe Berlin) | 89 | CFP open until the end of February 2027 on Sessionize. Tickets are on sale and non-refundable. Submit an engineering case talk with original metrics, not a service pitch. |
+| [AI Engineer Europe](https://www.ai.engineer/europe/2027) — AI engineers and technical leaders | 17–19 Feb 2027, ExCeL London | 88 | CFP open; deadline 31 Dec 2026, 23:59 PST (1 Jan 2027, 08:59 CET). Sponsors: `sponsorships@ai.engineer`. Workshops are a separate add-on. An evaluation or architecture talk such as Decision Desk. No assumed free tickets or confirmed placement. |
+| [MoneyLIVE Summit](https://moneylive-insights.com/events/summit) — 2,000+ senior banking and payments leaders (CIO, Head of AI) | 2–3 Mar 2027, Business Design Centre, London | 88 | No open CFP published; selective senior speaker list. Vendors attend as delegates or sponsors. A core-modernisation case. Recheck supplier-access conditions before committing. |
+| [Digital Banking CEE Summit (4th edition)](https://bancee.events/digital-summit) — CEE bank executives | 17–18 Jun 2027, Budapest (venue TBA) | 82 | No public CFP as of December 2026; 2027 line-up TBA. Pricing is not publicly listed. Budapest home-market modernisation story. Request vendor participation details before committing. |
+| [transport logistic](https://transportlogistic.de) — logistics, IT and supply chain | 26–29 Apr 2027, Messe München | 79 | No open CFP. Trade-fair exhibitor model. Attend only with pre-arranged buyer access. |
 
 ### Partner access
 For AWS and Anthropic-related events, distinguish actual partner/speaker/sponsor presence from past participation and ecosystem relevance. Ask the existing relationship owner about a nomination, joint technical talk, approved co-marketing or a partner allocation; an allocation is not guaranteed. Verify CFP, speaker travel policy, ticket types/fees, sponsorship/booth costs and attendee access from the organiser before any commitment. A booth is not the default.
 
 ## Activation mini-playbook: WeAreDevelopers World Congress
 
-**Recommendation:** Submit an engineering case to the [public CFP](https://www.wearedevelopers.com/world-congress/call-for-speakers) and build a small buyer discussion around the evidence; commit to travel only after checking access and costs.
+**Recommendation:** Submit an engineering case to the [public CFP](https://www.wearedevelopers.com/world-congress) (open until the end of February 2027) and build a small buyer discussion around the evidence; commit to travel only after checking access and costs.
 
 - **Talk angle:** “More code. More value? What changed after we deployed coding agents.” Use permissioned Adroit rollout metrics, the quality gate, a bottleneck and what the team would do differently. I draft the abstract and coordinate review.
 - **Speaker pairing:** Adroit delivery lead and an engineer or customer-side engineering owner who can speak to outcomes. Confirm consent, actual delivery experience and organiser rules; one speaker if required.
