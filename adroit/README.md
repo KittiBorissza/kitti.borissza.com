@@ -23,7 +23,7 @@ Four assignments, two working demos and one proposed enterprise pilot built arou
 | Assignment | What I made | Open |
 | --- | --- | --- |
 | **01 / LinkedIn** | Two distinct research-led voices: enterprise modernisation and changing build-versus-buy economics. Both give technology leaders a concrete decision to consider. | [Company post](01-Company-LinkedIn.md) · [Executive post](01-Executive-LinkedIn.md) |
-| **02 / Webinar** | **More code. More value?** — a free, limited-seat working session for technology leaders. An interactive AI Value Calculator, a paired challenge, a collective harvest, and a personal test plan participants take home. | [Workshop & mini-campaign](02-Webinar-Plan.md) · [10-slide deck](02-Webinar-Deck.pdf) · [Calculator](02-AI-Value-Calculator.html) |
+| **02 / Webinar** | **More code. More value?** — a free, limited-seat working session for technology leaders. An interactive AI Value Calculator, a paired challenge, shared takeaways, and a personal test plan participants take home. | [Workshop & mini-campaign](workshop-plan.html) · [10-slide deck](02-Webinar-Deck.pdf) · [Calculator](02-AI-Value-Calculator.html) |
 | **03 / System One** | **Decision Desk** — an interactive enterprise IT-routing prototype comparing a traditional classifier, Jev and Claude. Quality, latency, cost and human review, grounded in measured results. | [Case study](03-Decision-Desk-Case-Study.md) · [Download HTML demo](03-Decision-Desk-Demo.html) |
 | **04 / PR & events** | A buyer-led scoring framework, five representative Europe/US conference opportunities, earned-media routes, comparable consultancy examples and one activation mini-playbook. | [Research and recommendations](04-PR-and-Conference-Research.md) |
 
@@ -40,22 +40,6 @@ Four assignments, two working demos and one proposed enterprise pilot built arou
 - **AI-native delivery:** Faster implementation shifts the challenge toward verification, integration, ownership and measurable outcomes.
 - **Decision intelligence:** In my enterprise benchmark, Jev was much faster and cheaper than Claude, but a trained conventional classifier was more accurate. I recommend human-reviewed triage assistance only, pending fresh validation.
 - **Marketing:** A live working session has a different purpose from a video recording. Design for participation and a useful take-away, measure engagement and qualified follow-up, and test the hypothesis before expanding.
-
-## How I’d run marketing operations
-
-| Cadence | Proposed routine |
-| --- | --- |
-| Daily | Keep scheduled posts moving, write roughly one fifth of the content myself, respond to comments and route technical questions. |
-| Weekly | Review the content calendar, brief designers and video editors, chase approvals and monitor competitors. Keep owners and deadlines clear. |
-| Monthly | Review channel, community and event KPIs; report what worked, what is blocked and which changes to test. |
-| Quarterly | Deliver one buyer-focused event, from format and speaker briefing to promotion, facilitation, recap and permissioned follow-up. |
-
-### First 30 days
-
-- Week 1: meet sales, delivery and marketing; audit calendar, approvals, competitors and KPI baselines.
-- Week 2: set the rolling editorial calendar, technical review and publishing rhythm.
-- Week 3: write, brief design/video and coordinate the next quarterly event plan.
-- Week 4: review reach, engagement, qualified conversations and event funnel; agree next tests.
 
 ## Beyond the brief: a paid entry point
 

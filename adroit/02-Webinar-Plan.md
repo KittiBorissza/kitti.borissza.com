@@ -32,7 +32,7 @@ I propose a 20-seat Zoom Meeting with 10 pairs to qualify engaged CTOs through a
 - 22–25: challenge the fixed volume and equal quality assumptions, labour versus cash savings, elapsed lead time and downstream CI/QA queues.
 - 25–35: participants use the calculator on their own workflow, including all costs, time, comparable quality gate and missing evidence. Estimates stay private.
 - 35–45: pairs challenge assumptions, identify downstream constraints and propose evidence; chat fallback, camera optional.
-- 45–55: anonymised shared harvest: pilot candidate, measure first, redesign/stop. Second vote and collective patterns.
+- 45–55: anonymised shared takeaways: pilot candidate, measure first, redesign/stop. Second vote and collective patterns.
 - 55–60: Q&A and individual next test. Download a personal test plan from the calculator.
 
 I facilitate; the technical speaker is to be agreed with Adroit. No sensitive details; record only agreed expert input, never pairs or private material. Obtain permission for anonymised summary.
@@ -42,8 +42,8 @@ I facilitate; the technical speaker is to be agreed with Adroit. No sensitive de
 - Free, genuinely limited 20 seats for 10 pairs. Transparent waitlist, calendar invite, reminder and preparation question. Date, speaker and registration URL TBD.
 - Company LinkedIn and executive/technical reposts, newsletter, curated buyer invitations and partner/community amplification where agreed. Channel tagging.
 - Invitation: “Your team ships more code. Does that translate into more value? Bring one workflow to a free 60-minute working session. Use the AI Value Calculator to test its economics, challenge assumptions in pairs and leave with a personal test plan. 20 seats because everyone takes part.”
-- Next business day: calculator, sources, permissioned anonymised harvest. No-shows get calculator and next-session waitlist option. Opt-in diagnostic discussion only; repurpose aggregate insights.
-- Measure qualified registration, show rate, poll participation, self-reported calculator and test-plan completion, harvest contributions, retained attendance, opt-in and held meetings. Validate baselines; no fabricated targets.
+- Next business day: calculator, sources, permissioned anonymised takeaways. No-shows get calculator and next-session waitlist option. Opt-in diagnostic discussion only; repurpose aggregate insights.
+- Measure qualified registration, show rate, poll participation, self-reported calculator and test-plan completion, shared takeaway contributions, retained attendance, opt-in and held meetings. Validate baselines; no fabricated targets.
 
 ## Sources
 
