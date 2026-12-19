@@ -8,6 +8,22 @@ Proposed free 20-seat, 60-minute Zoom Meeting for CTOs, engineering and transfor
 
 I propose a 20-seat Zoom Meeting with 10 pairs to qualify engaged CTOs through a useful working session. September's public material does not provide a live-attendance or pipeline baseline. The live format is therefore a testable hypothesis: active qualification and participation may produce more useful conversations than passive replays. Track qualified registrations, show rate, completed calculators (self-reported) and permissioned opt-in follow-up.
 
+## Lead qualification
+
+**Target seats:** 10 pairs (20 seats) — one technical decision-maker (CTO, VP Engineering, Engineering Director or Head of Platform) from a 50–1,000+ organisation, paired with one delivery or operations lead from the same company.
+
+**Registration gate (3 questions):**
+1. Role and engineering headcount
+2. One real workflow to price (for example PR review, ticket triage, test generation)
+3. Can you bring rough baseline numbers (monthly volume, minutes per item, quality gate)? Yes / Roughly / No
+
+**Seat allocation rules:**
+- **Accept** — technical decision-maker naming a concrete workflow, with Yes or Roughly on baseline numbers
+- **Waitlist** — right role without a workflow yet, or session full (receives the replay and calculator)
+- **Redirect politely** — vendors, recruiters, students, passive observers: “This session is for teams pricing their own workflow — here is the calculator and the September replay.”
+
+**Post-session conversion and metrics:** Offer an opt-in 30-minute technical scoping call only to attendees who finish the calculator and land on “Pilot candidate” or “Measure first”. Everyone else gets the async recap and test plan only — no uninvited sales follow-up. Track as a format hypothesis, not a proven pipeline claim: qualified registrations, show rate, self-reported completed calculators, and opt-in calls.
+
 ## Run of show
 
 - 0–5: opening poll: where does delivery slow down?

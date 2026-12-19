@@ -8,6 +8,8 @@ That makes sense. A 15-year-old application may contain the business rules that 
 
 AI changes the cost of finding those rules. It doesn't remove the need to check them.
 
+That is how we approach legacy work at Adroit: AI traces dependencies and documents what the old software actually does, then our engineers move it across in stages and check that the parts you rely on still work.
+
 Before rewriting anything, answer three questions first:
 • What dependencies and business rules must survive?
 • Who can validate those rules against the real process?
