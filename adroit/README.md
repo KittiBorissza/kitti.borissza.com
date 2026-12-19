@@ -1,15 +1,17 @@
-# From AI research to business decisions.
+# Less hype. More evidence.
 
 **Kitti Borissza · Marketing Operations Manager — work sample for Adroit Group · December 2026**
 
-I speak tech. I make it matter. I lead marketing campaigns and design live programmes for technology teams. I plan the job and I do it.
+I turn complex technology into business conversations worth having. I lead marketing campaigns and design and host live programmes for technology teams. I plan the job and I do it.
+
+**[Open the live work sample →](https://kitti.borissza.com/adroit/)** · [CV](Kitti_Borissza_Adroit_CV.pdf)
 
 Four assignments and two live experiments built around one question: how do you turn technical work into useful business conversations?
 
 ## What a CTO should take away
 
-- **77.9% vs 66.3%:** the trained baseline beat zero-shot Jev on 520 tickets. Neither zero-shot model met the frozen routing-risk criterion, selected on development data and evaluated on the held-out test. [Decision Desk](03-Decision-Desk-Demo.html).
-- **€21.25 → €14.27:** illustrative cost per verified PR review (−32.8%), assuming equal quality. [AI Value Calculator](02-AI-Value-Calculator.html).
+- **77.9% vs 66.3%:** the trained baseline beat zero-shot Jev on 520 tickets. Neither zero-shot model met the frozen routing-risk criterion, selected on development data and evaluated on the held-out test. [Decision Desk](https://kitti.borissza.com/adroit/03-Decision-Desk-Demo.html).
+- **€21.25 → €14.27:** illustrative cost per verified PR review (−32.8%), assuming equal quality. [AI Value Calculator](https://kitti.borissza.com/adroit/02-AI-Value-Calculator.html).
 - **60-minute CTO workshop:** each attendee leaves with a proposed test or clear reason to wait. [Workshop deck](02-Webinar-Deck.pdf).
 
 | **270** | **20** | **2** | **520** |
@@ -32,6 +34,15 @@ Four assignments and two live experiments built around one question: how do you 
 - **AI-native delivery:** Faster implementation shifts the challenge toward verification, integration, ownership and measurable outcomes.
 - **Decision intelligence:** In my enterprise benchmark, Jev was much faster and cheaper than Claude, but a trained conventional classifier was more accurate. I recommend human-reviewed triage assistance only, pending fresh validation.
 - **Marketing:** A live working session has a different purpose from a video recording. Design for participation and a useful take-away, measure engagement and qualified follow-up, and test the hypothesis before expanding.
+
+## How I’d run marketing operations
+
+| Cadence | Proposed routine |
+| --- | --- |
+| Daily | Keep scheduled posts moving, own my share of the writing, respond to comments and route technical questions. |
+| Weekly | Review the content calendar, brief designers and editors, chase approvals and monitor competitors. Keep owners and deadlines clear. |
+| Monthly | Review channel, community and event KPIs; report what worked, what is blocked and which changes to test. |
+| Quarterly | Deliver one buyer-focused event, from format and speaker briefing to promotion, facilitation, recap and permissioned follow-up. |
 
 ## Beyond the brief: a paid entry point
 
