@@ -1,6 +1,10 @@
-# Decision Desk: when does a decision need an LLM?
+# Decision Desk: why neither zero-shot model earned autonomous routing
 
 **Prototype concept and measured work sample · Kitti Borissza · December 2026**
+
+## The short answer
+
+**Don't automate this. Yet.** Under the frozen ≤10% misroute risk target on 520 held-out enterprise IT tickets, a trained TF-IDF + logistic regression baseline (77.88%) beat zero-shot Jev (66.35%) and Claude (65.00%). Neither zero-shot model qualified for autonomous routing. The threshold was selected on development data, then frozen before applying it to the held-out test. I would test human-reviewed triage assistance next.
 
 ## The business problem
 
@@ -12,17 +16,19 @@ An IT service desk receives tickets that need to reach the right team. A wrong a
 
 I started with a smaller, eight-track conference classification study (117 held-out FOSDEM 2026 talks; Jev and Claude correctly classified 94.02%; TF-IDF 66.67%). That was a useful feasibility test, but scheduled talks are not the complete CFP pool, and track classification is not proposal quality.
 
-For a more relevant enterprise test, I moved to [a public dataset of 2,229 real multilingual IT service tickets (CC BY 4.0)](https://doi.org/10.5281/zenodo.7648117). I excluded exact normalized duplicates, conflicting labels and cross-split overlaps, preserving the original partition. The usable split was 759 training, 191 development, 520 held-out tickets, across six supported test classes. Only the conventional classifier was trained; Jev and Claude were zero-shot. Historical routing labels are a proxy, not necessarily the best business decision.
+For a more relevant enterprise test, I moved to [a public dataset of 2,229 real multilingual IT service tickets (CC BY 4.0)](https://doi.org/10.5281/zenodo.7648117). I excluded exact normalised duplicates, conflicting labels and cross-split overlaps, preserving the original partition. The usable split was 759 training, 191 development, 520 held-out tickets, across six supported test classes. Only the conventional classifier was trained; Jev and Claude were zero-shot. 
 
 | Approach | Accuracy (520) | Macro F1 | Median latency | Estimated API cost (711 dev/test calls) |
 | --- | ---: | ---: | ---: | ---: |
 | TF-IDF + logistic regression | **77.88%** (405) | .727 | 1.2 ms local | $0 API |
 | System One AI — Jev 1.16.0 | 66.35% (345) | .662 | **72.7 ms** HTTP | **$0.00914** |
-| Claude Haiku 5.5 | 65.00% (338) | .650 | 1,156.9 ms HTTP | $0.08800 |
+| Claude (`claude-haiku-5-5`) | 65.00% (338) | .650 | 1,156.9 ms HTTP | $0.08800 |
 
-Jev was about 16× faster and 9.6× cheaper than Claude on this specific API test. The trained conventional baseline was more accurate still. API times came from the same runner, using concurrent requests; local inference is not network latency. Costs are usage estimates, not invoices or total ownership cost.
+**Label limitation:** Accuracy measures agreement with historical queue assignments, including possible past misroutes and catch-all triage. 177 of the 520 test tickets are `Support general`. It does not measure verified optimal business decisions.
 
-### What if Jev runs first?
+For human-reviewed assistance, Jev was 15.9× faster than Claude in recorded median HTTP time and about 9.6× cheaper in estimated API spend on this run. Both APIs used separate runners with matched four-worker concurrency; HTTP time includes network overhead. Local inference is not network latency. Costs are usage estimates, not invoices or total ownership cost.
+
+### Human-reviewed assistance: Jev first?
 
 In a retrospective replay, a Jev score threshold of .95 bypassed Claude on 279/520 tickets. The combined approach returned 339 correct suggestions vs. Claude-only's 338; estimated API costs fell 42.9%, and mean inference latency fell from 1,155.8 ms to 601.2 ms.
 
@@ -30,7 +36,7 @@ These are sequential replay estimates on previously inspected data, not a live i
 
 ### Why keep the human?
 
-Under a development-selected policy (at least 20 auto decisions, at most 10% observed misroutes), neither zero-shot API model qualified for automated routing. The trained baseline routed 337 of 520 on test, including 32 incorrect; 183 were sent for review. The right outcome is a safer recommendation workflow, not an automatic approval stamp.
+Under a development-selected policy (at least 20 auto decisions, at most 10% observed misroutes), neither zero-shot API model qualified for automated routing. The trained baseline routed 337 of 520 on test, including 32 incorrect; 183 were sent for review. I would keep human review in the workflow.
 
 ## What the demo shows
 
@@ -44,4 +50,4 @@ The replay uses 520 held-out prediction records and 36 curated short display sni
 
 An evidence-led enterprise decision architecture assessment: choose one reversible workflow, compare simple automation, structured decisions, LLMs and human review on fresh permissioned client data, then measure time to correct assignment and rework alongside API cost. Expand only if the result supports it.
 
-**The point is not to sell a particular model. It is to find the simplest workflow that meets the business's quality and risk requirements.**
+**What we’d validate in week 1:** Get fresh, permissioned tickets with reviewed optimal queues, agree acceptable risk and rework costs, and compare the trained baseline with reviewed Jev + Claude assistance under a pre-registered test.

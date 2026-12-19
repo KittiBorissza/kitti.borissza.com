@@ -2,9 +2,15 @@
 
 **Kitti Borissza · Marketing Operations Manager — work sample for Adroit Group · December 2026**
 
-I speak tech. I lead marketing campaigns. And I design live programmes that turn an interested audience into people who actually do something.
+I speak tech. I make it matter. I lead marketing campaigns and design live programmes for technology teams. I plan the job and I do it.
 
-For this brief, I wanted to show the work, not just describe it: research an emerging technology, test it against alternatives, turn findings into an experience, and identify the audiences and channels that could turn technical expertise into meaningful business conversations.
+Four assignments and two live experiments built around one question: how do you turn technical work into useful business conversations?
+
+## What a CTO should take away
+
+- **77.9% vs 66.3%:** the trained baseline beat zero-shot Jev on 520 tickets. Neither zero-shot model met the frozen routing-risk criterion. [Decision Desk](03-Decision-Desk-Demo.html).
+- **€21.25 → €14.27:** illustrative cost per verified PR review (−32.8%), assuming equal quality. [AI Value Calculator](02-AI-Value-Calculator.html).
+- **60-minute CTO workshop:** each attendee leaves with a proposed test or clear reason to wait. [Workshop deck](02-Webinar-Deck.pdf).
 
 | **270** | **20** | **2** | **520** |
 | :---: | :---: | :---: | :---: |
@@ -14,17 +20,17 @@ For this brief, I wanted to show the work, not just describe it: research an eme
 
 | Assignment | What I made | Open |
 | --- | --- | --- |
-| **01 / LinkedIn** | Two distinct research-led voices: enterprise modernization and changing build-versus-buy economics. Both give technology leaders a concrete decision to consider. | [Company post](01-Company-LinkedIn.md) · [Executive post](01-Executive-LinkedIn.md) |
+| **01 / LinkedIn** | Two distinct research-led voices: enterprise modernisation and changing build-versus-buy economics. Both give technology leaders a concrete decision to consider. | [Company post](01-Company-LinkedIn.md) · [Executive post](01-Executive-LinkedIn.md) |
 | **02 / Webinar** | **More code. More value?** — a free, limited-seat working session for technology leaders. An interactive AI Value Calculator, a paired challenge, a collective harvest, and a personal test plan participants take home. | [Workshop & mini-campaign](02-Webinar-Plan.md) · [10-slide deck](02-Webinar-Deck.pdf) · [Calculator](02-AI-Value-Calculator.html) |
 | **03 / System One** | **Decision Desk** — an interactive enterprise IT-routing prototype comparing a traditional classifier, Jev and Claude. Quality, latency, cost and human review, grounded in measured results. | [Case study](03-Decision-Desk-Case-Study.md) · [Download HTML demo](03-Decision-Desk-Demo.html) |
-| **04 / PR & events** | A buyer-led scoring framework, five representative conference opportunities, earned-media routes and comparable consultancy examples. | [Research and recommendations](04-PR-and-Conference-Research.md) |
+| **04 / PR & events** | A buyer-led scoring framework, five representative conference opportunities, earned-media routes, comparable consultancy examples and one activation mini-playbook. | [Research and recommendations](04-PR-and-Conference-Research.md) |
 
 > **Try the prototype:** Download the HTML demo from GitHub and open it in your browser. It's a self-contained replay of recorded benchmark results, not a hosted API. No credentials needed.
 
 ## What the research changed
 
 - **AI-native delivery:** Faster implementation shifts the challenge toward verification, integration, ownership and measurable outcomes.
-- **Decision intelligence:** In our enterprise benchmark, Jev was much faster and cheaper than Claude, but a trained conventional classifier was more accurate. I would make the evidence visible, not hide an inconvenient result.
+- **Decision intelligence:** In my enterprise benchmark, Jev was much faster and cheaper than Claude, but a trained conventional classifier was more accurate. I recommend human-reviewed triage assistance only, pending fresh validation.
 - **Marketing:** A live working session has a different purpose from a video recording. Design for participation and a useful take-away, measure engagement and qualified follow-up, and test the hypothesis before expanding.
 
 ## Beyond the brief: a paid entry point
@@ -32,5 +38,7 @@ For this brief, I wanted to show the work, not just describe it: research an eme
 **AI Decision Architecture Assessment.** A potential new, paid, fixed-scope service for enterprise teams that need to decide where AI creates value, what should remain with people, and what is worth implementing. A clear first engagement could open the door to Adroit's delivery services.
 
 I have explored how this and other diagnostic formats could be packaged and distributed. I'd like to discuss which opportunity fits Adroit's clients and commercial model — and develop the offer together.
+
+**What we’d validate in week 1:** Buyer fit, speaker availability, qualification and pipeline baselines, plus a matched, permissioned workflow test. I have intentionally withheld the full commercial GTM strategy and event inventory.
 
 **[Kitti Borissza](https://kitti.borissza.com/)** · Work sample for review · Independent work sample, not commissioned or endorsed by Adroit.

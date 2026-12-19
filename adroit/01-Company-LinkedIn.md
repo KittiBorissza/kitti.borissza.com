@@ -8,12 +8,12 @@ That makes sense. A 15-year-old application may contain the business rules that 
 
 AI changes the cost of finding those rules. It doesn't remove the need to check them.
 
-Before rewriting anything, run a focused modernization assessment:
-• Map dependencies and extract the business logic.
-• Validate the findings with the people who own the process.
-• Protect critical behaviour with tests, then migrate in stages.
+Before rewriting anything, answer three questions first:
+• What dependencies and business rules must survive?
+• Who can validate those rules against the real process?
+• Which tests will protect critical behaviour during a staged migration?
 
-The output should be a decision: what to retain, what to modernize, and what to replace — with evidence, not a rewrite reflex.
+The output should be a decision: what to retain, what to modernise, and what to replace based on the evidence.
 
 What would you preserve if you were starting your migration tomorrow?
 

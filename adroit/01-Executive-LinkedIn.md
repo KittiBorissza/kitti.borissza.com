@@ -1,4 +1,14 @@
-# Executive personal profile — draft for review
+# Ádám Drobinoha — executive personal profile
+
+**Unvalidated working draft (for a 15-min voice & stance check)**
+
+**15-minute voice calibration before publishing**
+
+- Is Ádám comfortable with the sharper stance on build versus buy?
+- Which real Adroit engineering delivery example could replace a hypothetical?
+- Which phrases sound natural in Ádám's own cadence?
+
+## Draft post
 
 If you sell software development for a living, this is a slightly uncomfortable number.
 
@@ -13,12 +23,12 @@ I'd use three questions to decide whether to build or buy:
 • Can we own its maintenance, security and integration?
 • What's the full cost of a working outcome over its lifetime?
 
-A useful first step is to take one workflow and compare the cost per verified business outcome, not the cost per generated line of code. The more implementation costs fall, the more that distinction matters. Software companies selling engineering expertise will have to answer it too.
+Start with one workflow and compare the cost per verified outcome, not the cost per generated line of code.
 
-What have you stopped buying because your team can now build it?
+If your team has replaced a bought tool with an internal build this year, how are you handling maintenance?
 
 Source: McKinsey Global Survey, The state of AI in 2026, 25 August 2026.
 
 Primary source: https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai
 
-May 4–June 8, 2026, 1,719 respondents in 97 nations; weighted survey. Proposed viewpoint for Adam to approve, not a quotation or published statement. Suggested visual: 32% stat and build/buy questions.
+May 4–June 8, 2026, 1,719 respondents in 97 nations; weighted survey. Proposed viewpoint for Ádám to approve, not a quotation or published statement. Suggested visual: 32% stat and build/buy questions.
