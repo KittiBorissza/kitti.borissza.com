@@ -4,7 +4,7 @@
 
 I turn complex technology into business conversations worth having. I lead marketing campaigns and design and host live programmes for technology teams. I plan the job and I do it.
 
-**[Open the live work sample →](https://kitti.borissza.com/adroit/)** · [CV](Kitti_Borissza_Adroit_CV.pdf)
+**[Open the live work sample →](https://kitti.borissza.com/adroit/)**
 
 Four assignments, two working demos and one proposed enterprise pilot built around one question: how do you turn technical work into useful business conversations?
 
