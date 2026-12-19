@@ -48,6 +48,10 @@ No API key or new model call is needed. This rechecks the saved outputs; it does
 
 Historical queue agreement is not verified business correctness. 177 of the 520 test tickets are Support general; public training contamination is possible. Only the supervised baseline was trained. Both API model runs were zero-shot. The .95 Jev-first cascade bypassed 279/520 Claude calls, delivered 339 correct suggestions vs. Claude’s 338 and reduced estimated API costs 42.9%, about $0.03 over this replay. It is not proof of equivalent quality or deployment ROI. Model confidence is not calibrated correctness.
 
+## Proposed fintech pilot: data readiness
+
+[CFPB Consumer Complaint Database](https://www.consumerfinance.gov/data-research/consumer-complaints/) is a public candidate for an exploratory financial complaint-classification benchmark, with consumer-selected issue labels and opt-in de-identified narratives. It is not a dataset of internal payment exceptions, verified queue assignments or resolution decisions. No fintech experiment has been run. A payment-exception pilot requires permissioned cases with validated routing outcomes from an actual operations team.
+
 ## Scope of disclosure
 
 This is the public reviewer pack, not a private research dump. No raw ticket text, credentials, full contact inventory or annual commercial strategy. The public event research shows the criteria, selected evidence and an example activation, not all private commercial planning.

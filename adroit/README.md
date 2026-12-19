@@ -12,14 +12,14 @@ One communication concept: turn engineering evidence into qualified buyer conver
 | --- | --- | --- |
 | **01 / LinkedIn** | Two distinct research-led voices: enterprise modernisation and changing build-versus-buy economics. | [Company draft](01-Company-LinkedIn.md) · [Executive draft](01-Executive-LinkedIn.md) |
 | **02 / Webinar** | **More code. More value?** A 60-minute, limited-seat workshop: test a real workflow and leave with a personal test plan. | [Workshop plan](https://kitti.borissza.com/adroit/workshop-plan.html) · [10-slide deck](02-Webinar-Deck.pdf) · [Calculator](https://kitti.borissza.com/adroit/02-AI-Value-Calculator.html) |
-| **03 / System One** | **Decision Desk for fintech operations (proposed):** payment-exception triage, structured suggestions, human approval and audit trail. Two working demos informed the concept. | [Case study](https://kitti.borissza.com/adroit/case-study.html) · [Working replay](https://kitti.borissza.com/adroit/03-Decision-Desk-Demo.html) · [Evidence](RESEARCH-METHOD.md#inspect-the-benchmark) |
+| **03 / System One** | **Decision Desk for fintech operations (proposed):** payment-exception triage, structured suggestions, human approval and audit trail. Two Jev experiments informed the concept. | [Case study](https://kitti.borissza.com/adroit/case-study.html) · [Working replay](https://kitti.borissza.com/adroit/03-Decision-Desk-Demo.html) · [Evidence](RESEARCH-METHOD.md#inspect-the-benchmark) |
 | **04 / PR & events** | Original engineering evidence → earned visibility → qualified buyer conversations. Scored 270 events; selected five representative Europe/US opportunities and an activation example. | [PR research](https://kitti.borissza.com/adroit/pr-research.html) · [Research notes & sources](04-PR-and-Conference-Research.md) |
 
-## Two working demos, one proposed next build
+## Two Jev experiments, one proposed next build
 
-- [AI Value Calculator](https://kitti.borissza.com/adroit/02-AI-Value-Calculator.html): test workflow economics. Prefilled numbers are illustrative; equal quality is assumed.
-- [Decision Desk](https://kitti.borissza.com/adroit/03-Decision-Desk-Demo.html): interactive offline replay of measured IT-routing predictions. No API credentials, no live model calls.
-- **Proposed with Adroit (not built):** enterprise payment-exception triage, with permissioned case queues, rules and model suggestions, human approval and an audit trail. Measure time to correct assignment, review effort, rework and cost per verified outcome.
+- **Experiment 1: conference-track matching.** FOSDEM 2026, 117 held-out published talks. Track matching does not establish CFP acceptance quality.
+- **Experiment 2: enterprise IT ticket routing.** [Decision Desk](https://kitti.borissza.com/adroit/03-Decision-Desk-Demo.html) replays the measured predictions from 520 held-out tickets. No API credentials, no live model calls.
+- **Proposed with Adroit (not built):** enterprise payment-exception triage, with permissioned case queues, rules and model suggestions, human approval and an audit trail. Measure time to correct assignment, review effort, rework and cost per verified outcome. Candidate public proxy: [CFPB consumer complaints](https://www.consumerfinance.gov/data-research/consumer-complaints/) for preliminary financial complaint classification, not a validated payment-exception dataset. Actual pilot requires permissioned case records and verified outcomes.
 
 ## Evidence and reproducibility
 
