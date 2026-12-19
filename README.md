@@ -36,3 +36,10 @@ Static HTML, CSS and JavaScript with GitHub Pages hosting. No build step is requ
 Run `python3 -m http.server 8000` and open [localhost:8000](http://localhost:8000). Start with `index.html`; `work/`, `career/` and `ai/` contain the deeper portfolio sections. The machine-readable career record lives in [career.md](career.md).
 
 Site content and original assets are portfolio material, not a blanket open-source license.
+
+
+## Mini case study
+
+- **Starting point:** A conventional CV cannot easily show how I combine marketing, events, product thinking and AI-assisted execution.
+- **What I built:** An editorial portfolio with case studies, a structured career record, Assess me and targeted microsites, using bold typography and marker-like accents.
+- **Design rationale:** Recruiters can browse evidence directly or assess role fit without reconstructing my experience from a generic résumé.
