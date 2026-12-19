@@ -19,7 +19,9 @@ One communication concept: turn engineering evidence into qualified buyer conver
 
 - **Experiment 1: conference-track matching.** FOSDEM 2026, 117 held-out published talks. Track matching does not establish CFP acceptance quality.
 - **Experiment 2: enterprise IT ticket routing.** [Decision Desk](https://kitti.borissza.com/adroit/03-Decision-Desk-Demo.html) replays the measured predictions from 520 held-out tickets. No API credentials, no live model calls.
-- **Proposed with Adroit (not built):** enterprise payment-exception triage, with permissioned case queues, rules and model suggestions, human approval and an audit trail. Measure time to correct assignment, review effort, rework and cost per verified outcome. Candidate public proxy: [CFPB consumer complaints](https://www.consumerfinance.gov/data-research/consumer-complaints/) for preliminary financial complaint classification, not a validated payment-exception dataset. Actual pilot requires permissioned case records and verified outcomes.
+- **Proposed with Adroit (not built):** enterprise payment-exception triage, with permissioned case queues, rules and model suggestions, human approval and an audit trail. Measure time to correct assignment, review effort, rework and cost per verified outcome. [Fintech dataset & test plan](FINTECH-BENCHMARK-PLAN.md): 480 payment-related held-out BANKING77 examples, plus a fresh complaint and rules-based exception evaluation plan. Actual pilot requires permissioned case records and verified outcomes.
+
+[Technical simulators](https://kitti.borissza.com/adroit/03-Decision-Desk-Demo.html#technical-background) are optional retrospective scenarios, not additional experiments.
 
 ## Evidence and reproducibility
 

@@ -50,7 +50,9 @@ Historical queue agreement is not verified business correctness. 177 of the 520 
 
 ## Proposed fintech pilot: data readiness
 
-[CFPB Consumer Complaint Database](https://www.consumerfinance.gov/data-research/consumer-complaints/) is a public candidate for an exploratory financial complaint-classification benchmark, with consumer-selected issue labels and opt-in de-identified narratives. It is not a dataset of internal payment exceptions, verified queue assignments or resolution decisions. No fintech experiment has been run. A payment-exception pilot requires permissioned cases with validated routing outcomes from an actual operations team.
+[Fintech dataset selection and test protocol](FINTECH-BENCHMARK-PLAN.md) documents the verified BANKING77 payment-related subset (480 official test examples across 12 classes), prior Jev benchmarking and contamination risk, fresh public CFPB transfer narratives, and SEPA reason-code scenarios. No fintech experiment has been run. A payment-exception pilot requires permissioned cases with validated routing outcomes from an actual operations team.
+
+The two retrospective scenario simulators now sit in the [technical background of the Decision Desk](https://kitti.borissza.com/adroit/03-Decision-Desk-Demo.html#technical-background), not in the primary evaluation flow.
 
 ## Scope of disclosure
 
