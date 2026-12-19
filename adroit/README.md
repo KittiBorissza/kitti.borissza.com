@@ -13,7 +13,7 @@ I turned four assignments into one communication approach: **engineering evidenc
 | 01 · LinkedIn | [Company and executive drafts](https://kitti.borissza.com/adroit/linkedin-posts.html) | [Company draft & source](01-Company-LinkedIn.md) · [Executive draft & source](01-Executive-LinkedIn.md) |
 | 02 · Webinar | [More code. More value? — workshop & calculator](https://kitti.borissza.com/adroit/workshop-plan.html) | [Plan](02-Webinar-Plan.md) · [10-slide deck](02-Webinar-Deck.pdf) · [Calculator](02-AI-Value-Calculator.html) |
 | 03 · System One | [Two Jev experiments and proposed fintech pilot](https://kitti.borissza.com/adroit/case-study.html) | [Case study & limitations](03-Decision-Desk-Case-Study.md) · [Measured replay](https://kitti.borissza.com/adroit/03-Decision-Desk-Demo.html) |
-| 04 · PR & events | [Own-event programme, conference strategy and activation example](https://kitti.borissza.com/adroit/pr-research.html) | [Event scoring, sources and full research notes](04-PR-and-Conference-Research.md) |
+| 04 · PR & events | [Conference strategy and activation example](https://kitti.borissza.com/adroit/pr-research.html) | [Event scoring, sources and full research notes](04-PR-and-Conference-Research.md) |
 
 ## Technical background
 

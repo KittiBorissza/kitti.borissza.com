@@ -26,31 +26,11 @@ Eleven A-tier event dates were confirmed during research; two remained condition
 
 **Time-sensitive:** The AI Engineer Europe CFP closes before expected January feedback; flag for Adroit’s decision now. No submission is assumed.
 
-## 2027: own events — one per quarter
+## Selection and prioritisation
 
-The [Marketing Operations Manager role description](https://adroitgroup.io/careers/marketing-operations-manager) calls for organising one event each quarter (webinars, user group meetups, business breakfasts or podcasts). This is separate from attending third-party conferences. I would use Budapest for in-person events and online formats to reach international buyers.
+I would prioritise the opportunities above in score order, breaking the tie between AI Engineer Europe and MoneyLIVE in favour of a technical speaking route. I would flag AI Engineer Europe's early CFP deadline immediately, while treating MoneyLIVE as a buyer-led alternative if supplier access and meetings justify the investment. Digital Banking CEE offers a lower-travel fintech opportunity. Money20/20 USA remains conditional on partner access, named buyer meetings and approved economics.
 
-| Quarter | Adroit-led format | Topic / outcome |
-| --- | --- | --- |
-| Q1 | Online webinar | [More code. More value?](02-Webinar-Plan.md) — CTOs leave with an AI-delivery test plan. |
-| Q2 | Budapest business breakfast | Fintech buyer discussion on modernisation, risk and AI economics. |
-| Q3 | Online technical meetup | Engineering-led evaluation and human-review lessons, with a live Q&A. |
-| Q4 | Recorded podcast | A delivery lead and buyer-side practitioner discuss one validated workflow. |
-
-I own production, promotion and follow-up; reuse one approved case per quarter and measure qualified buyer conversations.
-
-## 2027: external conference strategy
-
-For a lean engineering team, I would treat these as independent opportunities, not a mandatory quarterly travel schedule. Prioritise speaking or buyer access; skip when the case, access or economics do not justify attendance.
-
-| Quarter | Priority | Skip / defer |
-| --- | --- | --- |
-| Q1 | AI Engineer Europe, London — technical evaluation talk, subject to CFP and access | MoneyLIVE Summit; avoid a second London trip. |
-| Q2 | Digital Banking CEE, Budapest — fintech buyer access with limited travel | Additional international stages and booths. |
-| Q3 | WeAreDevelopers, Berlin — approved engineering case and buyer discussion | Extra developer conferences; reuse the case in editorial channels. |
-| Q4 | Money20/20 USA only with a partner route, named buyer meetings and approved economics | Otherwise skip the US trip and use the quarter for follow-up; no substitute event by default. |
-
-These external opportunities are conditional and additional to the own-event programme. Dates, participation and costs require reconfirmation; these are recommendations, not bookings.
+I would not commit to a trip without a credible speaking opportunity or buyer access; dates, participation and costs require reconfirmation.
 
 ### Partner access
 For AWS and Anthropic-related events, distinguish actual partner/speaker/sponsor presence from past participation and ecosystem relevance. Ask the existing relationship owner about a nomination, joint technical talk, approved co-marketing or a partner allocation; an allocation is not guaranteed. Verify CFP, speaker travel policy, ticket types/fees, sponsorship/booth costs and attendee access from the organiser before any commitment. A booth is not the default.
@@ -82,7 +62,7 @@ For AWS and Anthropic-related events, distinguish actual partner/speaker/sponsor
 - **Xebia:** Its [AWS AgentCore webinar](https://events.xebia.com/agentic-ai-on-aws-on-demand-registration) pairs Xebia’s AWS CTO with an AWS solutions architect, demonstrates two agent use cases and offers the recording behind a registration form. Its [Xebia Unplugged](https://events.xebia.com/microsoft/xebia-unplugged-dec-26) uses expert-led, hands-on open-space discussions rather than sales decks. I would reuse one approved architecture example across a technical talk, demonstration and small practitioner discussion, then offer a recording or follow-up to interested buyers.
 - **Netguru:** Its [Berlin fintech forum recap](https://www.netguru.com/blog/bank-of-future-ux-beats-ai-takeaways-netguru-fintech-forum-n26-solarisbank) documents practitioner talks on regulation and onboarding, a panel with N26 and solarisBank product leaders and a published editorial recap. Its [Future of Finance programme](https://www.netguru.com/disruption/events/future-of-finance) pairs sector leaders in panels and fireside chats moderated by Netguru consultants. I would use that pattern to bring a delivery lead and buyer-side practitioner together around a single workflow, publish takeaways and invite relevant attendees to a focused follow-up.
 
-Neither company publishes engineer preparation hours or attributed buyer-conversation conversion figures in these sources. My proposed Adroit operating limit is one lead engineer plus one reviewer for a reusable case each quarter: one preparation session and one technical review. I reuse that material for own events and external pitches, and handle abstract, logistics, invitations, recap and CRM follow-up. Delivery leadership approves additional conference time before commitment.
+Neither company publishes engineer preparation hours or attributed buyer-conversation conversion figures in these sources. My proposed Adroit operating limit is one lead engineer plus one reviewer for each selected reusable case: one preparation session and one technical review. I reuse that material for conference pitches and editorial content, and handle abstract, logistics, invitations, recap and CRM follow-up. Delivery leadership approves additional conference time before commitment.
 
 ## The operating principle
 
