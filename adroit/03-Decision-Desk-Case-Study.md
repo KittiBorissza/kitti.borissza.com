@@ -14,7 +14,7 @@ An IT service desk receives tickets that need to reach the right team. A wrong a
 
 ## What I tested
 
-I started with a smaller, eight-track conference classification study (117 held-out FOSDEM 2026 talks; Jev and Claude correctly classified 94.02%; TF-IDF 66.67%). That was a useful feasibility test, but scheduled talks are not the complete CFP pool, and track classification is not proposal quality.
+I started with a smaller, eight-track conference classification study (117 held-out FOSDEM 2026 talks; Jev and Claude correctly classified 94.02%; TF-IDF 66.67%). That was a useful feasibility test, but scheduled talks are not the complete CFP pool, and track classification is not proposal quality. The public evidence archive contains the lexical baseline; original per-request FOSDEM API exports are not included.
 
 For a more relevant enterprise test, I moved to [a public dataset of 2,229 real multilingual IT service tickets (CC BY 4.0)](https://doi.org/10.5281/zenodo.7648117). I excluded exact normalised duplicates, conflicting labels and cross-split overlaps, preserving the original partition. The usable split was 759 training, 191 development, 520 held-out tickets, across six supported test classes. Only the conventional classifier was trained; Jev and Claude were zero-shot. 
 
@@ -46,7 +46,7 @@ Under a development-selected policy (at least 20 auto decisions, at most 10% obs
 
 - Compare the recorded model outputs and scores.
 - Explore confidence and margin thresholds, review and override suggestions.
-- Run a business-volume scenario using measured inference economics.
+- Run a business-volume scenario using measured inference economics in the [technical background](https://kitti.borissza.com/adroit/03-Decision-Desk-Demo.html#technical-background).
 
 The replay uses 520 held-out prediction records and 36 curated short display snippets. It does not execute real routing or evaluate arbitrary new text.
 
@@ -57,7 +57,5 @@ The replay uses 520 held-out prediction records and 36 curated short display sni
 Connect a permissioned case queue and internal knowledge base; compare deterministic rules, a trained baseline and Jev; route uncertain cases to an LLM for suggested context and to a human for approval. Record evidence, confidence, overrides and outcomes in an audit trail. No autonomous money movement or customer decisions.
 
 Measure time to correct assignment, human review effort, rework and cost per verified outcome against the existing workflow on fresh labelled cases. Agree risk limits and security requirements with the client before any integration; expand only after a controlled pilot meets them.
-
-An evidence-led enterprise decision architecture assessment: choose one reversible workflow, compare simple automation, structured decisions, LLMs and human review on fresh permissioned client data, then measure time to correct assignment and rework alongside API cost. Expand only if the result supports it.
 
 **What we’d validate in week 1:** Get fresh, permissioned tickets with reviewed optimal queues, agree acceptable risk and rework costs, and compare the trained baseline with reviewed Jev + Claude assistance under a pre-registered test.

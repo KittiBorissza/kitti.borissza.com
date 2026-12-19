@@ -62,6 +62,5 @@ These are public examples of formats, not evidence of their financial performanc
 
 Build content around original work and credible authors. Earn a speaking opportunity, create a useful smaller discussion around it, publish the evidence and offer an opt-in next conversation. Prioritise qualified buyer conversations, technical feedback and held discovery meetings over impressions or booth traffic. Select channels with sales and technical leads; validate relevance and cost against actual objectives before scaling.
 
-**Potential next step:** package an initial, clearly bounded diagnostic assessment that produces a decision-ready outcome for a client. The event invitation and content can introduce the question; the assessment would turn interest into an agreed, valuable engagement. Commercial parameters, the full roadmap and budget should be agreed with Adroit.
 
 I have kept the full research inventory and annual commercial strategy private; this is a representative proposal, with no outreach or bookings made.

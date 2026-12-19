@@ -1,0 +1,38 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,follow"><title>LinkedIn drafts — Adroit work sample</title><link rel="stylesheet" href="review.css"></head><body><main class="detail"><header class="hero"><a class="btn" href="index.html#linkedin">← Back to work sample</a><p class="meta" style="margin-top:16px">01 · LinkedIn</p><h1>Make the <span class="highlight">research</span> worth reading.</h1><p class="lede">Company voice: evidence-led modernisation. Executive voice: a practical debate about ownership. Both are drafts for review, not published statements.</p></header><div class="detail-grid">
+<article class="card post"><div class="post-head"><div class="avatar">adroit</div><div><div class="profile">Company page</div><div class="muted">Draft for review · technology leaders</div></div></div><div class="post-copy" id="company-copy"><p>Your legacy system might be your biggest AI asset.</p>
+<p>Ensono's September 2026 survey of IT decision-makers in the UK and US found that 78% see their existing legacy systems as more important today than two years ago. 52% are opting to extend and improve existing systems rather than replace them outright.</p>
+<p>That makes sense. A 15-year-old application may contain the business rules that make a company work. Some are documented. Many live in the code.</p>
+<p>AI changes the cost of finding those rules. It doesn't remove the need to check them.</p>
+<p>That is how we approach legacy work at Adroit: AI traces dependencies and documents what the old software actually does, then our engineers move it across in stages and check that the parts you rely on still work.</p>
+<p>Before rewriting anything, answer three questions first:</p>
+<ul>
+<li>What dependencies and business rules must survive?</li>
+<li>Who can validate those rules against the real process?</li>
+<li>Which tests will protect critical behaviour during a staged migration?</li>
+</ul>
+<p>The output should be a decision: what to retain, what to modernise, and what to replace based on the evidence.</p>
+<p>What would you preserve if you were starting your migration tomorrow?</p></div><div class="source"><a href="https://www.ensono.com/insights-and-news/newsroom-and-press/ensono-research-finds-78-of-it-leaders-see-growing-value-in-legacy-systems-as-ai-reshapes-modernization/">Primary source: Ensono, 15 Sep 2026</a><p class="muted">UK/US survey by an IT-services provider; self-reported.</p></div><button class="copy-btn" data-copy="company-copy">Copy draft</button><span class="copy-status" aria-live="polite"></span></article>
+<article class="card post"><div class="post-head"><div class="avatar personal">AD</div><div><div class="profile">Ádám Drobinoha</div><div class="muted">Unvalidated working draft (for a 15-min voice &amp; stance check)</div></div></div><div class="voice-check"><p><strong>15-minute voice calibration before publishing</strong></p>
+<ul>
+<li>Is Ádám comfortable with the sharper stance on build versus buy?</li>
+<li>Which real Adroit engineering delivery example could replace a hypothetical?</li>
+<li>Which phrases sound natural in Ádám's own cadence?</li>
+</ul></div><div class="post-copy" id="personal-copy"><p>If you sell software development for a living, this is a slightly uncomfortable number.</p>
+<p>32% of respondents to McKinsey's 2026 AI survey said their organisations had decided against buying at least one software product or feature because they could build it internally with coding agents.</p>
+<p>A customer building a prototype in a weekend is good news for the customer. The question is what happens on Monday.</p>
+<p>Who owns the code when its original author leaves? Who checks what the agent changed? Who operates it at 3 a.m.? And what happens when the software needs to talk to a 15-year-old system?</p>
+<p>I'd use three questions to decide whether to build or buy:</p>
+<ul>
+<li>Is the workflow a genuine competitive advantage?</li>
+<li>Can we own its maintenance, security and integration?</li>
+<li>What's the full cost of a working outcome over its lifetime?</li>
+</ul>
+<p>Start with one workflow and compare the cost per verified outcome, not the cost per generated line of code.</p>
+<p>If your team has replaced a bought tool with an internal build this year, how are you handling maintenance?</p></div><div class="source"><a href="https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai">Primary source: McKinsey Global Survey, 25 Aug 2026</a><p class="muted">Weighted survey; 1,719 respondents across 97 nations.</p></div><button class="copy-btn" data-copy="personal-copy">Copy draft</button><span class="copy-status" aria-live="polite"></span></article>
+</div><footer class="footer"><p>Validate voice, stance and real delivery example before publishing.</p><a class="btn" href="https://github.com/KittiBorissza/kitti.borissza.com/tree/main/adroit">Source notes on GitHub</a></footer></main><script>
+document.querySelectorAll('[data-copy]').forEach(button=>button.addEventListener('click',async()=>{
+const post=document.getElementById(button.dataset.copy);const status=button.nextElementSibling;
+const value=post.innerText.trim();
+try{await navigator.clipboard.writeText(value);status.textContent='Draft copied.';}catch{const input=document.createElement('textarea');input.value=value;document.body.appendChild(input);input.select();let ok=false;try{ok=document.execCommand('copy')}catch{}input.remove();status.textContent=ok?'Draft copied.':'Copy unavailable. Select the post text to copy.';}
+}));
+</script></body></html>
