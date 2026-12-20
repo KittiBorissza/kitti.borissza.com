@@ -25,6 +25,8 @@ The work begins after the demo.
 
 If your team replaced a bought SaaS tool with an agent-built internal app this year — how is maintenance holding up six months later?
 
+If you want to test those assumptions on a single workflow, there is a small cost-per-outcome worksheet in the comments.
+
 Source: McKinsey Global Survey, The state of AI in 2026, 25 August 2026.
 
 Primary source: https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai
@@ -41,4 +43,5 @@ May 4–June 8, 2026, 1,719 respondents in 97 nations; weighted survey. Proposed
 Source: McKinsey Global Survey, The state of AI in 2026, 25 August 2026.
 1,719 respondents in 97 nations. 32% said their organisations had decided against buying at least one software product or feature because they could build it internally with coding agents.
 Primary source: https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai
+If you want to compare cost per verified outcome for one workflow using your own numbers: https://kitti.borissza.com/adroit/02-AI-Value-Calculator.html
 Draft for Ádám’s approval, not a published statement.

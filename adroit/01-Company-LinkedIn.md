@@ -36,3 +36,4 @@ Audience: technology leaders responsible for legacy systems. Survey by IT-servic
 Source: Ensono, 2026 State of IT Modernization Report, 15 September 2026.
 UK and US IT decision-makers. 78% said their existing legacy systems are more important today than two years ago. 52% are extending and improving existing systems rather than replacing them outright.
 Primary source: https://www.ensono.com/insights-and-news/newsroom-and-press/ensono-research-finds-78-of-it-leaders-see-growing-value-in-legacy-systems-as-ai-reshapes-modernization/
+If you want to run the unit economics of one workflow with your own assumptions before deciding what to modernise: https://kitti.borissza.com/adroit/02-AI-Value-Calculator.html
