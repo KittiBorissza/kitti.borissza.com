@@ -1,23 +1,26 @@
 # Company page — draft for review
 
-Your legacy system might be your biggest AI asset.
+Most AI roadmaps assume you will rip out 15-year-old systems.
+78% of IT leaders just said their legacy systems matter more than two years ago.
 
-Ensono's September 2026 survey of IT decision-makers in the UK and US found that 78% see their existing legacy systems as more important today than two years ago. 52% are opting to extend and improve existing systems rather than replace them outright.
+The survey is Ensono's, published on 15 September 2026, among IT decision-makers in the UK and US. 52% are extending and improving existing systems rather than replacing them outright.
 
-That makes sense. A 15-year-old application may contain the business rules that make a company work. Some are documented. Many live in the code.
+A 15-year-old application often holds the business rules that keep the company running. Some are written down. Many live only in the code.
 
-AI changes the cost of finding those rules. It doesn't remove the need to check them.
+AI changes the cost of finding those rules. It does not remove the need to check them.
 
 That is how we approach legacy work at Adroit: AI traces dependencies and documents what the old software actually does, then our engineers move it across in stages and check that the parts you rely on still work.
 
-Before rewriting, establish what must survive:
-• What dependencies and business rules must survive?
-• Who can validate those rules against the real process?
-• Which tests will protect critical behaviour during a staged migration?
+Before you rewrite a single line:
+• Trace the live dependencies the current system still calls.
+• Record the business rules that exist only in the code.
+• Freeze the tests that must still pass after each staged move.
 
-The output should be a decision: what to retain, what to modernise, and what to replace based on the evidence.
+The useful output is a decision: what to retain, what to modernise, and what to replace, based on the evidence.
 
-What would you preserve if you were starting your migration tomorrow?
+Which part of your oldest system are you refusing to touch right now — and why?
+
+I put our 60-second AI Value Calculator for pricing one modernisation workflow in the first comment.
 
 Source: Ensono, 2026 State of IT Modernization Report, 15 September 2026.
 
@@ -27,6 +30,12 @@ Audience: technology leaders responsible for legacy systems. Survey by IT-servic
 
 ## LinkedIn execution note
 
-- Visual: [Ready-to-publish PNG](assets/linkedin-company.png) — a two-number graphic (78% and 52%) with the source in the caption.
+- Visual: [Ready-to-publish PNG](assets/linkedin-company.png) — legacy iceberg / X-ray schematic: map the hidden system first. 78% and 52% sit in the diagram; source in the footer.
 - Publish: company page; ask a delivery engineer to add a concrete migration lesson.
 - First hour: I reply to migration questions and invite the engineer into technical threads.
+- First comment (for clicks): post this immediately after publishing, with no outbound link in the post itself.
+
+If you want to price one modernisation workflow before a rewrite, here is our 60-second AI Value Calculator:
+https://kitti.borissza.com/adroit/02-AI-Value-Calculator.html
+
+It compares lifetime cost per verified outcome, using your own assumptions.

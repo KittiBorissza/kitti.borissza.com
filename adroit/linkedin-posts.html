@@ -1,4 +1,11 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,follow"><title>LinkedIn drafts — Adroit work sample</title><link rel="stylesheet" href="review.css">
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<title>LinkedIn drafts — Adroit work sample</title>
+<link rel="stylesheet" href="review.css">
 <meta property="og:title" content="LinkedIn drafts | Adroit work sample">
 <meta property="og:description" content="Research-led company and executive drafts, with a plan for publication and engagement.">
 <meta property="og:image" content="https://kitti.borissza.com/adroit/og-work-sample.png">
@@ -11,34 +18,127 @@
 <meta name="twitter:title" content="LinkedIn drafts | Adroit work sample">
 <meta name="twitter:description" content="Research-led company and executive drafts, with a plan for publication and engagement.">
 <meta name="twitter:image" content="https://kitti.borissza.com/adroit/og-work-sample.png">
-</head><body><main class="detail"><header class="hero"><a class="btn" href="index.html#linkedin">← Back to work sample</a><p class="meta" style="margin-top:16px">01 · LinkedIn</p><h1>Make the <span class="highlight">research</span> worth reading.</h1><p class="lede">Company voice: evidence-led modernisation. Executive voice: a practical debate about ownership. </p></header><div class="detail-grid">
-<article class="card post"><div class="post-head"><div class="avatar">adroit</div><div><div class="profile">Company page</div><div class="muted">Draft for review · technology leaders</div></div></div><div class="post-copy" id="company-copy"><p>Your legacy system might be your biggest AI asset.</p>
-<p>Ensono's September 2026 survey of IT decision-makers in the UK and US found that 78% see their existing legacy systems as more important today than two years ago. 52% are opting to extend and improve existing systems rather than replace them outright.</p>
-<p>That makes sense. A 15-year-old application may contain the business rules that make a company work. Some are documented. Many live in the code.</p>
-<p>AI changes the cost of finding those rules. It doesn't remove the need to check them.</p>
+<style>
+.first-comment{border:1px solid var(--line);border-radius:12px;background:#f7f6f2;padding:12px;margin-top:12px}
+.first-comment h3{margin-bottom:8px}
+.first-comment p{margin:0 0 10px}
+.first-comment .copy-btn{margin-top:4px}
+.post-visual{width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+</style>
+</head>
+<body>
+<main class="detail">
+<header class="hero">
+<a class="btn" href="index.html#linkedin">← Back to work sample</a>
+<p class="meta" style="margin-top:16px">01 · LinkedIn</p>
+<h1>Make the <span class="highlight">research</span> worth reading.</h1>
+<p class="lede">Company voice: evidence-led modernisation. Executive voice: a practical debate about ownership.</p>
+</header>
+<div class="detail-grid">
+<article class="card post">
+<div class="post-head"><div class="avatar">adroit</div><div><div class="profile">Company page</div><div class="muted">Draft for review · technology leaders</div></div></div>
+<div class="post-copy" id="company-copy">
+<p>Most AI roadmaps assume you will rip out 15-year-old systems.</p>
+<p>78% of IT leaders just said their legacy systems matter more than two years ago.</p>
+<p>The survey is Ensono's, published on 15 September 2026, among IT decision-makers in the UK and US. 52% are extending and improving existing systems rather than replacing them outright.</p>
+<p>A 15-year-old application often holds the business rules that keep the company running. Some are written down. Many live only in the code.</p>
+<p>AI changes the cost of finding those rules. It does not remove the need to check them.</p>
 <p>That is how we approach legacy work at Adroit: AI traces dependencies and documents what the old software actually does, then our engineers move it across in stages and check that the parts you rely on still work.</p>
-<p>Before rewriting, establish what must survive:</p>
+<p>Before you rewrite a single line:</p>
 <ul>
-<li>What dependencies and business rules must survive?</li>
-<li>Who can validate those rules against the real process?</li>
-<li>Which tests will protect critical behaviour during a staged migration?</li>
+<li>Trace the live dependencies the current system still calls.</li>
+<li>Record the business rules that exist only in the code.</li>
+<li>Freeze the tests that must still pass after each staged move.</li>
 </ul>
-<p>The output should be a decision: what to retain, what to modernise, and what to replace based on the evidence.</p>
-<p>What would you preserve if you were starting your migration tomorrow?</p></div><figure style="margin:18px 0 0"><a href="assets/linkedin-company.png" target="_blank" rel="noopener"><img src="assets/linkedin-company.png" width="1080" height="1350" loading="eager" alt="Adroit Group graphic: 78% of UK and US IT decision-makers see legacy systems as more important; 52% extend and improve rather than replace them. Source: Ensono, 15 September 2026." style="width:100%;height:auto;border-radius:12px;border:1px solid var(--line)"></a><figcaption style="margin-top:8px"><a class="btn" href="assets/linkedin-company.png" download>Download visual · PNG</a></figcaption></figure><div class="source"><a href="https://www.ensono.com/insights-and-news/newsroom-and-press/ensono-research-finds-78-of-it-leaders-see-growing-value-in-legacy-systems-as-ai-reshapes-modernization/">Primary source: Ensono, 15 Sep 2026</a><p class="muted">UK/US survey by an IT-services provider; self-reported.</p></div><div class="source"><h3>LinkedIn execution note</h3><ul><li>Visual: 78% and 52% graphic above; retain the source in the caption.</li><li>Publish: company page; ask a delivery engineer to add a concrete migration lesson.</li><li>First hour: I reply to migration questions and invite the engineer into technical threads.</li></ul></div><button class="copy-btn" data-copy="company-copy">Copy draft</button><span class="copy-status" aria-live="polite"></span></article>
-<article class="card post"><div class="post-head"><div class="avatar personal">AD</div><div><div class="profile">Ádám Drobinoha</div><div class="muted">Draft for Ádám’s approval</div></div></div><div class="voice-check"><p><strong>15-minute voice calibration before publishing</strong></p>
+<p>The useful output is a decision: what to retain, what to modernise, and what to replace, based on the evidence.</p>
+<p>Which part of your oldest system are you refusing to touch right now — and why?</p>
+<p>I put our 60-second AI Value Calculator for pricing one modernisation workflow in the first comment.</p>
+<p>Source: Ensono, 2026 State of IT Modernization Report, 15 September 2026.</p>
+</div>
+<figure style="margin:18px 0 0">
+<a href="assets/linkedin-company.png" target="_blank" rel="noopener"><img class="post-visual" src="assets/linkedin-company.png" width="1080" height="1350" loading="eager" alt="Adroit Group X-ray schematic: don't rip out a 15-year-old system, map it first. 78% say legacy systems are more important than two years ago; 52% extend and improve instead of replacing outright. Source: Ensono, 15 September 2026."></a>
+<figcaption style="margin-top:8px"><a class="btn" href="assets/linkedin-company.png" download>Download visual · PNG</a></figcaption>
+</figure>
+<div class="source"><a href="https://www.ensono.com/insights-and-news/newsroom-and-press/ensono-research-finds-78-of-it-leaders-see-growing-value-in-legacy-systems-as-ai-reshapes-modernization/">Primary source: Ensono, 15 Sep 2026</a><p class="muted">UK/US survey by an IT-services provider; self-reported.</p></div>
+<div class="source">
+<h3>LinkedIn execution note</h3>
+<ul>
+<li>Visual: legacy iceberg / X-ray schematic above; 78% and 52% sit in the diagram, with the source in the footer.</li>
+<li>Publish: company page; ask a delivery engineer to add a concrete migration lesson.</li>
+<li>First hour: I reply to migration questions and invite the engineer into technical threads.</li>
+<li>First comment: paste the click driver below immediately after publishing. Keep the outbound link out of the post itself.</li>
+</ul>
+</div>
+<div class="first-comment">
+<h3>First-comment copy (for clicks)</h3>
+<div id="company-first-comment">
+<p>If you want to price one modernisation workflow before a rewrite, here is our 60-second AI Value Calculator:<br><a href="02-AI-Value-Calculator.html">https://kitti.borissza.com/adroit/02-AI-Value-Calculator.html</a></p>
+<p>It compares lifetime cost per verified outcome, using your own assumptions.</p>
+</div>
+<button class="copy-btn" data-copy="company-first-comment" data-copied="First comment copied.">Copy first comment</button>
+<span class="copy-status" aria-live="polite"></span>
+</div>
+<button class="copy-btn" data-copy="company-copy" data-copied="Draft copied.">Copy draft</button>
+<span class="copy-status" aria-live="polite"></span>
+</article>
+<article class="card post">
+<div class="post-head"><div class="avatar personal">AD</div><div><div class="profile">Ádám Drobinoha</div><div class="muted">Draft for Ádám’s approval</div></div></div>
+<div class="voice-check">
+<p><strong>15-minute voice calibration before publishing</strong></p>
 <ul>
 <li>Is Ádám comfortable with the sharper stance on build versus buy?</li>
 <li>Which real Adroit engineering delivery example could replace a hypothetical?</li>
 <li>Which phrases sound natural in Ádám's own cadence?</li>
-</ul></div><div class="post-copy" id="personal-copy"><p>If you sell software development for a living, this is a slightly uncomfortable number.</p>
-<p>32% of respondents to McKinsey's 2026 AI survey said their organisations had decided against buying at least one software product or feature because they could build it internally with coding agents.</p>
-<p>A customer building a prototype in a weekend is good news for the customer. The question is what happens on Monday.</p>
+</ul>
+</div>
+<div class="post-copy" id="personal-copy">
+<p>If you sell software development for a living, this is a slightly uncomfortable number.</p>
+<p>32% stopped buying a tool because coding agents could build it internally.</p>
+<p>A weekend prototype is not the same job as Monday at 3 a.m.</p>
 <p>Who owns the code when its original author leaves? Who checks what the agent changed? Who operates it at 3 a.m.? And what happens when the software needs to talk to a 15-year-old system?</p>
-<p>My rule: build when the workflow gives you a competitive advantage and you can own its maintenance, security and integration. Otherwise, buying may still be the better decision.</p><p>Start with one workflow. Compare the lifetime cost per verified outcome, not the cost per generated line of code. The work begins after the demo.</p></div><figure style="margin:18px 0 0"><a href="assets/linkedin-executive.png" target="_blank" rel="noopener"><img src="assets/linkedin-executive.png" width="1080" height="1350" loading="eager" alt="Build versus buy decision graphic: 32% of McKinsey survey respondents said their organisations decided against buying at least one product or feature because coding agents could build it internally. Build if the workflow offers an edge and maintenance, security and integration can be owned; otherwise consider buying." style="width:100%;height:auto;border-radius:12px;border:1px solid var(--line)"></a><figcaption style="margin-top:8px"><a class="btn" href="assets/linkedin-executive.png" download>Download visual · PNG</a></figcaption></figure><div class="source"><a href="https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai">Primary source: McKinsey Global Survey, 25 Aug 2026</a><p class="muted">Weighted survey; 1,719 respondents across 97 nations.</p></div><div class="source"><h3>LinkedIn execution note</h3><ul><li>Visual: build-versus-buy decision graphic above; retain the 32% source in the caption.</li><li>Publish: Ádám’s profile after voice review; company page adds a relevant delivery perspective.</li><li>First hour: Ádám responds personally to build-versus-buy experiences; I flag technical follow-ups.</li></ul></div><button class="copy-btn" data-copy="personal-copy">Copy draft</button><span class="copy-status" aria-live="polite"></span></article>
-</div><footer class="footer"><a class="btn" href="https://github.com/KittiBorissza/adroit-final-submission">Source notes on GitHub</a></footer></main><script>
+<p>My rule: build when the workflow gives you a competitive advantage and you can own its maintenance, security and integration. Otherwise, buying may still be the better decision.</p>
+<p>Start with one workflow. Compare the lifetime cost per verified outcome, not the cost per generated line of code.</p>
+<p>That is the figure the AI Value Calculator is built to test. I put the live tool in the first comment.</p>
+<p>The work begins after the demo.</p>
+<p>If your team replaced a bought SaaS tool with an agent-built internal app this year — how is maintenance holding up six months later?</p>
+<p>Source: McKinsey Global Survey, The state of AI in 2026, 25 August 2026.</p>
+</div>
+<figure style="margin:18px 0 0">
+<a href="assets/linkedin-executive.png" target="_blank" rel="noopener"><img class="post-visual" src="assets/linkedin-executive.png" width="1080" height="1350" loading="eager" alt="Weekend demo versus Monday 3 a.m.: 32% of organisations decided against buying at least one tool because coding agents could build it internally. Build versus buy matrix highlights BUILD only when the workflow is a competitive advantage and security, operations and integration can be owned. Source: McKinsey, 25 August 2026."></a>
+<figcaption style="margin-top:8px"><a class="btn" href="assets/linkedin-executive.png" download>Download visual · PNG</a></figcaption>
+</figure>
+<div class="source"><a href="https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai">Primary source: McKinsey Global Survey, 25 Aug 2026</a><p class="muted">Weighted survey; 1,719 respondents across 97 nations.</p></div>
+<div class="source">
+<h3>LinkedIn execution note</h3>
+<ul>
+<li>Visual: weekend demo versus Monday 3 a.m., with the 32% source and a build-versus-buy matrix.</li>
+<li>Publish: Ádám’s profile after voice review; company page adds a relevant delivery perspective.</li>
+<li>First hour: Ádám responds personally to build-versus-buy experiences; I flag technical follow-ups.</li>
+<li>First comment: paste the click driver below immediately after publishing. Keep the outbound link out of the post itself.</li>
+</ul>
+</div>
+<div class="first-comment">
+<h3>First-comment copy (for clicks)</h3>
+<div id="personal-first-comment">
+<p>The live AI Value Calculator is here:<br><a href="02-AI-Value-Calculator.html">https://kitti.borissza.com/adroit/02-AI-Value-Calculator.html</a></p>
+<p>Use it to compare lifetime cost per verified outcome for one workflow, rather than cost per generated line of code.</p>
+</div>
+<button class="copy-btn" data-copy="personal-first-comment" data-copied="First comment copied.">Copy first comment</button>
+<span class="copy-status" aria-live="polite"></span>
+</div>
+<button class="copy-btn" data-copy="personal-copy" data-copied="Draft copied.">Copy draft</button>
+<span class="copy-status" aria-live="polite"></span>
+</article>
+</div>
+<footer class="footer"><a class="btn" href="https://github.com/KittiBorissza/adroit-final-submission">Source notes on GitHub</a></footer>
+</main>
+<script>
 document.querySelectorAll('[data-copy]').forEach(button=>button.addEventListener('click',async()=>{
 const post=document.getElementById(button.dataset.copy);const status=button.nextElementSibling;
 const value=post.innerText.trim();
-try{await navigator.clipboard.writeText(value);status.textContent='Draft copied.';}catch{const input=document.createElement('textarea');input.value=value;document.body.appendChild(input);input.select();let ok=false;try{ok=document.execCommand('copy')}catch{}input.remove();status.textContent=ok?'Draft copied.':'Copy unavailable. Select the post text to copy.';}
+const copied=button.dataset.copied||'Copied.';
+try{await navigator.clipboard.writeText(value);status.textContent=copied;}catch{const input=document.createElement('textarea');input.value=value;document.body.appendChild(input);input.select();let ok=false;try{ok=document.execCommand('copy')}catch{}input.remove();status.textContent=ok?copied:'Copy unavailable. Select the text to copy.';}
 }));
-</script></body></html>
+</script>
+</body>
+</html>
