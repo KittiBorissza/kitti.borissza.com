@@ -14,13 +14,17 @@ I reviewed a longlist of **270 events**, then rescored them specifically for Adr
 
 Eleven A-tier event dates were confirmed during research; two remained conditional. Missing participation and pricing information was not treated as free or confirmed. 
 
+## Research and selection decisions
+
+I began with a broad conference inventory, then rescored it against Adroit’s delivery positioning rather than event size, personal preference or general AI relevance. The research looked at audiences, industry, geography, published programmes, speaking routes, vendor access, partner relevance, dates and available participation costs. Missing information remains a validation task. Engineering-led events build technical credibility; banking and payments events offer access to business owners. A high score is a prioritisation signal, not a sponsorship recommendation. I separated ranked research from representative opportunities and chose a reusable technical case and small buyer conversation over a booth-first approach.
+
 ## Five representative opportunities
 
 | Event / audience | Date / place | Score | Recommended entry and evidence |
 | --- | --- | ---: | --- |
 | [WeAreDevelopers World Congress](https://www.wearedevelopers.com/world-congress) — developers and engineering leaders | 14–16 Jul 2027, Berlin (CityCube / Messe Berlin) | 89 | CFP open until the end of February 2027 on Sessionize. Tickets are on sale and non-refundable. Submit an engineering case talk with original metrics, not a service pitch. |
 | [AI Engineer Europe](https://www.ai.engineer/europe/2027) — AI engineers and technical leaders | 17–19 Feb 2027, ExCeL London | 88 | CFP open; deadline 31 Dec 2026, 23:59 PST (1 Jan 2027, 08:59 CET). Sponsors: `sponsorships@ai.engineer`. Workshops are a separate add-on. An evaluation or architecture talk such as Decision Desk. No assumed free tickets or confirmed placement. |
-| [MoneyLIVE Summit](https://moneylive-insights.com/events/summit) — 2,000+ senior banking and payments leaders (CIO, Head of AI) | 2–3 Mar 2027, Business Design Centre, London | 88 | No open CFP published; selective senior speaker list. Vendors attend as delegates or sponsors. A core-modernisation case. Recheck supplier-access conditions before committing. |
+| [MoneyLIVE Summit](https://moneylive-insights.com/events/summit) — 2,000+ senior banking and payments leaders (CIO, Head of AI) | 2–3 Mar 2027, Business Design Centre, London | 88 | Curated speaker application route via the organiser FAQ; no open CFP deadline verified. Vendors attend as delegates or sponsors. A core-modernisation case. Recheck supplier-access conditions before committing. |
 | [Digital Banking CEE Summit (4th edition)](https://bancee.events/digital-summit) — CEE bank executives | 17–18 Jun 2027, Budapest (venue TBA) | 82 | No public CFP as of December 2026; 2027 line-up TBA. Pricing is not publicly listed. Budapest home-market modernisation story. Request vendor participation details before committing. |
 | [Money20/20 USA](https://us.money2020.com/) — banking, payments and fintech decision-makers | 19–21 Oct 2027, Las Vegas Convention Center / Resorts World | 64 | Selective US-market representative, not an A-tier recommendation. 2027 CFP not confirmed; check [speaking route](https://us.money2020.com/agenda/call-for-content), named buyer meetings and partner access. Reassess the original market-fit score before spending. |
 
@@ -42,6 +46,23 @@ Ranking from 270 events screened on 19 December 2026. Ties share the same rank; 
 | 5 | [Craft Conference](https://craft-conf.com/2027/blog/craft-conference-2027-from-promises-to-value/) | 82/100 | Budapest · 3 Jun 2027 |
 | 5 | [AWS Summit London](https://aws.amazon.com/events/summits/london/) | 82/100 | London · 2027 date unconfirmed |
 | 10 | [Insurtech Insights Europe](https://www.insurtechinsights.com/europe/) | 80/100 | London · 3 Mar 2027 |
+
+### Score breakdown for the ranked top ten
+
+Judgement scores on a 1–5 scale, weighted buyer 30%, service 25%, market 15%, speaking 15%, partner 15%. Scores remain preliminary.
+
+| Event | Buyer | Service | Market | Speaking | Partner | Total /100 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| WeAreDevelopers World Congress | 4 | 4 | 5 | 5 | 5 | 89 |
+| MoneyLIVE Summit | 5 | 5 | 5 | 3 | 3 | 88 |
+| AI Engineer Europe | 4 | 5 | 5 | 5 | 3 | 88 |
+| Gartner Data & Analytics Summit London | 5 | 4 | 5 | 2 | 4 | 83 |
+| Money20/20 Europe | 5 | 5 | 5 | 1 | 3 | 82 |
+| Digital Banking CEE Summit | 5 | 5 | 4 | 2 | 3 | 82 |
+| QCon London | 4 | 5 | 5 | 3 | 3 | 82 |
+| Craft Conference | 4 | 5 | 4 | 3 | 4 | 82 |
+| AWS Summit London | 4 | 5 | 5 | 2 | 4 | 82 |
+| Insurtech Insights Europe | 5 | 4 | 5 | 4 | 1 | 80 |
 
 ## Selection and prioritisation
 

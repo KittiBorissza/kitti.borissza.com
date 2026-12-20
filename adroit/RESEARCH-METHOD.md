@@ -11,7 +11,7 @@ The submission is organised around a single approach: original engineering evide
 | Assignment | Research and decision |
 | --- | --- |
 | LinkedIn | [Company draft](01-Company-LinkedIn.md) and [executive draft](01-Executive-LinkedIn.md) contain the primary sources, survey caveats and distinct editorial angles. |
-| Webinar | [Workshop plan and qualification](02-Webinar-Plan.md), [deck](02-Webinar-Deck.pdf), and [calculator](02-AI-Value-Calculator.html). The PR-review numbers are illustrative with equal quality assumed, not client measurements. |
+| Webinar | [Workshop plan and qualification](02-Webinar-Plan.md), [deck](02-Webinar-Deck.pdf), and [calculator](02-AI-Value-Calculator.html). The three-way PR-review example is hypothetical, comparing current, non-AI and AI-assisted alternatives. Acceptance is distinct from quality guardrails; [model validation](02-AI-Workflow-Economics-Validation.md) documents the economics and tests. |
 | Prototype | [Case study and benchmark limitations](03-Decision-Desk-Case-Study.md). Hands-on work began with the FOSDEM feasibility pilot, moved to enterprise routing, then informed a proposed human-reviewed enterprise Decision Desk. |
 | PR & events | [Scoring criteria, five representative opportunities, source links, earned-media channels and activation plan](04-PR-and-Conference-Research.md). A shortlist represents the buyer-led distribution strategy, not an annual attendance commitment. |
 
