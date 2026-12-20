@@ -12,6 +12,10 @@ An IT service desk receives tickets that need to reach the right team. A wrong a
 
 [**Try Decision Desk**](03-Decision-Desk-Demo.html) — download the HTML file and open it locally in your browser. This is an offline interactive replay of measured predictions, not a live API. No login, installation or credentials required.
 
+## How the concept evolved
+
+I wanted to understand System One by testing a bounded decision before proposing a product around it. Conference-track classification had a natural connection to event research and accessible labels. It tested a structured choice, not speaker quality. I then moved to enterprise ticket routing, where a wrong choice creates rework. Comparing Jev with a general-purpose model and a simple trained baseline changed my recommendation: the conventional classifier had better held-out agreement; the measured API saving was small in absolute terms. I moved from an autonomous routing pitch to reviewed assistance and a fresh-data pilot. The more ambitious fintech concept follows from that architectural lesson; it is not a validated banking experiment.
+
 ## What I tested
 
 I started with a smaller, eight-track conference classification study (117 held-out FOSDEM 2026 talks; Jev and Claude correctly classified 94.02%; TF-IDF 66.67%). That was a useful feasibility test, but scheduled talks are not the complete CFP pool, and track classification is not proposal quality. The public evidence archive contains the lexical baseline; original per-request FOSDEM API exports are not included.

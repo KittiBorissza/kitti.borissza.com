@@ -33,6 +33,10 @@ Primary source: https://www.mckinsey.com/capabilities/quantumblack/our-insights/
 
 May 4–June 8, 2026, 1,719 respondents in 97 nations; weighted survey. Proposed viewpoint for Ádám to approve, not a quotation or published statement.
 
+## Research and editorial choices
+
+McKinsey’s finding raises a different buyer tension: coding agents make building internally more accessible, but owning software still has a cost. I chose an uncomfortable point for a software consultancy rather than celebrating AI. The 32% finding concerns respondents who had decided against buying at least one product or feature, not 32% of software spend. The Monday-morning questions move from a striking prototype to maintenance, security, integration and accountability. I would validate the stance with Ádám and replace the example with permissioned delivery experience where possible.
+
 ## LinkedIn execution note
 
 - Visual: [Ready-to-publish PNG](assets/linkedin-executive.png) — weekend demo versus Monday 3 a.m., with the 32% source and a build-versus-buy matrix.

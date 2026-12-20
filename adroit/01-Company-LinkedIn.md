@@ -26,6 +26,10 @@ Primary source: https://www.ensono.com/insights-and-news/newsroom-and-press/enso
 
 Audience: technology leaders responsible for legacy systems. Survey by IT-services provider; UK/US, self-reported.
 
+## Research and editorial choices
+
+I reviewed Adroit’s AI-native delivery and modernisation positioning alongside the original Ensono survey. I chose legacy systems because technical leaders already own valuable business logic and face a practical decision about it. A generic AI adoption post would not offer a useful next step. The 78% and 52% findings are respondents’ views and choices, not measured migration outcomes. I would ask a delivery engineer to verify the proposed description of the company’s approach; relevant technical questions and buyer conversations matter more than likes.
+
 ## LinkedIn execution note
 
 - Visual: [Ready-to-publish PNG](assets/linkedin-company.png) — legacy iceberg / X-ray schematic: map the hidden system first. 78% and 52% sit in the diagram; source in the footer.
