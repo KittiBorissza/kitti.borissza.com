@@ -1,15 +1,15 @@
 # Company page — draft for review
 
-Most AI roadmaps assume you will rip out 15-year-old systems.
-78% of IT leaders just said their legacy systems matter more than two years ago.
+Before you replace a 15-year-old system, ask what you would lose.
+78% of surveyed IT leaders said their legacy systems matter more than two years ago.
 
 The survey is Ensono's, published on 15 September 2026, among IT decision-makers in the UK and US. 52% are extending and improving existing systems rather than replacing them outright.
 
 A 15-year-old application often holds the business rules that keep the company running. Some are written down. Many live only in the code.
 
-AI changes the cost of finding those rules. It does not remove the need to check them.
+AI may reduce the effort of finding those rules. It does not remove the need to check them.
 
-That is how we approach legacy work at Adroit: AI traces dependencies and documents what the old software actually does, then our engineers move it across in stages and check that the parts you rely on still work.
+At Adroit, the approach is to map dependencies and business rules, then migrate in stages and verify critical behaviour. AI can assist where it earns its place.
 
 Before you rewrite a single line:
 • Trace the live dependencies the current system still calls.
@@ -40,4 +40,4 @@ I reviewed Adroit’s AI-native delivery and modernisation positioning alongside
 Source: Ensono, 2026 State of IT Modernization Report, 15 September 2026.
 UK and US IT decision-makers. 78% said their existing legacy systems are more important today than two years ago. 52% are extending and improving existing systems rather than replacing them outright.
 Primary source: https://www.ensono.com/insights-and-news/newsroom-and-press/ensono-research-finds-78-of-it-leaders-see-growing-value-in-legacy-systems-as-ai-reshapes-modernization/
-If you want to run the unit economics of one workflow with your own assumptions before deciding what to modernise: https://kitti.borissza.com/adroit/02-AI-Value-Calculator.html
+AI Workflow Economics: compare the current workflow, a non-AI improvement and an AI-assisted alternative using your own assumptions: https://kitti.borissza.com/adroit/02-AI-Value-Calculator.html
