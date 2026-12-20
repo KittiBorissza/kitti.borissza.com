@@ -41,7 +41,7 @@ McKinsey’s finding raises a different buyer tension: coding agents make buildi
 
 - Visual: [Ready-to-publish PNG](assets/linkedin-executive.png) — weekend demo versus Monday 3 a.m., with the 32% source and a build-versus-buy matrix. The weekend example is illustrative; the survey measured decisions against buying, not cancelled subscriptions.
 - Publish: Ádám’s profile after voice review; company page adds a relevant delivery perspective.
-- First hour: Ádám responds personally to build-versus-buy experiences; I flag technical follow-ups.
+- Engagement: Ádám responds personally to relevant practitioners; I help continue promising conversations beyond the comment section.
 - First comment: post the source note below immediately after publishing.
 
 Source: McKinsey Global Survey, The state of AI in 2026, 25 August 2026.

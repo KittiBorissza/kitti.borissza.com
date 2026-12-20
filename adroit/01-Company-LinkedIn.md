@@ -34,7 +34,7 @@ I reviewed Adroit’s AI-native delivery and modernisation positioning alongside
 
 - Visual: [Ready-to-publish PNG](assets/linkedin-company.png) — legacy iceberg / X-ray schematic: map the hidden system first. 78% and 52% sit in the diagram; source in the footer.
 - Publish: company page; ask a delivery engineer to add a concrete migration lesson.
-- First hour: I reply to migration questions and invite the engineer into technical threads.
+- Engagement: I respond to technical questions and involve the relevant engineers where useful.
 - First comment: post the source note below immediately after publishing.
 
 Source: Ensono, 2026 State of IT Modernization Report, 15 September 2026.
