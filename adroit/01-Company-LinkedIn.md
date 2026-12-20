@@ -20,8 +20,6 @@ The useful output is a decision: what to retain, what to modernise, and what to 
 
 Which part of your oldest system are you refusing to touch right now — and why?
 
-I put our 60-second AI Value Calculator for pricing one modernisation workflow in the first comment.
-
 Source: Ensono, 2026 State of IT Modernization Report, 15 September 2026.
 
 Primary source: https://www.ensono.com/insights-and-news/newsroom-and-press/ensono-research-finds-78-of-it-leaders-see-growing-value-in-legacy-systems-as-ai-reshapes-modernization/
@@ -33,9 +31,8 @@ Audience: technology leaders responsible for legacy systems. Survey by IT-servic
 - Visual: [Ready-to-publish PNG](assets/linkedin-company.png) — legacy iceberg / X-ray schematic: map the hidden system first. 78% and 52% sit in the diagram; source in the footer.
 - Publish: company page; ask a delivery engineer to add a concrete migration lesson.
 - First hour: I reply to migration questions and invite the engineer into technical threads.
-- First comment (for clicks): post this immediately after publishing, with no outbound link in the post itself.
+- First comment: post the source note below immediately after publishing.
 
-If you want to price one modernisation workflow before a rewrite, here is our 60-second AI Value Calculator:
-https://kitti.borissza.com/adroit/02-AI-Value-Calculator.html
-
-It compares lifetime cost per verified outcome, using your own assumptions.
+Source: Ensono, 2026 State of IT Modernization Report, 15 September 2026.
+UK and US IT decision-makers. 78% said their existing legacy systems are more important today than two years ago. 52% are extending and improving existing systems rather than replacing them outright.
+Primary source: https://www.ensono.com/insights-and-news/newsroom-and-press/ensono-research-finds-78-of-it-leaders-see-growing-value-in-legacy-systems-as-ai-reshapes-modernization/

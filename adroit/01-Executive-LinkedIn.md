@@ -21,8 +21,6 @@ My rule: build when the workflow gives you a competitive advantage and you can o
 
 Start with one workflow. Compare the lifetime cost per verified outcome, not the cost per generated line of code.
 
-That is the figure the AI Value Calculator is built to test. I put the live tool in the first comment.
-
 The work begins after the demo.
 
 If your team replaced a bought SaaS tool with an agent-built internal app this year — how is maintenance holding up six months later?
@@ -38,9 +36,9 @@ May 4–June 8, 2026, 1,719 respondents in 97 nations; weighted survey. Proposed
 - Visual: [Ready-to-publish PNG](assets/linkedin-executive.png) — weekend demo versus Monday 3 a.m., with the 32% source and a build-versus-buy matrix.
 - Publish: Ádám’s profile after voice review; company page adds a relevant delivery perspective.
 - First hour: Ádám responds personally to build-versus-buy experiences; I flag technical follow-ups.
-- First comment (for clicks): post this immediately after publishing, with no outbound link in the post itself.
+- First comment: post the source note below immediately after publishing.
 
-The live AI Value Calculator is here:
-https://kitti.borissza.com/adroit/02-AI-Value-Calculator.html
-
-Use it to compare lifetime cost per verified outcome for one workflow, rather than cost per generated line of code.
+Source: McKinsey Global Survey, The state of AI in 2026, 25 August 2026.
+1,719 respondents in 97 nations. 32% said their organisations had decided against buying at least one software product or feature because they could build it internally with coding agents.
+Primary source: https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai
+Draft for Ádám’s approval, not a published statement.
