@@ -1,15 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://kitti.borissza.com/career/</loc></url>
   <url><loc>https://kitti.borissza.com/</loc></url>
+  <url><loc>https://kitti.borissza.com/career/</loc></url>
+  <url><loc>https://kitti.borissza.com/ai/</loc></url>
+  <url><loc>https://kitti.borissza.com/digital/</loc></url>
+  <url><loc>https://kitti.borissza.com/digital/en/</loc></url>
+  <url><loc>https://kitti.borissza.com/weboldal-atadas/</loc></url>
+  <url><loc>https://kitti.borissza.com/weboldal-atadas/ai-beallitas/</loc></url>
+  <url><loc>https://kitti.borissza.com/weboldal-atadas/github-desktop/</loc></url>
+  <url><loc>https://kitti.borissza.com/weboldal-atadas/github-es-2fa/</loc></url>
+  <url><loc>https://kitti.borissza.com/weboldal-atadas/szotar/</loc></url>
+  <url><loc>https://kitti.borissza.com/work/</loc></url>
   <url><loc>https://kitti.borissza.com/work/climate-game-on/</loc></url>
   <url><loc>https://kitti.borissza.com/work/compass/</loc></url>
   <url><loc>https://kitti.borissza.com/work/data-cafe/</loc></url>
   <url><loc>https://kitti.borissza.com/work/dmlab/</loc></url>
-  <url><loc>https://kitti.borissza.com/work/elefant/brand-book/</loc></url>
   <url><loc>https://kitti.borissza.com/work/elefant/</loc></url>
+  <url><loc>https://kitti.borissza.com/work/elefant/brand-book/</loc></url>
   <url><loc>https://kitti.borissza.com/work/hacker-paradise/</loc></url>
-  <url><loc>https://kitti.borissza.com/work/</loc></url>
   <url><loc>https://kitti.borissza.com/work/karmamedia-prisma/</loc></url>
   <url><loc>https://kitti.borissza.com/work/pow-lab/</loc></url>
   <url><loc>https://kitti.borissza.com/work/summeroffice/</loc></url>
