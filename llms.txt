@@ -1,0 +1,31 @@
+# Kitti Borissza
+
+> Kitti Borissza leads marketing campaigns and designs and hosts live programmes for tech teams, founders and agencies. Based in Hungary; works in English and Hungarian.
+
+## Portfolio
+
+- [Home](https://kitti.borissza.com/): Professional profile and ways to get in touch.
+- [Case studies](https://kitti.borissza.com/work/): Marketing, live programmes, community and product work.
+- [Career](https://kitti.borissza.com/career/): Professional experience.
+- [Career record (Markdown)](https://kitti.borissza.com/career.md): Detailed professional record.
+- [How I work with AI](https://kitti.borissza.com/ai/): AI-assisted research, design and development, with demos.
+- [Website services (Hungarian)](https://kitti.borissza.com/digital/): Offer development and owner-controlled websites.
+- [Website services (English)](https://kitti.borissza.com/digital/en/): English-language service page.
+- [Website handover (Hungarian)](https://kitti.borissza.com/weboldal-atadas/): Editing and ownership documentation.
+
+## Public case studies
+
+- [climate game on](https://kitti.borissza.com/work/climate-game-on/)
+- [compass](https://kitti.borissza.com/work/compass/)
+- [data cafe](https://kitti.borissza.com/work/data-cafe/)
+- [dmlab](https://kitti.borissza.com/work/dmlab/)
+- [elefant](https://kitti.borissza.com/work/elefant/)
+- [elefant/brand book](https://kitti.borissza.com/work/elefant/brand-book/)
+- [hacker paradise](https://kitti.borissza.com/work/hacker-paradise/)
+- [karmamedia prisma](https://kitti.borissza.com/work/karmamedia-prisma/)
+- [pow lab](https://kitti.borissza.com/work/pow-lab/)
+- [summeroffice](https://kitti.borissza.com/work/summeroffice/)
+- [tezos](https://kitti.borissza.com/work/tezos/)
+- [tilos](https://kitti.borissza.com/work/tilos/)
+- [tomorrowpeople](https://kitti.borissza.com/work/tomorrowpeople/)
+- [we are museums](https://kitti.borissza.com/work/we-are-museums/)
