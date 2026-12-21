@@ -43,3 +43,7 @@ Site content and original assets are portfolio material, not a blanket open-sour
 - **Starting point:** A conventional CV cannot easily show how I combine marketing, events, product thinking and AI-assisted execution.
 - **What I built:** An editorial portfolio with case studies, a structured career record, Assess me and targeted microsites, using bold typography and marker-like accents.
 - **Design rationale:** Recruiters can browse evidence directly or assess role fit without reconstructing my experience from a generic résumé.
+
+## Search visibility policy
+
+Only finished public portfolio and service pages belong in `sitemap.xml` and `llms.txt`. Targeted applications, private proposals, client drafts, experimental concepts and unpublished previews must have a static `<meta name="robots" content="noindex,nofollow,noarchive,noimageindex">` in every HTML page, including nested pages. Do not block those HTML URLs in robots.txt: crawlers need to read the noindex directive. Keep them out of the sitemap. Review new pages before publishing. Noindex is not authentication; public GitHub Pages files can still be opened by URL. PDF and other non-HTML files require hosting that can set an X-Robots-Tag header for reliable noindex.
