@@ -81,7 +81,7 @@
     }
     const link=box.querySelector('.place-link');
     link.href=slug?'./work/'+slug+'/':'./career/';
-    link.textContent=slug?'Read the case study →':'See the career record →';
+    link.textContent=slug?'Read the case study':'See the career record';
     if(focus)plot.querySelector('[aria-pressed=true]')?.focus({preventScroll:true});
   }
   select.onchange=()=>show(+select.value);
