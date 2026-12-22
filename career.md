@@ -197,7 +197,7 @@ Kitti started in event production and online communications in 2007 and grew int
 
 Kitti progressed from social media manager to senior community manager and team lead at Karmamedia. She ran Libero, Pedigree and Whiskas social accounts in parallel and worked across a wider portfolio that included Snickers, Libresse and GAP. She managed day-to-day content and community work, client communication, reporting, paid media coordination and campaign handoffs. She trained junior colleagues and interns, delegated work and established team workflows. The team's Snickers work, "Ki vagy, ha éhes vagy?", won an EFFIE 2013 Bronze award in the snack category, together with DDB ([EFFIE 2013 winners list](https://effie.hu/2026/downloads/EFFIE2013-gyoztesek-20131024.pdf)).
 
-The role involved more than managing social accounts: in the early platform era, Kitti coordinated custom Facebook application and webshop requirements with developers.
+The role involved more than managing social accounts: in the early platform era, Kitti coordinated custom Facebook application and webshop requirements with developers. Her remit also included new business development and pitches, the agency’s own B2B marketing and PR, and account management. [Karmamedia case study](./work/karmamedia/)
 
 #### Libero / SCA
 
@@ -234,7 +234,7 @@ The role involved more than managing social accounts: in the early platform era,
 
 ### priSMa / Prisma Digital — Digital Strategist | May 2014–Jun 2015
 
-Kitti built priSMa, the digital and social unit of the HG Media Group agency, and worked as its Digital Strategist with an eight-person team. The unit delivered integrated campaign planning and delivery, digital business and product strategy, campaign analytics, client service, creative production, media, developer coordination and reporting. It also built out the social media division inside the wider agency.
+Kitti built priSMa, the digital and social unit of the HG Media Group agency, and worked as its Digital Strategist with an eight-person team. The unit delivered integrated campaign planning and delivery, digital business and product strategy, campaign analytics, client service, creative production, media, developer coordination and reporting. It also built out the social media division inside the wider agency. Kitti also handled new business and tenders, the agency’s own B2B marketing and PR, and account management. [priSMa case study](./work/prisma/)
 
 #### SCA brand portfolio — Libero, Libresse, Zewa
 
