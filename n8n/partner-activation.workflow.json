@@ -1,114 +1,30 @@
 {
-  "name": "Partner Activation Engine | 30-day enablement · v0.2",
+  "name": "Partner Activation Engine v0.3 — diagnostic prototype",
+  "id": "PAE03Diagnostic",
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "executionTimeout": 120
+  },
   "nodes": [
     {
-      "id": "8c20a1e3-619c-44b9-be30-4d88dd7fc3f2",
-      "name": "Initialise once",
-      "type": "n8n-nodes-base.manualTrigger",
-      "typeVersion": 1,
-      "parameters": {},
-      "position": [
-        0,
-        0
-      ]
-    },
-    {
-      "id": "a222df16-a43c-4c3d-90ff-75f81c598bb2",
-      "name": "Create private case table",
-      "type": "n8n-nodes-base.dataTable",
-      "typeVersion": 1.1,
-      "parameters": {
-        "resource": "table",
-        "operation": "create",
-        "tableName": "PAE applicants v02",
-        "columns": {
-          "column": [
-            {
-              "name": "caseId",
-              "type": "string"
-            },
-            {
-              "name": "profileJson",
-              "type": "string"
-            },
-            {
-              "name": "reviewJson",
-              "type": "string"
-            },
-            {
-              "name": "resultJson",
-              "type": "string"
-            },
-            {
-              "name": "status",
-              "type": "string"
-            },
-            {
-              "name": "pathway",
-              "type": "string"
-            },
-            {
-              "name": "nextAction",
-              "type": "string"
-            },
-            {
-              "name": "startedAt",
-              "type": "string"
-            },
-            {
-              "name": "checkedAt",
-              "type": "string"
-            },
-            {
-              "name": "role",
-              "type": "string"
-            },
-            {
-              "name": "readyAt",
-              "type": "string"
-            },
-            {
-              "name": "diagnosticSignal",
-              "type": "number"
-            },
-            {
-              "name": "verifiedReadiness",
-              "type": "number"
-            },
-            {
-              "name": "reviewNeeded",
-              "type": "boolean"
-            }
-          ]
-        },
-        "options": {
-          "createIfNotExists": true
-        }
-      },
-      "position": [
-        240,
-        0
-      ]
-    },
-    {
-      "id": "f784b8bb-9dd7-442e-9713-6356d260e7c8",
       "name": "Partner diagnostic",
       "type": "n8n-nodes-base.formTrigger",
       "typeVersion": 2.4,
       "parameters": {
-        "formTitle": "Partner Activation Engine — 5-minute diagnostic",
-        "formDescription": "Choose your role and goal. We will reuse relevant experience and recommend existing n8n learning materials. Demo only: use fictional or redacted data. Evidence references, not secrets or client details.",
+        "formTitle": "Partner Activation Engine v0.3",
+        "formDescription": "Fictional data only. Unpublished application prototype.",
         "formFields": {
           "values": [
             {
               "fieldName": "name",
-              "fieldLabel": "Business name",
+              "fieldLabel": "Fictional business name",
               "fieldType": "text",
               "requiredField": true
             },
             {
               "fieldName": "segment",
-              "fieldLabel": "Business type",
+              "fieldLabel": "Partner type",
               "fieldType": "dropdown",
               "requiredField": true,
               "fieldOptions": {
@@ -127,13 +43,22 @@
                   },
                   {
                     "option": "reseller"
+                  },
+                  {
+                    "option": "technology partner"
                   }
                 ]
               }
             },
             {
+              "fieldName": "customers",
+              "fieldLabel": "Paying n8n customers",
+              "fieldType": "number",
+              "requiredField": true
+            },
+            {
               "fieldName": "role",
-              "fieldLabel": "Your role",
+              "fieldLabel": "Individual role",
               "fieldType": "dropdown",
               "requiredField": true,
               "fieldOptions": {
@@ -155,7 +80,7 @@
             },
             {
               "fieldName": "goal",
-              "fieldLabel": "What do you want to achieve?",
+              "fieldLabel": "Goal",
               "fieldType": "dropdown",
               "requiredField": true,
               "fieldOptions": {
@@ -177,12 +102,6 @@
                   }
                 ]
               }
-            },
-            {
-              "fieldName": "customers",
-              "fieldLabel": "Paying n8n customers",
-              "fieldType": "number",
-              "requiredField": true
             },
             {
               "fieldName": "prior",
@@ -207,281 +126,116 @@
               }
             },
             {
-              "fieldName": "technicalClaim",
-              "fieldLabel": "Technical experience (0 = new, 1 = some, 2 = experienced)",
+              "fieldName": "technicalOutcome",
+              "fieldLabel": "Built an integration workflow?",
               "fieldType": "dropdown",
               "requiredField": true,
               "fieldOptions": {
                 "values": [
                   {
-                    "option": "0"
+                    "option": "yes"
                   },
                   {
-                    "option": "1"
+                    "option": "no"
                   },
                   {
-                    "option": "2"
+                    "option": "unknown"
                   }
                 ]
               }
             },
             {
-              "fieldName": "technicalEvidence",
-              "fieldLabel": "Technical evidence reference (optional; redact sensitive details)",
-              "fieldType": "textarea",
-              "requiredField": false
-            },
-            {
-              "fieldName": "commercialClaim",
-              "fieldLabel": "Commercial experience (0 = new, 1 = some, 2 = experienced)",
+              "fieldName": "commercialOutcome",
+              "fieldLabel": "Sold a scoped service?",
               "fieldType": "dropdown",
               "requiredField": true,
               "fieldOptions": {
                 "values": [
                   {
-                    "option": "0"
+                    "option": "yes"
                   },
                   {
-                    "option": "1"
+                    "option": "no"
                   },
                   {
-                    "option": "2"
+                    "option": "unknown"
                   }
                 ]
               }
             },
             {
-              "fieldName": "commercialEvidence",
-              "fieldLabel": "Commercial evidence reference (optional; redact sensitive details)",
-              "fieldType": "textarea",
-              "requiredField": false
-            },
-            {
-              "fieldName": "deliveryClaim",
-              "fieldLabel": "Delivery experience (0 = new, 1 = some, 2 = experienced)",
+              "fieldName": "deliveryOutcome",
+              "fieldLabel": "Delivered a client project?",
               "fieldType": "dropdown",
               "requiredField": true,
               "fieldOptions": {
                 "values": [
                   {
-                    "option": "0"
+                    "option": "yes"
                   },
                   {
-                    "option": "1"
+                    "option": "no"
                   },
                   {
-                    "option": "2"
+                    "option": "unknown"
                   }
                 ]
               }
             },
             {
-              "fieldName": "deliveryEvidence",
-              "fieldLabel": "Delivery evidence reference (optional; redact sensitive details)",
-              "fieldType": "textarea",
-              "requiredField": false
-            },
-            {
-              "fieldName": "securityClaim",
-              "fieldLabel": "Security experience (0 = new, 1 = some, 2 = experienced)",
+              "fieldName": "securityOutcome",
+              "fieldLabel": "Documented credential and data handling?",
               "fieldType": "dropdown",
               "requiredField": true,
               "fieldOptions": {
                 "values": [
                   {
-                    "option": "0"
+                    "option": "yes"
                   },
                   {
-                    "option": "1"
+                    "option": "no"
                   },
                   {
-                    "option": "2"
+                    "option": "unknown"
                   }
                 ]
               }
-            },
-            {
-              "fieldName": "securityEvidence",
-              "fieldLabel": "Security evidence reference (optional; redact sensitive details)",
-              "fieldType": "textarea",
-              "requiredField": false
             }
           ]
         },
-        "responseMode": "lastNode",
         "options": {}
       },
       "position": [
         0,
-        280
+        0
       ],
-      "webhookId": "3d2a95ed-6e8d-4abd-ac9d-13b8972b3b2b"
+      "id": "8d8470ba-4f8a-5b9f-9e3d-43168e6fd7f9",
+      "webhookId": "4757ec1d-ba54-59be-98e8-e813831edbc7"
     },
     {
-      "id": "75a50f0f-c3cd-4834-b1cf-ae914bd3c3c8",
-      "name": "Validate intake",
-      "type": "n8n-nodes-base.code",
-      "typeVersion": 2,
+      "name": "Generate role-specific activation plan",
+      "type": "n8n-nodes-base.executeWorkflow",
+      "typeVersion": 1.3,
       "parameters": {
-        "jsCode": "// Partner Activation Engine v0.2 — no credentials or external calls required.\nconst DIMS=['technical','commercial','delivery','security'];\nconst SEGMENTS=['solo consultant','small agency','automation agency','systems integrator','reseller'];\nconst ROLES=['founder / practice lead','builder / developer','sales / presales','delivery / trainer'];\nconst GOALS=['launch first offer','deliver first workflow','scale delivery','activate reseller','explore AI agents'];\nconst CATALOGUE={\n quick:{title:'QS101 · n8n Quickstart',url:'https://learn.n8n.io/courses/course-v1:n8n%2BQS101%2B2026H2/about',kind:'existing Academy'},\n essentials:{title:'N8N101 · Essentials',url:'https://learn.n8n.io/courses/course-v1:n8n%2BN8N101%2B2026H2/about',kind:'existing Academy'},\n integrations:{title:'N8N102 · APIs & Connected Workflows',url:'https://learn.n8n.io/courses/course-v1:n8n%2BN8N102%2B2026H2/about',kind:'existing Academy'},\n practice:{title:'N8N103 · AI, Testing & Best Practices',url:'https://learn.n8n.io/courses/course-v1:n8n%2BN8N103%2B2026H2/about',kind:'existing Academy'},\n agents:{title:'AI201 · Introduction to Agents',url:'https://learn.n8n.io/courses/course-v1:n8n%2BAI201%2B2026/about',kind:'existing Academy'},\n templates:{title:'n8n workflow templates',url:'https://n8n.io/workflows/',kind:'existing library'},\n errors:{title:'Handle errors gracefully',url:'https://docs.n8n.io/build/flow-logic/handle-errors-gracefully.md',kind:'existing docs'},\n audit:{title:'Security audit',url:'https://docs.n8n.io/hosting/securing/security-audit/',kind:'existing docs'},\n partner:{title:'Expert Partner programme',url:'https://n8n.io/expert-partners/',kind:'existing programme'},\n docs:{title:'n8n documentation',url:'https://docs.n8n.io/',kind:'existing docs'}\n};\nconst clean=v=>typeof v==='string'?v.trim().slice(0,500):'';\nconst finiteDate=v=>typeof v==='string'&&Number.isFinite(Date.parse(v));\nfunction normalise(raw){\n const errors=[],warnings=[],name=clean(raw.name),segment=clean(raw.segment).toLowerCase(),prior=clean(raw.prior);\n const role=clean(raw.role)|| (segment==='reseller'?'sales / presales':'founder / practice lead');\n const goal=clean(raw.goal)|| (segment==='reseller'?'activate reseller':'launch first offer');\n const customerText=String(raw.customers??'').trim(),customers=/^\\d+$/.test(customerText)?Number(customerText):NaN;\n if(!name)errors.push('Missing business name');\n if(!SEGMENTS.includes(segment))errors.push('Invalid business type');\n if(!ROLES.includes(role))errors.push('Invalid role');\n if(!GOALS.includes(goal))errors.push('Invalid goal');\n if(!Number.isSafeInteger(customers)||customers<0||customers>100000)errors.push('Invalid n8n customer count');\n if(!['none','other automation','n8n prototype','n8n production'].includes(prior))errors.push('Invalid platform experience');\n if(prior!=='n8n production'&&customers>0)warnings.push('Customer count conflicts with stated platform experience');\n const claims={},evidence={};\n for(const d of DIMS){\n   const c=String(raw[d+'Claim']??'').trim();\n   if(!/^[0-2]$/.test(c))errors.push('Invalid or missing '+d+' claim');\n   claims[d]=/^[0-2]$/.test(c)?Number(c):0;\n   evidence[d]=clean(raw[d+'Evidence']);\n   if(claims[d]===2&&!evidence[d])warnings.push(d+': strong claim without evidence');\n }\n if(prior==='none'&&claims.technical>0)warnings.push('Technical claim conflicts with no automation experience');\n if(prior!=='n8n production'&&claims.technical===2)warnings.push('Production skill claim needs n8n-specific verification');\n return {name,segment,role,goal,customers:Number.isFinite(customers)?customers:null,prior,claims,evidence,errors,warnings};\n}\nfunction verifiedRecord(r){return r&&['pass','fail'].includes(r.result)&&clean(r.ref)&&clean(r.reviewer)?{result:r.result,ref:clean(r.ref),reviewer:clean(r.reviewer)}:null;}\nfunction assess(p,trusted={},start=new Date().toISOString(),now=new Date().toISOString()){\n const review={},points={},blockers=[],gaps=[];\n for(const d of DIMS){\n   review[d]=verifiedRecord(trusted[d]);\n   points[d]=review[d]?.result==='pass'?4:review[d]?.result==='fail'?0:p.evidence[d]?2:p.claims[d]>0?1:0;\n   if(review[d]?.result!=='pass')gaps.push(d);\n }\n const reseller=p.segment==='reseller',enterprise=p.segment==='systems integrator';\n const reconciliation=verifiedRecord(trusted.claimsReconciled)?.result==='pass';\n if(p.errors.length)blockers.push('Intake correction required');\n if(p.warnings.length&&!reconciliation)blockers.push('Resolve conflicting or unsupported claims');\n for(const d of DIMS)if(review[d]?.result!=='pass')blockers.push(d+' evidence not approved');\n const pathway=p.errors.length?'Intake correction':reseller?'Reseller activation':enterprise?'Enterprise delivery':p.prior==='n8n production'?'Fast-track evidence review':p.prior==='other automation'||p.prior==='n8n prototype'?'Platform bridge':'Foundations';\n const ready=blockers.length===0;\n const verifiedReadiness=Math.round((4-gaps.length)/4*100);\n const diagnosticSignal=Math.round(DIMS.reduce((s,d)=>s+points[d],0)/16*100);\n const order=reseller||p.role==='sales / presales'?['commercial','technical','security','delivery']:enterprise?['technical','security','delivery','commercial']:p.role==='delivery / trainer'?['delivery','technical','security','commercial']:['technical','commercial','security','delivery'];\n const techIds=p.prior==='none'?['quick','essentials','templates']:p.prior==='other automation'?['integrations','templates','errors']:p.prior==='n8n prototype'?['practice','errors']:['practice','errors'];\n if(p.goal==='explore AI agents')techIds.push('agents');\n const definitions={\n technical:reseller?{task:'Record a local-language product demo, explain technical boundaries, and identify an implementation partner.',ids:['quick','partner'],proof:'Demo recording + implementation referral'}:{task:'Build or adapt a workflow for your chosen client use case. Include a trigger, API call, validation, tests and error path.',ids:techIds,proof:'Redacted workflow JSON + success and failure run evidence'},\n commercial:{task:p.evidence.commercial?'Adapt your existing offer into one priced n8n-specific package; define buyer, scope, margin and exclusions.':'Create a one-page service offer, discovery checklist, price and delivery assumptions.',ids:['partner'],proof:'Offer, scope and commercial assumptions'},\n security:{task:'Document data flow, least-privilege credentials, redaction, audit findings and escalation.',ids:['audit','errors'],proof:'Security checklist and redacted audit evidence'},\n delivery:{task:'Run acceptance tests; document monitoring, rollback, handover and the support owner.',ids:['practice','errors'],proof:'Acceptance tests + runbook and handover'}\n };\n if(reseller){definitions.commercial={task:'Build a regional opportunity pipeline, offer positioning and a deal referral route.',ids:['partner'],proof:'Regional opportunity map + referral and handoff rules'};definitions.delivery={task:'Rehearse a sales-to-delivery handoff and train a second local seller using the same materials.',ids:['partner','docs'],proof:'Train-the-trainer recording + support ownership map'};}\n if(enterprise){definitions.technical.task+=' Include architecture, environments and integration tests.';definitions.security.task+=' Include identity, access reviews, residency and change control.';definitions.delivery.task+=' Include train-the-trainer and incident ownership.';}\n const milestones=order.map((d,i)=>{\n   const def=definitions[d],day=[7,14,21,30][i],due=new Date(Date.parse(start)+day*86400000).toISOString();\n   const done=review[d]?.result==='pass',failed=review[d]?.result==='fail',submitted=!!p.evidence[d];\n   const state=done?'verified':failed?'rework':submitted?'submitted — review required':'not started';\n   const mode=done?'skip verified':failed?'targeted rework':submitted?'review transferable evidence':'learn and demonstrate';\n   return {id:d,day,due,task:done?'Already verified — no repeat training.':def.task,proof:def.proof,resources:done?[]:def.ids.map(x=>CATALOGUE[x]),state,mode,overdue:!done&&Date.parse(now)>Date.parse(due)};\n });\n const status=p.errors.length?'invalid':ready?(reseller?'reseller-ready candidate':'delivery-ready candidate'):'development';\n const next=milestones.find(m=>m.state!=='verified');\n const nextAction=p.errors.length?'Correct intake before starting':p.warnings.length&&!reconciliation?'Human review: reconcile claims':ready?'Human decision: eligibility, references and partner approval':milestones.some(m=>m.overdue)?'Escalate overdue milestone to enablement owner':milestones.some(m=>m.state.includes('review')||m.state==='rework')?'Reviewer: inspect evidence or rework':'Partner: complete next unverified milestone';\n return {rubric:'0.2',pathway,role:p.role,goal:p.goal,status,score:diagnosticSignal,diagnosticSignal,verifiedReadiness,points,blockers,gaps,milestones,nextAction,nextMilestone:next?.id||'complete',humanReview:ready||p.errors.length>0||(p.warnings.length>0&&!reconciliation)||milestones.some(m=>m.overdue||m.state==='rework'||m.state.includes('review')),courseCompletion:clean(trusted.courseCompletion)||'not recorded',ai:'not used'};\n}\nfunction row(caseId,p,review,start,now,previous={}){\n const r=assess(p,review,start,now),ready=r.status.endsWith('ready candidate');\n const readyAt=ready?(finiteDate(previous.readyAt)?previous.readyAt:now):'';\n return {caseId,profileJson:JSON.stringify(p),reviewJson:JSON.stringify(review),resultJson:JSON.stringify(r),status:r.status,pathway:r.pathway,role:p.role,nextAction:r.nextAction,startedAt:start,checkedAt:now,readyAt,diagnosticSignal:r.diagnosticSignal,verifiedReadiness:r.verifiedReadiness,reviewNeeded:r.humanReview};\n}\nfunction metrics(rows){\n const valid=rows.filter(x=>x.status!=='invalid'&&x.status!=='review-data-error');\n const ready=valid.filter(x=>x.status.endsWith('ready candidate'));\n const times=ready.filter(x=>finiteDate(x.readyAt)&&finiteDate(x.startedAt)).map(x=>(Date.parse(x.readyAt)-Date.parse(x.startedAt))/86400000);\n const byPathway={};\n for(const x of valid){const g=byPathway[x.pathway]??={cases:0,readyCandidates:0,reviewQueue:0,verifiedTotal:0};g.cases++;g.readyCandidates+=Number(x.status.endsWith('ready candidate'));g.reviewQueue+=Number(x.reviewNeeded===true);g.verifiedTotal+=Number(x.verifiedReadiness||0);}\n return {cases:rows.length,validCases:valid.length,invalidCases:rows.filter(x=>x.status==='invalid').length,reviewDataErrors:rows.filter(x=>x.status==='review-data-error').length,readyCandidates:ready.length,reviewQueue:rows.filter(x=>x.reviewNeeded===true).length,meanVerifiedReadiness:valid.length?Math.round(valid.reduce((s,x)=>s+Number(x.verifiedReadiness||0),0)/valid.length):null,meanDaysToCurrentReadiness:times.length?Math.round(times.reduce((s,x)=>s+x,0)/times.length*10)/10:null,byPathway,certificationCompletions:'not integrated; use LMS records'};\n}\nfunction renderPlan(r){\n const esc=v=>String(v??'').replace(/[&<>\"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;',\"'\":'&#39;'}[c]));\n if(r.status==='invalid')return '<h1>Intake correction required</h1><p>Please correct your intake before starting.</p>';\n const cards=r.milestones.map(m=>'<section><h2>Day '+m.day+' · '+esc(m.id)+'</h2><p><strong>'+esc(m.mode)+'</strong></p><p>'+esc(m.task)+'</p><p>Evidence: '+esc(m.proof)+'</p><ul>'+m.resources.map(x=>'<li><a href=\"'+esc(x.url)+'\" target=\"_blank\" rel=\"noopener noreferrer\">'+esc(x.title)+'</a></li>').join('')+'</ul></section>').join('');\n return '<!doctype html><html lang=\"en\"><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>Your activation sprint</title><style>body{font:16px system-ui;max-width:760px;margin:36px auto;padding:0 20px;color:#242028}h1{font-size:32px}section{border:1px solid #ddd;border-radius:10px;padding:12px 20px;margin:14px 0}a{color:#a73552}small{color:#666}</style><h1>Your 30-day activation sprint</h1><p>'+esc(r.pathway)+' · '+esc(r.role)+'</p><p><strong>'+r.verifiedReadiness+'% verified readiness</strong> · '+r.diagnosticSignal+'% indicative diagnostic signal</p><p>'+esc(r.nextAction)+'</p>'+cards+'<small>Prototype: recommendations are not certification or partner approval. Existing course links are public; commercial evidence tasks are proposed, not official n8n certifications.</small></html>';\n}\n\nreturn $input.all().map(i=>({json:normalise(i.json)}));"
-      },
-      "position": [
-        240,
-        280
-      ]
-    },
-    {
-      "id": "7037660f-b2f0-4962-8d12-014a009c3cde",
-      "name": "Map skills to 30-day sprint",
-      "type": "n8n-nodes-base.code",
-      "typeVersion": 2,
-      "parameters": {
-        "jsCode": "// Partner Activation Engine v0.2 — no credentials or external calls required.\nconst DIMS=['technical','commercial','delivery','security'];\nconst SEGMENTS=['solo consultant','small agency','automation agency','systems integrator','reseller'];\nconst ROLES=['founder / practice lead','builder / developer','sales / presales','delivery / trainer'];\nconst GOALS=['launch first offer','deliver first workflow','scale delivery','activate reseller','explore AI agents'];\nconst CATALOGUE={\n quick:{title:'QS101 · n8n Quickstart',url:'https://learn.n8n.io/courses/course-v1:n8n%2BQS101%2B2026H2/about',kind:'existing Academy'},\n essentials:{title:'N8N101 · Essentials',url:'https://learn.n8n.io/courses/course-v1:n8n%2BN8N101%2B2026H2/about',kind:'existing Academy'},\n integrations:{title:'N8N102 · APIs & Connected Workflows',url:'https://learn.n8n.io/courses/course-v1:n8n%2BN8N102%2B2026H2/about',kind:'existing Academy'},\n practice:{title:'N8N103 · AI, Testing & Best Practices',url:'https://learn.n8n.io/courses/course-v1:n8n%2BN8N103%2B2026H2/about',kind:'existing Academy'},\n agents:{title:'AI201 · Introduction to Agents',url:'https://learn.n8n.io/courses/course-v1:n8n%2BAI201%2B2026/about',kind:'existing Academy'},\n templates:{title:'n8n workflow templates',url:'https://n8n.io/workflows/',kind:'existing library'},\n errors:{title:'Handle errors gracefully',url:'https://docs.n8n.io/build/flow-logic/handle-errors-gracefully.md',kind:'existing docs'},\n audit:{title:'Security audit',url:'https://docs.n8n.io/hosting/securing/security-audit/',kind:'existing docs'},\n partner:{title:'Expert Partner programme',url:'https://n8n.io/expert-partners/',kind:'existing programme'},\n docs:{title:'n8n documentation',url:'https://docs.n8n.io/',kind:'existing docs'}\n};\nconst clean=v=>typeof v==='string'?v.trim().slice(0,500):'';\nconst finiteDate=v=>typeof v==='string'&&Number.isFinite(Date.parse(v));\nfunction normalise(raw){\n const errors=[],warnings=[],name=clean(raw.name),segment=clean(raw.segment).toLowerCase(),prior=clean(raw.prior);\n const role=clean(raw.role)|| (segment==='reseller'?'sales / presales':'founder / practice lead');\n const goal=clean(raw.goal)|| (segment==='reseller'?'activate reseller':'launch first offer');\n const customerText=String(raw.customers??'').trim(),customers=/^\\d+$/.test(customerText)?Number(customerText):NaN;\n if(!name)errors.push('Missing business name');\n if(!SEGMENTS.includes(segment))errors.push('Invalid business type');\n if(!ROLES.includes(role))errors.push('Invalid role');\n if(!GOALS.includes(goal))errors.push('Invalid goal');\n if(!Number.isSafeInteger(customers)||customers<0||customers>100000)errors.push('Invalid n8n customer count');\n if(!['none','other automation','n8n prototype','n8n production'].includes(prior))errors.push('Invalid platform experience');\n if(prior!=='n8n production'&&customers>0)warnings.push('Customer count conflicts with stated platform experience');\n const claims={},evidence={};\n for(const d of DIMS){\n   const c=String(raw[d+'Claim']??'').trim();\n   if(!/^[0-2]$/.test(c))errors.push('Invalid or missing '+d+' claim');\n   claims[d]=/^[0-2]$/.test(c)?Number(c):0;\n   evidence[d]=clean(raw[d+'Evidence']);\n   if(claims[d]===2&&!evidence[d])warnings.push(d+': strong claim without evidence');\n }\n if(prior==='none'&&claims.technical>0)warnings.push('Technical claim conflicts with no automation experience');\n if(prior!=='n8n production'&&claims.technical===2)warnings.push('Production skill claim needs n8n-specific verification');\n return {name,segment,role,goal,customers:Number.isFinite(customers)?customers:null,prior,claims,evidence,errors,warnings};\n}\nfunction verifiedRecord(r){return r&&['pass','fail'].includes(r.result)&&clean(r.ref)&&clean(r.reviewer)?{result:r.result,ref:clean(r.ref),reviewer:clean(r.reviewer)}:null;}\nfunction assess(p,trusted={},start=new Date().toISOString(),now=new Date().toISOString()){\n const review={},points={},blockers=[],gaps=[];\n for(const d of DIMS){\n   review[d]=verifiedRecord(trusted[d]);\n   points[d]=review[d]?.result==='pass'?4:review[d]?.result==='fail'?0:p.evidence[d]?2:p.claims[d]>0?1:0;\n   if(review[d]?.result!=='pass')gaps.push(d);\n }\n const reseller=p.segment==='reseller',enterprise=p.segment==='systems integrator';\n const reconciliation=verifiedRecord(trusted.claimsReconciled)?.result==='pass';\n if(p.errors.length)blockers.push('Intake correction required');\n if(p.warnings.length&&!reconciliation)blockers.push('Resolve conflicting or unsupported claims');\n for(const d of DIMS)if(review[d]?.result!=='pass')blockers.push(d+' evidence not approved');\n const pathway=p.errors.length?'Intake correction':reseller?'Reseller activation':enterprise?'Enterprise delivery':p.prior==='n8n production'?'Fast-track evidence review':p.prior==='other automation'||p.prior==='n8n prototype'?'Platform bridge':'Foundations';\n const ready=blockers.length===0;\n const verifiedReadiness=Math.round((4-gaps.length)/4*100);\n const diagnosticSignal=Math.round(DIMS.reduce((s,d)=>s+points[d],0)/16*100);\n const order=reseller||p.role==='sales / presales'?['commercial','technical','security','delivery']:enterprise?['technical','security','delivery','commercial']:p.role==='delivery / trainer'?['delivery','technical','security','commercial']:['technical','commercial','security','delivery'];\n const techIds=p.prior==='none'?['quick','essentials','templates']:p.prior==='other automation'?['integrations','templates','errors']:p.prior==='n8n prototype'?['practice','errors']:['practice','errors'];\n if(p.goal==='explore AI agents')techIds.push('agents');\n const definitions={\n technical:reseller?{task:'Record a local-language product demo, explain technical boundaries, and identify an implementation partner.',ids:['quick','partner'],proof:'Demo recording + implementation referral'}:{task:'Build or adapt a workflow for your chosen client use case. Include a trigger, API call, validation, tests and error path.',ids:techIds,proof:'Redacted workflow JSON + success and failure run evidence'},\n commercial:{task:p.evidence.commercial?'Adapt your existing offer into one priced n8n-specific package; define buyer, scope, margin and exclusions.':'Create a one-page service offer, discovery checklist, price and delivery assumptions.',ids:['partner'],proof:'Offer, scope and commercial assumptions'},\n security:{task:'Document data flow, least-privilege credentials, redaction, audit findings and escalation.',ids:['audit','errors'],proof:'Security checklist and redacted audit evidence'},\n delivery:{task:'Run acceptance tests; document monitoring, rollback, handover and the support owner.',ids:['practice','errors'],proof:'Acceptance tests + runbook and handover'}\n };\n if(reseller){definitions.commercial={task:'Build a regional opportunity pipeline, offer positioning and a deal referral route.',ids:['partner'],proof:'Regional opportunity map + referral and handoff rules'};definitions.delivery={task:'Rehearse a sales-to-delivery handoff and train a second local seller using the same materials.',ids:['partner','docs'],proof:'Train-the-trainer recording + support ownership map'};}\n if(enterprise){definitions.technical.task+=' Include architecture, environments and integration tests.';definitions.security.task+=' Include identity, access reviews, residency and change control.';definitions.delivery.task+=' Include train-the-trainer and incident ownership.';}\n const milestones=order.map((d,i)=>{\n   const def=definitions[d],day=[7,14,21,30][i],due=new Date(Date.parse(start)+day*86400000).toISOString();\n   const done=review[d]?.result==='pass',failed=review[d]?.result==='fail',submitted=!!p.evidence[d];\n   const state=done?'verified':failed?'rework':submitted?'submitted — review required':'not started';\n   const mode=done?'skip verified':failed?'targeted rework':submitted?'review transferable evidence':'learn and demonstrate';\n   return {id:d,day,due,task:done?'Already verified — no repeat training.':def.task,proof:def.proof,resources:done?[]:def.ids.map(x=>CATALOGUE[x]),state,mode,overdue:!done&&Date.parse(now)>Date.parse(due)};\n });\n const status=p.errors.length?'invalid':ready?(reseller?'reseller-ready candidate':'delivery-ready candidate'):'development';\n const next=milestones.find(m=>m.state!=='verified');\n const nextAction=p.errors.length?'Correct intake before starting':p.warnings.length&&!reconciliation?'Human review: reconcile claims':ready?'Human decision: eligibility, references and partner approval':milestones.some(m=>m.overdue)?'Escalate overdue milestone to enablement owner':milestones.some(m=>m.state.includes('review')||m.state==='rework')?'Reviewer: inspect evidence or rework':'Partner: complete next unverified milestone';\n return {rubric:'0.2',pathway,role:p.role,goal:p.goal,status,score:diagnosticSignal,diagnosticSignal,verifiedReadiness,points,blockers,gaps,milestones,nextAction,nextMilestone:next?.id||'complete',humanReview:ready||p.errors.length>0||(p.warnings.length>0&&!reconciliation)||milestones.some(m=>m.overdue||m.state==='rework'||m.state.includes('review')),courseCompletion:clean(trusted.courseCompletion)||'not recorded',ai:'not used'};\n}\nfunction row(caseId,p,review,start,now,previous={}){\n const r=assess(p,review,start,now),ready=r.status.endsWith('ready candidate');\n const readyAt=ready?(finiteDate(previous.readyAt)?previous.readyAt:now):'';\n return {caseId,profileJson:JSON.stringify(p),reviewJson:JSON.stringify(review),resultJson:JSON.stringify(r),status:r.status,pathway:r.pathway,role:p.role,nextAction:r.nextAction,startedAt:start,checkedAt:now,readyAt,diagnosticSignal:r.diagnosticSignal,verifiedReadiness:r.verifiedReadiness,reviewNeeded:r.humanReview};\n}\nfunction metrics(rows){\n const valid=rows.filter(x=>x.status!=='invalid'&&x.status!=='review-data-error');\n const ready=valid.filter(x=>x.status.endsWith('ready candidate'));\n const times=ready.filter(x=>finiteDate(x.readyAt)&&finiteDate(x.startedAt)).map(x=>(Date.parse(x.readyAt)-Date.parse(x.startedAt))/86400000);\n const byPathway={};\n for(const x of valid){const g=byPathway[x.pathway]??={cases:0,readyCandidates:0,reviewQueue:0,verifiedTotal:0};g.cases++;g.readyCandidates+=Number(x.status.endsWith('ready candidate'));g.reviewQueue+=Number(x.reviewNeeded===true);g.verifiedTotal+=Number(x.verifiedReadiness||0);}\n return {cases:rows.length,validCases:valid.length,invalidCases:rows.filter(x=>x.status==='invalid').length,reviewDataErrors:rows.filter(x=>x.status==='review-data-error').length,readyCandidates:ready.length,reviewQueue:rows.filter(x=>x.reviewNeeded===true).length,meanVerifiedReadiness:valid.length?Math.round(valid.reduce((s,x)=>s+Number(x.verifiedReadiness||0),0)/valid.length):null,meanDaysToCurrentReadiness:times.length?Math.round(times.reduce((s,x)=>s+x,0)/times.length*10)/10:null,byPathway,certificationCompletions:'not integrated; use LMS records'};\n}\nfunction renderPlan(r){\n const esc=v=>String(v??'').replace(/[&<>\"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;',\"'\":'&#39;'}[c]));\n if(r.status==='invalid')return '<h1>Intake correction required</h1><p>Please correct your intake before starting.</p>';\n const cards=r.milestones.map(m=>'<section><h2>Day '+m.day+' · '+esc(m.id)+'</h2><p><strong>'+esc(m.mode)+'</strong></p><p>'+esc(m.task)+'</p><p>Evidence: '+esc(m.proof)+'</p><ul>'+m.resources.map(x=>'<li><a href=\"'+esc(x.url)+'\" target=\"_blank\" rel=\"noopener noreferrer\">'+esc(x.title)+'</a></li>').join('')+'</ul></section>').join('');\n return '<!doctype html><html lang=\"en\"><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>Your activation sprint</title><style>body{font:16px system-ui;max-width:760px;margin:36px auto;padding:0 20px;color:#242028}h1{font-size:32px}section{border:1px solid #ddd;border-radius:10px;padding:12px 20px;margin:14px 0}a{color:#a73552}small{color:#666}</style><h1>Your 30-day activation sprint</h1><p>'+esc(r.pathway)+' · '+esc(r.role)+'</p><p><strong>'+r.verifiedReadiness+'% verified readiness</strong> · '+r.diagnosticSignal+'% indicative diagnostic signal</p><p>'+esc(r.nextAction)+'</p>'+cards+'<small>Prototype: recommendations are not certification or partner approval. Existing course links are public; commercial evidence tasks are proposed, not official n8n certifications.</small></html>';\n}\n\nconst now=new Date().toISOString();\nreturn $input.all().map((i,n)=>({json:row('case-'+Date.now()+'-'+Math.random().toString(36).slice(2,10)+'-'+n,i.json,{},now,now)}));\n"
-      },
-      "position": [
-        480,
-        280
-      ]
-    },
-    {
-      "id": "f8385433-dd9b-4306-a3de-393c3080b136",
-      "name": "Persist case & review queue",
-      "type": "n8n-nodes-base.dataTable",
-      "typeVersion": 1.1,
-      "parameters": {
-        "resource": "row",
-        "operation": "upsert",
-        "dataTableId": {
+        "source": "database",
+        "workflowId": {
           "__rl": true,
-          "mode": "name",
-          "value": "PAE applicants v02"
+          "mode": "id",
+          "value": "PAE03ScoringCore"
         },
-        "matchType": "allConditions",
-        "filters": {
-          "conditions": [
-            {
-              "keyName": "caseId",
-              "condition": "eq",
-              "keyValue": "={{ $json.caseId }}"
-            }
-          ]
-        },
-        "columns": {
-          "mappingMode": "autoMapInputData",
-          "value": null
-        },
-        "options": {}
-      },
-      "position": [
-        720,
-        280
-      ]
-    },
-    {
-      "id": "9f73eede-cafe-4df2-921b-b94e4b3ebe5e",
-      "name": "Daily progress check",
-      "type": "n8n-nodes-base.scheduleTrigger",
-      "typeVersion": 1.2,
-      "parameters": {
-        "rule": {
-          "interval": [
-            {
-              "field": "days",
-              "daysInterval": 1,
-              "triggerAtHour": 9,
-              "triggerAtMinute": 0
-            }
-          ]
+        "mode": "once",
+        "options": {
+          "waitForSubWorkflow": true
         }
       },
       "position": [
-        0,
-        640
-      ]
+        260,
+        0
+      ],
+      "id": "40a21f1e-be4d-5888-ac9d-2ab0dba49130"
     },
     {
-      "id": "ce20cce9-a877-40b2-924a-b8d85d319d4c",
-      "name": "Read case records",
-      "type": "n8n-nodes-base.dataTable",
-      "typeVersion": 1.1,
-      "parameters": {
-        "resource": "row",
-        "operation": "get",
-        "dataTableId": {
-          "__rl": true,
-          "mode": "name",
-          "value": "PAE applicants v02"
-        },
-        "returnAll": true
-      },
-      "position": [
-        240,
-        640
-      ]
-    },
-    {
-      "id": "2e5e281e-8b15-4936-9db5-8534086bfa2b",
-      "name": "Reassess evidence & blockers",
-      "type": "n8n-nodes-base.code",
-      "typeVersion": 2,
-      "parameters": {
-        "jsCode": "// Partner Activation Engine v0.2 — no credentials or external calls required.\nconst DIMS=['technical','commercial','delivery','security'];\nconst SEGMENTS=['solo consultant','small agency','automation agency','systems integrator','reseller'];\nconst ROLES=['founder / practice lead','builder / developer','sales / presales','delivery / trainer'];\nconst GOALS=['launch first offer','deliver first workflow','scale delivery','activate reseller','explore AI agents'];\nconst CATALOGUE={\n quick:{title:'QS101 · n8n Quickstart',url:'https://learn.n8n.io/courses/course-v1:n8n%2BQS101%2B2026H2/about',kind:'existing Academy'},\n essentials:{title:'N8N101 · Essentials',url:'https://learn.n8n.io/courses/course-v1:n8n%2BN8N101%2B2026H2/about',kind:'existing Academy'},\n integrations:{title:'N8N102 · APIs & Connected Workflows',url:'https://learn.n8n.io/courses/course-v1:n8n%2BN8N102%2B2026H2/about',kind:'existing Academy'},\n practice:{title:'N8N103 · AI, Testing & Best Practices',url:'https://learn.n8n.io/courses/course-v1:n8n%2BN8N103%2B2026H2/about',kind:'existing Academy'},\n agents:{title:'AI201 · Introduction to Agents',url:'https://learn.n8n.io/courses/course-v1:n8n%2BAI201%2B2026/about',kind:'existing Academy'},\n templates:{title:'n8n workflow templates',url:'https://n8n.io/workflows/',kind:'existing library'},\n errors:{title:'Handle errors gracefully',url:'https://docs.n8n.io/build/flow-logic/handle-errors-gracefully.md',kind:'existing docs'},\n audit:{title:'Security audit',url:'https://docs.n8n.io/hosting/securing/security-audit/',kind:'existing docs'},\n partner:{title:'Expert Partner programme',url:'https://n8n.io/expert-partners/',kind:'existing programme'},\n docs:{title:'n8n documentation',url:'https://docs.n8n.io/',kind:'existing docs'}\n};\nconst clean=v=>typeof v==='string'?v.trim().slice(0,500):'';\nconst finiteDate=v=>typeof v==='string'&&Number.isFinite(Date.parse(v));\nfunction normalise(raw){\n const errors=[],warnings=[],name=clean(raw.name),segment=clean(raw.segment).toLowerCase(),prior=clean(raw.prior);\n const role=clean(raw.role)|| (segment==='reseller'?'sales / presales':'founder / practice lead');\n const goal=clean(raw.goal)|| (segment==='reseller'?'activate reseller':'launch first offer');\n const customerText=String(raw.customers??'').trim(),customers=/^\\d+$/.test(customerText)?Number(customerText):NaN;\n if(!name)errors.push('Missing business name');\n if(!SEGMENTS.includes(segment))errors.push('Invalid business type');\n if(!ROLES.includes(role))errors.push('Invalid role');\n if(!GOALS.includes(goal))errors.push('Invalid goal');\n if(!Number.isSafeInteger(customers)||customers<0||customers>100000)errors.push('Invalid n8n customer count');\n if(!['none','other automation','n8n prototype','n8n production'].includes(prior))errors.push('Invalid platform experience');\n if(prior!=='n8n production'&&customers>0)warnings.push('Customer count conflicts with stated platform experience');\n const claims={},evidence={};\n for(const d of DIMS){\n   const c=String(raw[d+'Claim']??'').trim();\n   if(!/^[0-2]$/.test(c))errors.push('Invalid or missing '+d+' claim');\n   claims[d]=/^[0-2]$/.test(c)?Number(c):0;\n   evidence[d]=clean(raw[d+'Evidence']);\n   if(claims[d]===2&&!evidence[d])warnings.push(d+': strong claim without evidence');\n }\n if(prior==='none'&&claims.technical>0)warnings.push('Technical claim conflicts with no automation experience');\n if(prior!=='n8n production'&&claims.technical===2)warnings.push('Production skill claim needs n8n-specific verification');\n return {name,segment,role,goal,customers:Number.isFinite(customers)?customers:null,prior,claims,evidence,errors,warnings};\n}\nfunction verifiedRecord(r){return r&&['pass','fail'].includes(r.result)&&clean(r.ref)&&clean(r.reviewer)?{result:r.result,ref:clean(r.ref),reviewer:clean(r.reviewer)}:null;}\nfunction assess(p,trusted={},start=new Date().toISOString(),now=new Date().toISOString()){\n const review={},points={},blockers=[],gaps=[];\n for(const d of DIMS){\n   review[d]=verifiedRecord(trusted[d]);\n   points[d]=review[d]?.result==='pass'?4:review[d]?.result==='fail'?0:p.evidence[d]?2:p.claims[d]>0?1:0;\n   if(review[d]?.result!=='pass')gaps.push(d);\n }\n const reseller=p.segment==='reseller',enterprise=p.segment==='systems integrator';\n const reconciliation=verifiedRecord(trusted.claimsReconciled)?.result==='pass';\n if(p.errors.length)blockers.push('Intake correction required');\n if(p.warnings.length&&!reconciliation)blockers.push('Resolve conflicting or unsupported claims');\n for(const d of DIMS)if(review[d]?.result!=='pass')blockers.push(d+' evidence not approved');\n const pathway=p.errors.length?'Intake correction':reseller?'Reseller activation':enterprise?'Enterprise delivery':p.prior==='n8n production'?'Fast-track evidence review':p.prior==='other automation'||p.prior==='n8n prototype'?'Platform bridge':'Foundations';\n const ready=blockers.length===0;\n const verifiedReadiness=Math.round((4-gaps.length)/4*100);\n const diagnosticSignal=Math.round(DIMS.reduce((s,d)=>s+points[d],0)/16*100);\n const order=reseller||p.role==='sales / presales'?['commercial','technical','security','delivery']:enterprise?['technical','security','delivery','commercial']:p.role==='delivery / trainer'?['delivery','technical','security','commercial']:['technical','commercial','security','delivery'];\n const techIds=p.prior==='none'?['quick','essentials','templates']:p.prior==='other automation'?['integrations','templates','errors']:p.prior==='n8n prototype'?['practice','errors']:['practice','errors'];\n if(p.goal==='explore AI agents')techIds.push('agents');\n const definitions={\n technical:reseller?{task:'Record a local-language product demo, explain technical boundaries, and identify an implementation partner.',ids:['quick','partner'],proof:'Demo recording + implementation referral'}:{task:'Build or adapt a workflow for your chosen client use case. Include a trigger, API call, validation, tests and error path.',ids:techIds,proof:'Redacted workflow JSON + success and failure run evidence'},\n commercial:{task:p.evidence.commercial?'Adapt your existing offer into one priced n8n-specific package; define buyer, scope, margin and exclusions.':'Create a one-page service offer, discovery checklist, price and delivery assumptions.',ids:['partner'],proof:'Offer, scope and commercial assumptions'},\n security:{task:'Document data flow, least-privilege credentials, redaction, audit findings and escalation.',ids:['audit','errors'],proof:'Security checklist and redacted audit evidence'},\n delivery:{task:'Run acceptance tests; document monitoring, rollback, handover and the support owner.',ids:['practice','errors'],proof:'Acceptance tests + runbook and handover'}\n };\n if(reseller){definitions.commercial={task:'Build a regional opportunity pipeline, offer positioning and a deal referral route.',ids:['partner'],proof:'Regional opportunity map + referral and handoff rules'};definitions.delivery={task:'Rehearse a sales-to-delivery handoff and train a second local seller using the same materials.',ids:['partner','docs'],proof:'Train-the-trainer recording + support ownership map'};}\n if(enterprise){definitions.technical.task+=' Include architecture, environments and integration tests.';definitions.security.task+=' Include identity, access reviews, residency and change control.';definitions.delivery.task+=' Include train-the-trainer and incident ownership.';}\n const milestones=order.map((d,i)=>{\n   const def=definitions[d],day=[7,14,21,30][i],due=new Date(Date.parse(start)+day*86400000).toISOString();\n   const done=review[d]?.result==='pass',failed=review[d]?.result==='fail',submitted=!!p.evidence[d];\n   const state=done?'verified':failed?'rework':submitted?'submitted — review required':'not started';\n   const mode=done?'skip verified':failed?'targeted rework':submitted?'review transferable evidence':'learn and demonstrate';\n   return {id:d,day,due,task:done?'Already verified — no repeat training.':def.task,proof:def.proof,resources:done?[]:def.ids.map(x=>CATALOGUE[x]),state,mode,overdue:!done&&Date.parse(now)>Date.parse(due)};\n });\n const status=p.errors.length?'invalid':ready?(reseller?'reseller-ready candidate':'delivery-ready candidate'):'development';\n const next=milestones.find(m=>m.state!=='verified');\n const nextAction=p.errors.length?'Correct intake before starting':p.warnings.length&&!reconciliation?'Human review: reconcile claims':ready?'Human decision: eligibility, references and partner approval':milestones.some(m=>m.overdue)?'Escalate overdue milestone to enablement owner':milestones.some(m=>m.state.includes('review')||m.state==='rework')?'Reviewer: inspect evidence or rework':'Partner: complete next unverified milestone';\n return {rubric:'0.2',pathway,role:p.role,goal:p.goal,status,score:diagnosticSignal,diagnosticSignal,verifiedReadiness,points,blockers,gaps,milestones,nextAction,nextMilestone:next?.id||'complete',humanReview:ready||p.errors.length>0||(p.warnings.length>0&&!reconciliation)||milestones.some(m=>m.overdue||m.state==='rework'||m.state.includes('review')),courseCompletion:clean(trusted.courseCompletion)||'not recorded',ai:'not used'};\n}\nfunction row(caseId,p,review,start,now,previous={}){\n const r=assess(p,review,start,now),ready=r.status.endsWith('ready candidate');\n const readyAt=ready?(finiteDate(previous.readyAt)?previous.readyAt:now):'';\n return {caseId,profileJson:JSON.stringify(p),reviewJson:JSON.stringify(review),resultJson:JSON.stringify(r),status:r.status,pathway:r.pathway,role:p.role,nextAction:r.nextAction,startedAt:start,checkedAt:now,readyAt,diagnosticSignal:r.diagnosticSignal,verifiedReadiness:r.verifiedReadiness,reviewNeeded:r.humanReview};\n}\nfunction metrics(rows){\n const valid=rows.filter(x=>x.status!=='invalid'&&x.status!=='review-data-error');\n const ready=valid.filter(x=>x.status.endsWith('ready candidate'));\n const times=ready.filter(x=>finiteDate(x.readyAt)&&finiteDate(x.startedAt)).map(x=>(Date.parse(x.readyAt)-Date.parse(x.startedAt))/86400000);\n const byPathway={};\n for(const x of valid){const g=byPathway[x.pathway]??={cases:0,readyCandidates:0,reviewQueue:0,verifiedTotal:0};g.cases++;g.readyCandidates+=Number(x.status.endsWith('ready candidate'));g.reviewQueue+=Number(x.reviewNeeded===true);g.verifiedTotal+=Number(x.verifiedReadiness||0);}\n return {cases:rows.length,validCases:valid.length,invalidCases:rows.filter(x=>x.status==='invalid').length,reviewDataErrors:rows.filter(x=>x.status==='review-data-error').length,readyCandidates:ready.length,reviewQueue:rows.filter(x=>x.reviewNeeded===true).length,meanVerifiedReadiness:valid.length?Math.round(valid.reduce((s,x)=>s+Number(x.verifiedReadiness||0),0)/valid.length):null,meanDaysToCurrentReadiness:times.length?Math.round(times.reduce((s,x)=>s+x,0)/times.length*10)/10:null,byPathway,certificationCompletions:'not integrated; use LMS records'};\n}\nfunction renderPlan(r){\n const esc=v=>String(v??'').replace(/[&<>\"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;',\"'\":'&#39;'}[c]));\n if(r.status==='invalid')return '<h1>Intake correction required</h1><p>Please correct your intake before starting.</p>';\n const cards=r.milestones.map(m=>'<section><h2>Day '+m.day+' · '+esc(m.id)+'</h2><p><strong>'+esc(m.mode)+'</strong></p><p>'+esc(m.task)+'</p><p>Evidence: '+esc(m.proof)+'</p><ul>'+m.resources.map(x=>'<li><a href=\"'+esc(x.url)+'\" target=\"_blank\" rel=\"noopener noreferrer\">'+esc(x.title)+'</a></li>').join('')+'</ul></section>').join('');\n return '<!doctype html><html lang=\"en\"><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>Your activation sprint</title><style>body{font:16px system-ui;max-width:760px;margin:36px auto;padding:0 20px;color:#242028}h1{font-size:32px}section{border:1px solid #ddd;border-radius:10px;padding:12px 20px;margin:14px 0}a{color:#a73552}small{color:#666}</style><h1>Your 30-day activation sprint</h1><p>'+esc(r.pathway)+' · '+esc(r.role)+'</p><p><strong>'+r.verifiedReadiness+'% verified readiness</strong> · '+r.diagnosticSignal+'% indicative diagnostic signal</p><p>'+esc(r.nextAction)+'</p>'+cards+'<small>Prototype: recommendations are not certification or partner approval. Existing course links are public; commercial evidence tasks are proposed, not official n8n certifications.</small></html>';\n}\n\nconst now=new Date().toISOString();\nreturn $input.all().map(i=>{const x=i.json;\ntry{return {json:row(x.caseId,JSON.parse(x.profileJson),JSON.parse(x.reviewJson||'{}'),x.startedAt,now,x)}}\ncatch(e){return {json:{caseId:x.caseId,profileJson:x.profileJson,reviewJson:x.reviewJson,resultJson:x.resultJson,status:'review-data-error',pathway:x.pathway,role:x.role,nextAction:'Human review: invalid internal record',startedAt:x.startedAt,checkedAt:now,readyAt:'',diagnosticSignal:0,verifiedReadiness:0,reviewNeeded:true}}}});\n"
-      },
-      "position": [
-        480,
-        640
-      ]
-    },
-    {
-      "id": "175f7c99-85d4-4e98-95c8-a3bd4066e98f",
-      "name": "Update readiness",
-      "type": "n8n-nodes-base.dataTable",
-      "typeVersion": 1.1,
-      "parameters": {
-        "resource": "row",
-        "operation": "upsert",
-        "dataTableId": {
-          "__rl": true,
-          "mode": "name",
-          "value": "PAE applicants v02"
-        },
-        "matchType": "allConditions",
-        "filters": {
-          "conditions": [
-            {
-              "keyName": "caseId",
-              "condition": "eq",
-              "keyValue": "={{ $json.caseId }}"
-            }
-          ]
-        },
-        "columns": {
-          "mappingMode": "autoMapInputData",
-          "value": null
-        },
-        "options": {}
-      },
-      "position": [
-        720,
-        640
-      ]
-    },
-    {
-      "id": "d8358e31-72ed-47fe-8452-646fee610cb4",
-      "name": "Render personalised learning plan",
-      "type": "n8n-nodes-base.code",
-      "typeVersion": 2,
-      "parameters": {
-        "jsCode": "// Partner Activation Engine v0.2 — no credentials or external calls required.\nconst DIMS=['technical','commercial','delivery','security'];\nconst SEGMENTS=['solo consultant','small agency','automation agency','systems integrator','reseller'];\nconst ROLES=['founder / practice lead','builder / developer','sales / presales','delivery / trainer'];\nconst GOALS=['launch first offer','deliver first workflow','scale delivery','activate reseller','explore AI agents'];\nconst CATALOGUE={\n quick:{title:'QS101 · n8n Quickstart',url:'https://learn.n8n.io/courses/course-v1:n8n%2BQS101%2B2026H2/about',kind:'existing Academy'},\n essentials:{title:'N8N101 · Essentials',url:'https://learn.n8n.io/courses/course-v1:n8n%2BN8N101%2B2026H2/about',kind:'existing Academy'},\n integrations:{title:'N8N102 · APIs & Connected Workflows',url:'https://learn.n8n.io/courses/course-v1:n8n%2BN8N102%2B2026H2/about',kind:'existing Academy'},\n practice:{title:'N8N103 · AI, Testing & Best Practices',url:'https://learn.n8n.io/courses/course-v1:n8n%2BN8N103%2B2026H2/about',kind:'existing Academy'},\n agents:{title:'AI201 · Introduction to Agents',url:'https://learn.n8n.io/courses/course-v1:n8n%2BAI201%2B2026/about',kind:'existing Academy'},\n templates:{title:'n8n workflow templates',url:'https://n8n.io/workflows/',kind:'existing library'},\n errors:{title:'Handle errors gracefully',url:'https://docs.n8n.io/build/flow-logic/handle-errors-gracefully.md',kind:'existing docs'},\n audit:{title:'Security audit',url:'https://docs.n8n.io/hosting/securing/security-audit/',kind:'existing docs'},\n partner:{title:'Expert Partner programme',url:'https://n8n.io/expert-partners/',kind:'existing programme'},\n docs:{title:'n8n documentation',url:'https://docs.n8n.io/',kind:'existing docs'}\n};\nconst clean=v=>typeof v==='string'?v.trim().slice(0,500):'';\nconst finiteDate=v=>typeof v==='string'&&Number.isFinite(Date.parse(v));\nfunction normalise(raw){\n const errors=[],warnings=[],name=clean(raw.name),segment=clean(raw.segment).toLowerCase(),prior=clean(raw.prior);\n const role=clean(raw.role)|| (segment==='reseller'?'sales / presales':'founder / practice lead');\n const goal=clean(raw.goal)|| (segment==='reseller'?'activate reseller':'launch first offer');\n const customerText=String(raw.customers??'').trim(),customers=/^\\d+$/.test(customerText)?Number(customerText):NaN;\n if(!name)errors.push('Missing business name');\n if(!SEGMENTS.includes(segment))errors.push('Invalid business type');\n if(!ROLES.includes(role))errors.push('Invalid role');\n if(!GOALS.includes(goal))errors.push('Invalid goal');\n if(!Number.isSafeInteger(customers)||customers<0||customers>100000)errors.push('Invalid n8n customer count');\n if(!['none','other automation','n8n prototype','n8n production'].includes(prior))errors.push('Invalid platform experience');\n if(prior!=='n8n production'&&customers>0)warnings.push('Customer count conflicts with stated platform experience');\n const claims={},evidence={};\n for(const d of DIMS){\n   const c=String(raw[d+'Claim']??'').trim();\n   if(!/^[0-2]$/.test(c))errors.push('Invalid or missing '+d+' claim');\n   claims[d]=/^[0-2]$/.test(c)?Number(c):0;\n   evidence[d]=clean(raw[d+'Evidence']);\n   if(claims[d]===2&&!evidence[d])warnings.push(d+': strong claim without evidence');\n }\n if(prior==='none'&&claims.technical>0)warnings.push('Technical claim conflicts with no automation experience');\n if(prior!=='n8n production'&&claims.technical===2)warnings.push('Production skill claim needs n8n-specific verification');\n return {name,segment,role,goal,customers:Number.isFinite(customers)?customers:null,prior,claims,evidence,errors,warnings};\n}\nfunction verifiedRecord(r){return r&&['pass','fail'].includes(r.result)&&clean(r.ref)&&clean(r.reviewer)?{result:r.result,ref:clean(r.ref),reviewer:clean(r.reviewer)}:null;}\nfunction assess(p,trusted={},start=new Date().toISOString(),now=new Date().toISOString()){\n const review={},points={},blockers=[],gaps=[];\n for(const d of DIMS){\n   review[d]=verifiedRecord(trusted[d]);\n   points[d]=review[d]?.result==='pass'?4:review[d]?.result==='fail'?0:p.evidence[d]?2:p.claims[d]>0?1:0;\n   if(review[d]?.result!=='pass')gaps.push(d);\n }\n const reseller=p.segment==='reseller',enterprise=p.segment==='systems integrator';\n const reconciliation=verifiedRecord(trusted.claimsReconciled)?.result==='pass';\n if(p.errors.length)blockers.push('Intake correction required');\n if(p.warnings.length&&!reconciliation)blockers.push('Resolve conflicting or unsupported claims');\n for(const d of DIMS)if(review[d]?.result!=='pass')blockers.push(d+' evidence not approved');\n const pathway=p.errors.length?'Intake correction':reseller?'Reseller activation':enterprise?'Enterprise delivery':p.prior==='n8n production'?'Fast-track evidence review':p.prior==='other automation'||p.prior==='n8n prototype'?'Platform bridge':'Foundations';\n const ready=blockers.length===0;\n const verifiedReadiness=Math.round((4-gaps.length)/4*100);\n const diagnosticSignal=Math.round(DIMS.reduce((s,d)=>s+points[d],0)/16*100);\n const order=reseller||p.role==='sales / presales'?['commercial','technical','security','delivery']:enterprise?['technical','security','delivery','commercial']:p.role==='delivery / trainer'?['delivery','technical','security','commercial']:['technical','commercial','security','delivery'];\n const techIds=p.prior==='none'?['quick','essentials','templates']:p.prior==='other automation'?['integrations','templates','errors']:p.prior==='n8n prototype'?['practice','errors']:['practice','errors'];\n if(p.goal==='explore AI agents')techIds.push('agents');\n const definitions={\n technical:reseller?{task:'Record a local-language product demo, explain technical boundaries, and identify an implementation partner.',ids:['quick','partner'],proof:'Demo recording + implementation referral'}:{task:'Build or adapt a workflow for your chosen client use case. Include a trigger, API call, validation, tests and error path.',ids:techIds,proof:'Redacted workflow JSON + success and failure run evidence'},\n commercial:{task:p.evidence.commercial?'Adapt your existing offer into one priced n8n-specific package; define buyer, scope, margin and exclusions.':'Create a one-page service offer, discovery checklist, price and delivery assumptions.',ids:['partner'],proof:'Offer, scope and commercial assumptions'},\n security:{task:'Document data flow, least-privilege credentials, redaction, audit findings and escalation.',ids:['audit','errors'],proof:'Security checklist and redacted audit evidence'},\n delivery:{task:'Run acceptance tests; document monitoring, rollback, handover and the support owner.',ids:['practice','errors'],proof:'Acceptance tests + runbook and handover'}\n };\n if(reseller){definitions.commercial={task:'Build a regional opportunity pipeline, offer positioning and a deal referral route.',ids:['partner'],proof:'Regional opportunity map + referral and handoff rules'};definitions.delivery={task:'Rehearse a sales-to-delivery handoff and train a second local seller using the same materials.',ids:['partner','docs'],proof:'Train-the-trainer recording + support ownership map'};}\n if(enterprise){definitions.technical.task+=' Include architecture, environments and integration tests.';definitions.security.task+=' Include identity, access reviews, residency and change control.';definitions.delivery.task+=' Include train-the-trainer and incident ownership.';}\n const milestones=order.map((d,i)=>{\n   const def=definitions[d],day=[7,14,21,30][i],due=new Date(Date.parse(start)+day*86400000).toISOString();\n   const done=review[d]?.result==='pass',failed=review[d]?.result==='fail',submitted=!!p.evidence[d];\n   const state=done?'verified':failed?'rework':submitted?'submitted — review required':'not started';\n   const mode=done?'skip verified':failed?'targeted rework':submitted?'review transferable evidence':'learn and demonstrate';\n   return {id:d,day,due,task:done?'Already verified — no repeat training.':def.task,proof:def.proof,resources:done?[]:def.ids.map(x=>CATALOGUE[x]),state,mode,overdue:!done&&Date.parse(now)>Date.parse(due)};\n });\n const status=p.errors.length?'invalid':ready?(reseller?'reseller-ready candidate':'delivery-ready candidate'):'development';\n const next=milestones.find(m=>m.state!=='verified');\n const nextAction=p.errors.length?'Correct intake before starting':p.warnings.length&&!reconciliation?'Human review: reconcile claims':ready?'Human decision: eligibility, references and partner approval':milestones.some(m=>m.overdue)?'Escalate overdue milestone to enablement owner':milestones.some(m=>m.state.includes('review')||m.state==='rework')?'Reviewer: inspect evidence or rework':'Partner: complete next unverified milestone';\n return {rubric:'0.2',pathway,role:p.role,goal:p.goal,status,score:diagnosticSignal,diagnosticSignal,verifiedReadiness,points,blockers,gaps,milestones,nextAction,nextMilestone:next?.id||'complete',humanReview:ready||p.errors.length>0||(p.warnings.length>0&&!reconciliation)||milestones.some(m=>m.overdue||m.state==='rework'||m.state.includes('review')),courseCompletion:clean(trusted.courseCompletion)||'not recorded',ai:'not used'};\n}\nfunction row(caseId,p,review,start,now,previous={}){\n const r=assess(p,review,start,now),ready=r.status.endsWith('ready candidate');\n const readyAt=ready?(finiteDate(previous.readyAt)?previous.readyAt:now):'';\n return {caseId,profileJson:JSON.stringify(p),reviewJson:JSON.stringify(review),resultJson:JSON.stringify(r),status:r.status,pathway:r.pathway,role:p.role,nextAction:r.nextAction,startedAt:start,checkedAt:now,readyAt,diagnosticSignal:r.diagnosticSignal,verifiedReadiness:r.verifiedReadiness,reviewNeeded:r.humanReview};\n}\nfunction metrics(rows){\n const valid=rows.filter(x=>x.status!=='invalid'&&x.status!=='review-data-error');\n const ready=valid.filter(x=>x.status.endsWith('ready candidate'));\n const times=ready.filter(x=>finiteDate(x.readyAt)&&finiteDate(x.startedAt)).map(x=>(Date.parse(x.readyAt)-Date.parse(x.startedAt))/86400000);\n const byPathway={};\n for(const x of valid){const g=byPathway[x.pathway]??={cases:0,readyCandidates:0,reviewQueue:0,verifiedTotal:0};g.cases++;g.readyCandidates+=Number(x.status.endsWith('ready candidate'));g.reviewQueue+=Number(x.reviewNeeded===true);g.verifiedTotal+=Number(x.verifiedReadiness||0);}\n return {cases:rows.length,validCases:valid.length,invalidCases:rows.filter(x=>x.status==='invalid').length,reviewDataErrors:rows.filter(x=>x.status==='review-data-error').length,readyCandidates:ready.length,reviewQueue:rows.filter(x=>x.reviewNeeded===true).length,meanVerifiedReadiness:valid.length?Math.round(valid.reduce((s,x)=>s+Number(x.verifiedReadiness||0),0)/valid.length):null,meanDaysToCurrentReadiness:times.length?Math.round(times.reduce((s,x)=>s+x,0)/times.length*10)/10:null,byPathway,certificationCompletions:'not integrated; use LMS records'};\n}\nfunction renderPlan(r){\n const esc=v=>String(v??'').replace(/[&<>\"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;',\"'\":'&#39;'}[c]));\n if(r.status==='invalid')return '<h1>Intake correction required</h1><p>Please correct your intake before starting.</p>';\n const cards=r.milestones.map(m=>'<section><h2>Day '+m.day+' · '+esc(m.id)+'</h2><p><strong>'+esc(m.mode)+'</strong></p><p>'+esc(m.task)+'</p><p>Evidence: '+esc(m.proof)+'</p><ul>'+m.resources.map(x=>'<li><a href=\"'+esc(x.url)+'\" target=\"_blank\" rel=\"noopener noreferrer\">'+esc(x.title)+'</a></li>').join('')+'</ul></section>').join('');\n return '<!doctype html><html lang=\"en\"><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>Your activation sprint</title><style>body{font:16px system-ui;max-width:760px;margin:36px auto;padding:0 20px;color:#242028}h1{font-size:32px}section{border:1px solid #ddd;border-radius:10px;padding:12px 20px;margin:14px 0}a{color:#a73552}small{color:#666}</style><h1>Your 30-day activation sprint</h1><p>'+esc(r.pathway)+' · '+esc(r.role)+'</p><p><strong>'+r.verifiedReadiness+'% verified readiness</strong> · '+r.diagnosticSignal+'% indicative diagnostic signal</p><p>'+esc(r.nextAction)+'</p>'+cards+'<small>Prototype: recommendations are not certification or partner approval. Existing course links are public; commercial evidence tasks are proposed, not official n8n certifications.</small></html>';\n}\n\nreturn $input.all().map(i=>({json:{html:renderPlan(JSON.parse(i.json.resultJson))}}));"
-      },
-      "position": [
-        960,
-        280
-      ]
-    },
-    {
-      "id": "81923988-16cf-40e6-ba8f-945dd0412e6e",
-      "name": "Show activation sprint",
+      "name": "Show activation plan",
       "type": "n8n-nodes-base.form",
       "typeVersion": 2.6,
       "parameters": {
@@ -490,188 +244,103 @@
         "responseText": "={{ $json.html }}"
       },
       "position": [
-        1200,
-        280
-      ]
+        520,
+        0
+      ],
+      "id": "a396b9e7-614d-52a0-9d92-2e90fecb19fb"
     },
     {
-      "id": "9c749d35-2bc2-4d75-87d5-54465b719653",
-      "name": "Readiness & activation metrics",
+      "name": "Try synthetic evidence lifecycle",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "parameters": {},
+      "position": [
+        0,
+        300
+      ],
+      "id": "38f7cef3-9c19-57f3-a364-119291036222"
+    },
+    {
+      "name": "Fictional technical submission",
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
       "parameters": {
-        "jsCode": "// Partner Activation Engine v0.2 — no credentials or external calls required.\nconst DIMS=['technical','commercial','delivery','security'];\nconst SEGMENTS=['solo consultant','small agency','automation agency','systems integrator','reseller'];\nconst ROLES=['founder / practice lead','builder / developer','sales / presales','delivery / trainer'];\nconst GOALS=['launch first offer','deliver first workflow','scale delivery','activate reseller','explore AI agents'];\nconst CATALOGUE={\n quick:{title:'QS101 · n8n Quickstart',url:'https://learn.n8n.io/courses/course-v1:n8n%2BQS101%2B2026H2/about',kind:'existing Academy'},\n essentials:{title:'N8N101 · Essentials',url:'https://learn.n8n.io/courses/course-v1:n8n%2BN8N101%2B2026H2/about',kind:'existing Academy'},\n integrations:{title:'N8N102 · APIs & Connected Workflows',url:'https://learn.n8n.io/courses/course-v1:n8n%2BN8N102%2B2026H2/about',kind:'existing Academy'},\n practice:{title:'N8N103 · AI, Testing & Best Practices',url:'https://learn.n8n.io/courses/course-v1:n8n%2BN8N103%2B2026H2/about',kind:'existing Academy'},\n agents:{title:'AI201 · Introduction to Agents',url:'https://learn.n8n.io/courses/course-v1:n8n%2BAI201%2B2026/about',kind:'existing Academy'},\n templates:{title:'n8n workflow templates',url:'https://n8n.io/workflows/',kind:'existing library'},\n errors:{title:'Handle errors gracefully',url:'https://docs.n8n.io/build/flow-logic/handle-errors-gracefully.md',kind:'existing docs'},\n audit:{title:'Security audit',url:'https://docs.n8n.io/hosting/securing/security-audit/',kind:'existing docs'},\n partner:{title:'Expert Partner programme',url:'https://n8n.io/expert-partners/',kind:'existing programme'},\n docs:{title:'n8n documentation',url:'https://docs.n8n.io/',kind:'existing docs'}\n};\nconst clean=v=>typeof v==='string'?v.trim().slice(0,500):'';\nconst finiteDate=v=>typeof v==='string'&&Number.isFinite(Date.parse(v));\nfunction normalise(raw){\n const errors=[],warnings=[],name=clean(raw.name),segment=clean(raw.segment).toLowerCase(),prior=clean(raw.prior);\n const role=clean(raw.role)|| (segment==='reseller'?'sales / presales':'founder / practice lead');\n const goal=clean(raw.goal)|| (segment==='reseller'?'activate reseller':'launch first offer');\n const customerText=String(raw.customers??'').trim(),customers=/^\\d+$/.test(customerText)?Number(customerText):NaN;\n if(!name)errors.push('Missing business name');\n if(!SEGMENTS.includes(segment))errors.push('Invalid business type');\n if(!ROLES.includes(role))errors.push('Invalid role');\n if(!GOALS.includes(goal))errors.push('Invalid goal');\n if(!Number.isSafeInteger(customers)||customers<0||customers>100000)errors.push('Invalid n8n customer count');\n if(!['none','other automation','n8n prototype','n8n production'].includes(prior))errors.push('Invalid platform experience');\n if(prior!=='n8n production'&&customers>0)warnings.push('Customer count conflicts with stated platform experience');\n const claims={},evidence={};\n for(const d of DIMS){\n   const c=String(raw[d+'Claim']??'').trim();\n   if(!/^[0-2]$/.test(c))errors.push('Invalid or missing '+d+' claim');\n   claims[d]=/^[0-2]$/.test(c)?Number(c):0;\n   evidence[d]=clean(raw[d+'Evidence']);\n   if(claims[d]===2&&!evidence[d])warnings.push(d+': strong claim without evidence');\n }\n if(prior==='none'&&claims.technical>0)warnings.push('Technical claim conflicts with no automation experience');\n if(prior!=='n8n production'&&claims.technical===2)warnings.push('Production skill claim needs n8n-specific verification');\n return {name,segment,role,goal,customers:Number.isFinite(customers)?customers:null,prior,claims,evidence,errors,warnings};\n}\nfunction verifiedRecord(r){return r&&['pass','fail'].includes(r.result)&&clean(r.ref)&&clean(r.reviewer)?{result:r.result,ref:clean(r.ref),reviewer:clean(r.reviewer)}:null;}\nfunction assess(p,trusted={},start=new Date().toISOString(),now=new Date().toISOString()){\n const review={},points={},blockers=[],gaps=[];\n for(const d of DIMS){\n   review[d]=verifiedRecord(trusted[d]);\n   points[d]=review[d]?.result==='pass'?4:review[d]?.result==='fail'?0:p.evidence[d]?2:p.claims[d]>0?1:0;\n   if(review[d]?.result!=='pass')gaps.push(d);\n }\n const reseller=p.segment==='reseller',enterprise=p.segment==='systems integrator';\n const reconciliation=verifiedRecord(trusted.claimsReconciled)?.result==='pass';\n if(p.errors.length)blockers.push('Intake correction required');\n if(p.warnings.length&&!reconciliation)blockers.push('Resolve conflicting or unsupported claims');\n for(const d of DIMS)if(review[d]?.result!=='pass')blockers.push(d+' evidence not approved');\n const pathway=p.errors.length?'Intake correction':reseller?'Reseller activation':enterprise?'Enterprise delivery':p.prior==='n8n production'?'Fast-track evidence review':p.prior==='other automation'||p.prior==='n8n prototype'?'Platform bridge':'Foundations';\n const ready=blockers.length===0;\n const verifiedReadiness=Math.round((4-gaps.length)/4*100);\n const diagnosticSignal=Math.round(DIMS.reduce((s,d)=>s+points[d],0)/16*100);\n const order=reseller||p.role==='sales / presales'?['commercial','technical','security','delivery']:enterprise?['technical','security','delivery','commercial']:p.role==='delivery / trainer'?['delivery','technical','security','commercial']:['technical','commercial','security','delivery'];\n const techIds=p.prior==='none'?['quick','essentials','templates']:p.prior==='other automation'?['integrations','templates','errors']:p.prior==='n8n prototype'?['practice','errors']:['practice','errors'];\n if(p.goal==='explore AI agents')techIds.push('agents');\n const definitions={\n technical:reseller?{task:'Record a local-language product demo, explain technical boundaries, and identify an implementation partner.',ids:['quick','partner'],proof:'Demo recording + implementation referral'}:{task:'Build or adapt a workflow for your chosen client use case. Include a trigger, API call, validation, tests and error path.',ids:techIds,proof:'Redacted workflow JSON + success and failure run evidence'},\n commercial:{task:p.evidence.commercial?'Adapt your existing offer into one priced n8n-specific package; define buyer, scope, margin and exclusions.':'Create a one-page service offer, discovery checklist, price and delivery assumptions.',ids:['partner'],proof:'Offer, scope and commercial assumptions'},\n security:{task:'Document data flow, least-privilege credentials, redaction, audit findings and escalation.',ids:['audit','errors'],proof:'Security checklist and redacted audit evidence'},\n delivery:{task:'Run acceptance tests; document monitoring, rollback, handover and the support owner.',ids:['practice','errors'],proof:'Acceptance tests + runbook and handover'}\n };\n if(reseller){definitions.commercial={task:'Build a regional opportunity pipeline, offer positioning and a deal referral route.',ids:['partner'],proof:'Regional opportunity map + referral and handoff rules'};definitions.delivery={task:'Rehearse a sales-to-delivery handoff and train a second local seller using the same materials.',ids:['partner','docs'],proof:'Train-the-trainer recording + support ownership map'};}\n if(enterprise){definitions.technical.task+=' Include architecture, environments and integration tests.';definitions.security.task+=' Include identity, access reviews, residency and change control.';definitions.delivery.task+=' Include train-the-trainer and incident ownership.';}\n const milestones=order.map((d,i)=>{\n   const def=definitions[d],day=[7,14,21,30][i],due=new Date(Date.parse(start)+day*86400000).toISOString();\n   const done=review[d]?.result==='pass',failed=review[d]?.result==='fail',submitted=!!p.evidence[d];\n   const state=done?'verified':failed?'rework':submitted?'submitted — review required':'not started';\n   const mode=done?'skip verified':failed?'targeted rework':submitted?'review transferable evidence':'learn and demonstrate';\n   return {id:d,day,due,task:done?'Already verified — no repeat training.':def.task,proof:def.proof,resources:done?[]:def.ids.map(x=>CATALOGUE[x]),state,mode,overdue:!done&&Date.parse(now)>Date.parse(due)};\n });\n const status=p.errors.length?'invalid':ready?(reseller?'reseller-ready candidate':'delivery-ready candidate'):'development';\n const next=milestones.find(m=>m.state!=='verified');\n const nextAction=p.errors.length?'Correct intake before starting':p.warnings.length&&!reconciliation?'Human review: reconcile claims':ready?'Human decision: eligibility, references and partner approval':milestones.some(m=>m.overdue)?'Escalate overdue milestone to enablement owner':milestones.some(m=>m.state.includes('review')||m.state==='rework')?'Reviewer: inspect evidence or rework':'Partner: complete next unverified milestone';\n return {rubric:'0.2',pathway,role:p.role,goal:p.goal,status,score:diagnosticSignal,diagnosticSignal,verifiedReadiness,points,blockers,gaps,milestones,nextAction,nextMilestone:next?.id||'complete',humanReview:ready||p.errors.length>0||(p.warnings.length>0&&!reconciliation)||milestones.some(m=>m.overdue||m.state==='rework'||m.state.includes('review')),courseCompletion:clean(trusted.courseCompletion)||'not recorded',ai:'not used'};\n}\nfunction row(caseId,p,review,start,now,previous={}){\n const r=assess(p,review,start,now),ready=r.status.endsWith('ready candidate');\n const readyAt=ready?(finiteDate(previous.readyAt)?previous.readyAt:now):'';\n return {caseId,profileJson:JSON.stringify(p),reviewJson:JSON.stringify(review),resultJson:JSON.stringify(r),status:r.status,pathway:r.pathway,role:p.role,nextAction:r.nextAction,startedAt:start,checkedAt:now,readyAt,diagnosticSignal:r.diagnosticSignal,verifiedReadiness:r.verifiedReadiness,reviewNeeded:r.humanReview};\n}\nfunction metrics(rows){\n const valid=rows.filter(x=>x.status!=='invalid'&&x.status!=='review-data-error');\n const ready=valid.filter(x=>x.status.endsWith('ready candidate'));\n const times=ready.filter(x=>finiteDate(x.readyAt)&&finiteDate(x.startedAt)).map(x=>(Date.parse(x.readyAt)-Date.parse(x.startedAt))/86400000);\n const byPathway={};\n for(const x of valid){const g=byPathway[x.pathway]??={cases:0,readyCandidates:0,reviewQueue:0,verifiedTotal:0};g.cases++;g.readyCandidates+=Number(x.status.endsWith('ready candidate'));g.reviewQueue+=Number(x.reviewNeeded===true);g.verifiedTotal+=Number(x.verifiedReadiness||0);}\n return {cases:rows.length,validCases:valid.length,invalidCases:rows.filter(x=>x.status==='invalid').length,reviewDataErrors:rows.filter(x=>x.status==='review-data-error').length,readyCandidates:ready.length,reviewQueue:rows.filter(x=>x.reviewNeeded===true).length,meanVerifiedReadiness:valid.length?Math.round(valid.reduce((s,x)=>s+Number(x.verifiedReadiness||0),0)/valid.length):null,meanDaysToCurrentReadiness:times.length?Math.round(times.reduce((s,x)=>s+x,0)/times.length*10)/10:null,byPathway,certificationCompletions:'not integrated; use LMS records'};\n}\nfunction renderPlan(r){\n const esc=v=>String(v??'').replace(/[&<>\"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;',\"'\":'&#39;'}[c]));\n if(r.status==='invalid')return '<h1>Intake correction required</h1><p>Please correct your intake before starting.</p>';\n const cards=r.milestones.map(m=>'<section><h2>Day '+m.day+' · '+esc(m.id)+'</h2><p><strong>'+esc(m.mode)+'</strong></p><p>'+esc(m.task)+'</p><p>Evidence: '+esc(m.proof)+'</p><ul>'+m.resources.map(x=>'<li><a href=\"'+esc(x.url)+'\" target=\"_blank\" rel=\"noopener noreferrer\">'+esc(x.title)+'</a></li>').join('')+'</ul></section>').join('');\n return '<!doctype html><html lang=\"en\"><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>Your activation sprint</title><style>body{font:16px system-ui;max-width:760px;margin:36px auto;padding:0 20px;color:#242028}h1{font-size:32px}section{border:1px solid #ddd;border-radius:10px;padding:12px 20px;margin:14px 0}a{color:#a73552}small{color:#666}</style><h1>Your 30-day activation sprint</h1><p>'+esc(r.pathway)+' · '+esc(r.role)+'</p><p><strong>'+r.verifiedReadiness+'% verified readiness</strong> · '+r.diagnosticSignal+'% indicative diagnostic signal</p><p>'+esc(r.nextAction)+'</p>'+cards+'<small>Prototype: recommendations are not certification or partner approval. Existing course links are public; commercial evidence tasks are proposed, not official n8n certifications.</small></html>';\n}\n\nreturn [{json:metrics($input.all().map(i=>i.json))}];"
+        "jsCode": "return [{json:{kind:'evidence-test',profile:{name:'Example automation consultant',segment:'solo consultant',role:'builder / developer',goal:'deliver first workflow',prior:'other automation',customers:0},dimension:'technical',evidenceKind:'workflow',value:JSON.stringify({nodes:[{name:'Start',type:'n8n-nodes-base.manualTrigger'},{name:'API',type:'n8n-nodes-base.httpRequest',retryOnFail:true}],connections:{Start:{main:[[{node:'API',type:'main',index:0}]]}}})}}];"
       },
       "position": [
-        960,
-        640
-      ]
+        260,
+        300
+      ],
+      "id": "e470501b-33d3-5866-8395-47d6de9c9fe4"
     },
     {
-      "id": "73d11354-99a9-415b-9e5e-efc1d17bdf2e",
-      "name": "01 · Setup (once)",
-      "type": "n8n-nodes-base.stickyNote",
-      "typeVersion": 1,
+      "name": "Pre-check and route synthetic evidence",
+      "type": "n8n-nodes-base.executeWorkflow",
+      "typeVersion": 1.3,
       "parameters": {
-        "content": "## 01 · Setup (once)\nCreates a private case store. No credentials or external data needed.",
-        "width": 580,
-        "height": 250,
-        "color": 7
+        "source": "database",
+        "workflowId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "PAE03ScoringCore"
+        },
+        "mode": "once",
+        "options": {
+          "waitForSubWorkflow": true
+        }
       },
       "position": [
-        -80,
-        -100
-      ]
-    },
-    {
-      "id": "6572a3c7-efae-41b1-9f08-244733f68c55",
-      "name": "02 · Self-service activation",
-      "type": "n8n-nodes-base.stickyNote",
-      "typeVersion": 1,
-      "parameters": {
-        "content": "## 02 · Self-service activation\nRole + evidence → gap-based sprint → existing Academy &amp; docs → partner-facing plan. No automatic certification.",
-        "width": 1450,
-        "height": 250,
-        "color": 4
-      },
-      "position": [
-        -80,
-        160
-      ]
-    },
-    {
-      "id": "cdf3ae37-f78a-4e07-9b7b-df66bf76a82b",
-      "name": "03 · Enablement operations",
-      "type": "n8n-nodes-base.stickyNote",
-      "typeVersion": 1,
-      "parameters": {
-        "content": "## 03 · Enablement operations\nReview evidence in the protected case table. Daily reassessment and aggregate metrics. Track learning without equating course completion with partner approval.",
-        "width": 1230,
-        "height": 250,
-        "color": 5
-      },
-      "position": [
-        -80,
-        510
-      ]
+        520,
+        300
+      ],
+      "id": "be7ac3fb-5372-5ac0-9950-06009c6ac067"
     }
   ],
   "connections": {
-    "Initialise once": {
-      "main": [
-        [
-          {
-            "node": "Create private case table",
-            "type": "main",
-            "index": 0
-          }
-        ]
-      ]
-    },
     "Partner diagnostic": {
       "main": [
         [
           {
-            "node": "Validate intake",
+            "node": "Generate role-specific activation plan",
             "type": "main",
             "index": 0
           }
         ]
       ]
     },
-    "Validate intake": {
+    "Generate role-specific activation plan": {
       "main": [
         [
           {
-            "node": "Map skills to 30-day sprint",
+            "node": "Show activation plan",
             "type": "main",
             "index": 0
           }
         ]
       ]
     },
-    "Map skills to 30-day sprint": {
+    "Try synthetic evidence lifecycle": {
       "main": [
         [
           {
-            "node": "Persist case & review queue",
+            "node": "Fictional technical submission",
             "type": "main",
             "index": 0
           }
         ]
       ]
     },
-    "Daily progress check": {
+    "Fictional technical submission": {
       "main": [
         [
           {
-            "node": "Read case records",
-            "type": "main",
-            "index": 0
-          }
-        ]
-      ]
-    },
-    "Read case records": {
-      "main": [
-        [
-          {
-            "node": "Reassess evidence & blockers",
-            "type": "main",
-            "index": 0
-          }
-        ]
-      ]
-    },
-    "Reassess evidence & blockers": {
-      "main": [
-        [
-          {
-            "node": "Update readiness",
-            "type": "main",
-            "index": 0
-          }
-        ]
-      ]
-    },
-    "Persist case & review queue": {
-      "main": [
-        [
-          {
-            "node": "Render personalised learning plan",
-            "type": "main",
-            "index": 0
-          }
-        ]
-      ]
-    },
-    "Render personalised learning plan": {
-      "main": [
-        [
-          {
-            "node": "Show activation sprint",
-            "type": "main",
-            "index": 0
-          }
-        ]
-      ]
-    },
-    "Update readiness": {
-      "main": [
-        [
-          {
-            "node": "Readiness & activation metrics",
+            "node": "Pre-check and route synthetic evidence",
             "type": "main",
             "index": 0
           }
         ]
       ]
     }
-  },
-  "active": false,
-  "settings": {
-    "executionOrder": "v1",
-    "timezone": "Europe/Budapest"
   },
   "pinData": {}
 }

@@ -1,102 +1,117 @@
-// Partner Activation Engine v0.2 — no credentials or external calls required.
+// Canonical v0.3 deterministic decision engine. Data in, data out; no external calls.
 const DIMS=['technical','commercial','delivery','security'];
-const SEGMENTS=['solo consultant','small agency','automation agency','systems integrator','reseller'];
+const SEGMENTS=['solo consultant','small agency','automation agency','systems integrator','reseller','technology partner'];
 const ROLES=['founder / practice lead','builder / developer','sales / presales','delivery / trainer'];
 const GOALS=['launch first offer','deliver first workflow','scale delivery','activate reseller','explore AI agents'];
+const PRIOR=['none','other automation','n8n prototype','n8n production'];
 const CATALOGUE={
- quick:{title:'QS101 · n8n Quickstart',url:'https://learn.n8n.io/courses/course-v1:n8n%2BQS101%2B2026H2/about',kind:'existing Academy'},
- essentials:{title:'N8N101 · Essentials',url:'https://learn.n8n.io/courses/course-v1:n8n%2BN8N101%2B2026H2/about',kind:'existing Academy'},
- integrations:{title:'N8N102 · APIs & Connected Workflows',url:'https://learn.n8n.io/courses/course-v1:n8n%2BN8N102%2B2026H2/about',kind:'existing Academy'},
- practice:{title:'N8N103 · AI, Testing & Best Practices',url:'https://learn.n8n.io/courses/course-v1:n8n%2BN8N103%2B2026H2/about',kind:'existing Academy'},
- agents:{title:'AI201 · Introduction to Agents',url:'https://learn.n8n.io/courses/course-v1:n8n%2BAI201%2B2026/about',kind:'existing Academy'},
- templates:{title:'n8n workflow templates',url:'https://n8n.io/workflows/',kind:'existing library'},
- errors:{title:'Handle errors gracefully',url:'https://docs.n8n.io/build/flow-logic/handle-errors-gracefully.md',kind:'existing docs'},
- audit:{title:'Security audit',url:'https://docs.n8n.io/hosting/securing/security-audit/',kind:'existing docs'},
- partner:{title:'Expert Partner programme',url:'https://n8n.io/expert-partners/',kind:'existing programme'},
- docs:{title:'n8n documentation',url:'https://docs.n8n.io/',kind:'existing docs'}
+ academy:{title:'n8n Academy · find current courses',url:'https://learn.n8n.io/',kind:'Existing learning'},
+ docs:{title:'n8n documentation',url:'https://docs.n8n.io/',kind:'Existing learning'},
+ templates:{title:'n8n workflow templates',url:'https://n8n.io/workflows/',kind:'Existing learning'},
+ commercial:{title:'Draft commercial practice kit',url:'playbooks.html',kind:'Candidate-created example'},
 };
 const clean=v=>typeof v==='string'?v.trim().slice(0,500):'';
-const finiteDate=v=>typeof v==='string'&&Number.isFinite(Date.parse(v));
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function normalise(raw){
- const errors=[],warnings=[],name=clean(raw.name),segment=clean(raw.segment).toLowerCase(),prior=clean(raw.prior);
- const role=clean(raw.role)|| (segment==='reseller'?'sales / presales':'founder / practice lead');
- const goal=clean(raw.goal)|| (segment==='reseller'?'activate reseller':'launch first offer');
- const customerText=String(raw.customers??'').trim(),customers=/^\d+$/.test(customerText)?Number(customerText):NaN;
- if(!name)errors.push('Missing business name');
- if(!SEGMENTS.includes(segment))errors.push('Invalid business type');
- if(!ROLES.includes(role))errors.push('Invalid role');
- if(!GOALS.includes(goal))errors.push('Invalid goal');
- if(!Number.isSafeInteger(customers)||customers<0||customers>100000)errors.push('Invalid n8n customer count');
- if(!['none','other automation','n8n prototype','n8n production'].includes(prior))errors.push('Invalid platform experience');
- if(prior!=='n8n production'&&customers>0)warnings.push('Customer count conflicts with stated platform experience');
- const claims={},evidence={};
- for(const d of DIMS){
-   const c=String(raw[d+'Claim']??'').trim();
-   if(!/^[0-2]$/.test(c))errors.push('Invalid or missing '+d+' claim');
-   claims[d]=/^[0-2]$/.test(c)?Number(c):0;
-   evidence[d]=clean(raw[d+'Evidence']);
-   if(claims[d]===2&&!evidence[d])warnings.push(d+': strong claim without evidence');
- }
- if(prior==='none'&&claims.technical>0)warnings.push('Technical claim conflicts with no automation experience');
- if(prior!=='n8n production'&&claims.technical===2)warnings.push('Production skill claim needs n8n-specific verification');
- return {name,segment,role,goal,customers:Number.isFinite(customers)?customers:null,prior,claims,evidence,errors,warnings};
+ const errors=[],warnings=[],name=clean(raw.name),segment=clean(raw.segment),role=clean(raw.role)||ROLES[0],goal=clean(raw.goal)||GOALS[0],prior=clean(raw.prior);
+ const ct=String(raw.customers??'').trim(),customers=/^\d+$/.test(ct)?Number(ct):NaN;
+ if(!name)errors.push('Enter a fictional business name.');
+ if(!SEGMENTS.includes(segment))errors.push('Choose a valid partner type.');
+ if(!ROLES.includes(role))errors.push('Choose a valid role.');
+ if(!GOALS.includes(goal))errors.push('Choose a valid goal.');
+ if(!PRIOR.includes(prior))errors.push('Choose platform experience.');
+ if(!Number.isSafeInteger(customers)||customers<0||customers>100000)errors.push('Enter a valid whole number of paying n8n customers.');
+ if(prior!=='n8n production'&&customers>0)warnings.push('Clarify paying n8n customers versus stated platform experience.');
+ const behaviours={};for(const d of DIMS){const v=raw[d+'Outcome']; behaviours[d]=v==='yes'||v==='no' ? v:'unknown';}
+ return {name,segment,role,goal,prior,customers:Number.isSafeInteger(customers)?customers:null,behaviours,errors,warnings};
 }
 function verifiedRecord(r){return r&&['pass','fail'].includes(r.result)&&clean(r.ref)&&clean(r.reviewer)?{result:r.result,ref:clean(r.ref),reviewer:clean(r.reviewer)}:null;}
-function assess(p,trusted={},start=new Date().toISOString(),now=new Date().toISOString()){
- const review={},points={},blockers=[],gaps=[];
- for(const d of DIMS){
-   review[d]=verifiedRecord(trusted[d]);
-   points[d]=review[d]?.result==='pass'?4:review[d]?.result==='fail'?0:p.evidence[d]?2:p.claims[d]>0?1:0;
-   if(review[d]?.result!=='pass')gaps.push(d);
- }
- const reseller=p.segment==='reseller',enterprise=p.segment==='systems integrator';
- const reconciliation=verifiedRecord(trusted.claimsReconciled)?.result==='pass';
- if(p.errors.length)blockers.push('Intake correction required');
- if(p.warnings.length&&!reconciliation)blockers.push('Resolve conflicting or unsupported claims');
- for(const d of DIMS)if(review[d]?.result!=='pass')blockers.push(d+' evidence not approved');
- const pathway=p.errors.length?'Intake correction':reseller?'Reseller activation':enterprise?'Enterprise delivery':p.prior==='n8n production'?'Fast-track evidence review':p.prior==='other automation'||p.prior==='n8n prototype'?'Platform bridge':'Foundations';
- const ready=blockers.length===0;
- const verifiedReadiness=Math.round((4-gaps.length)/4*100);
- const diagnosticSignal=Math.round(DIMS.reduce((s,d)=>s+points[d],0)/16*100);
- const order=reseller||p.role==='sales / presales'?['commercial','technical','security','delivery']:enterprise?['technical','security','delivery','commercial']:p.role==='delivery / trainer'?['delivery','technical','security','commercial']:['technical','commercial','security','delivery'];
- const techIds=p.prior==='none'?['quick','essentials','templates']:p.prior==='other automation'?['integrations','templates','errors']:p.prior==='n8n prototype'?['practice','errors']:['practice','errors'];
- if(p.goal==='explore AI agents')techIds.push('agents');
- const definitions={
- technical:reseller?{task:'Record a local-language product demo, explain technical boundaries, and identify an implementation partner.',ids:['quick','partner'],proof:'Demo recording + implementation referral'}:{task:'Build or adapt a workflow for your chosen client use case. Include a trigger, API call, validation, tests and error path.',ids:techIds,proof:'Redacted workflow JSON + success and failure run evidence'},
- commercial:{task:p.evidence.commercial?'Adapt your existing offer into one priced n8n-specific package; define buyer, scope, margin and exclusions.':'Create a one-page service offer, discovery checklist, price and delivery assumptions.',ids:['partner'],proof:'Offer, scope and commercial assumptions'},
- security:{task:'Document data flow, least-privilege credentials, redaction, audit findings and escalation.',ids:['audit','errors'],proof:'Security checklist and redacted audit evidence'},
- delivery:{task:'Run acceptance tests; document monitoring, rollback, handover and the support owner.',ids:['practice','errors'],proof:'Acceptance tests + runbook and handover'}
+// Static checks are deliberately limited: they never execute arbitrary uploads or certify security.
+function lintWorkflow(input){
+ let w;const issues=[];if(typeof input!=='string'||input.length>150000)return {pass:false,issues:['Provide a workflow JSON under 150 KB.']};
+ try{w=JSON.parse(input)}catch{return {pass:false,issues:['Invalid JSON.']}}
+ if(!w||!Array.isArray(w.nodes)||!w.nodes.length||w.nodes.length>100||!w.connections||typeof w.connections!=='object'||Array.isArray(w.connections))return {pass:false,issues:['Expected an n8n workflow with 1–100 nodes and a connections object.']};
+ if(w.nodes.some(n=>!n||typeof n.type!=='string'||typeof n.name!=='string'))return {pass:false,issues:['Malformed node metadata.']};
+ const names=new Set(w.nodes.map(n=>n.name));if(names.size!==w.nodes.length)issues.push('Use unique node names.');
+ if(!w.nodes.some(n=>/trigger|webhook|formTrigger/i.test(n.type)))issues.push('Include a trigger.');
+ if(!w.nodes.some(n=>/httpRequest|webhook|googleSheets|hubspot|slack|postgres/i.test(n.type)&&!/trigger/i.test(n.type)))issues.push('Include an integration or API node.');
+ if(!w.settings?.errorWorkflow&&!w.nodes.some(n=>n.onError==='continueErrorOutput'||n.type.endsWith('.errorTrigger')||n.retryOnFail===true))issues.push('Show an error path or explicit retry strategy.');
+ for(const [from,branches] of Object.entries(w.connections)){if(!names.has(from)||!branches||typeof branches!=='object'){issues.push('Invalid source connection.');continue;}for(const ports of Object.values(branches)){if(!Array.isArray(ports)){issues.push('Malformed connections.');continue;}for(const port of ports){if(!Array.isArray(port)){issues.push('Malformed connection port.');continue;}for(const c of port)if(!c||!names.has(c.node))issues.push('Connection points to a missing node.');}}}
+ if(/(?:sk-[A-Za-z0-9_-]{12,}|AKIA[A-Z0-9]{16}|Bearer\s+[A-Za-z0-9._-]{12,}|"(?:apiKey|accessToken|password|clientSecret|authorization)"\s*:\s*"(?!\s*\{\{|=\{\{|<|REDACTED)[^"]{4,}")/i.test(input))issues.push('Potential plaintext secret: redact before submission.');
+ return {pass:issues.length===0,issues:[...new Set(issues)],note:'Static structure and common secret patterns only; not a runtime or security audit.'};
+}
+function validateEvidence(d,kind,value){
+ const v=typeof value==='string'?value.trim():'';
+ if(!DIMS.includes(d))return {pass:false,issues:['Unknown milestone.']};
+ if(kind==='workflow'&&d==='technical')return lintWorkflow(v);
+ if(kind==='reference'&&/^https:\/\/[^\s]+$/i.test(v)&&v.length<=500&&!/https:\/\/(?:[^/]*@|localhost(?:[:/]|$))/i.test(v))return {pass:true,issues:[],note:'Reference format only; not fetched or verified.'};
+ return {pass:false,issues:['Provide a valid HTTPS reference or a redacted technical workflow JSON; placeholder text is not evidence.']};
+}
+function assess(p,trusted={},evidence={},start='2026-12-22T00:00:00Z',now=start){
+ const reseller=p.segment==='reseller',enterprise=p.segment==='systems integrator',tech=p.segment==='technology partner',founder=p.role===ROLES[0],builder=p.role===ROLES[1],sales=p.role===ROLES[2],trainer=p.role===ROLES[3],solo=p.segment==='solo consultant';
+ const path=p.errors.length?'Intake correction':tech?'Technology integration':reseller?'Reseller activation':enterprise?'Enterprise delivery':p.prior==='n8n production'?'Fast-track evidence review':p.prior==='none'?'Foundations':'Platform bridge';
+ const order=founder||sales||reseller?['commercial','technical','delivery','security']:trainer?['delivery','technical','security','commercial']:['technical','delivery','security','commercial'];
+ const owned=solo?DIMS:founder?['commercial','delivery']:sales?['commercial','technical']:trainer?['delivery','security']:['technical','security','delivery'];
+ const defs={
+ technical:{task:p.prior==='none'?'Complete QS101 / N8N101 and adapt a simple workflow template.':p.prior==='other automation'?'Translate a familiar automation into n8n; practise API and error handling (N8N102).':p.customers>0?'Prepare a redacted production workflow and success/failure run evidence.':'Complete an n8n workflow with an integration and an error path (N8N103).',ids:['academy','templates'],proof:'Redacted workflow JSON + run evidence'},
+ commercial:{task:'Define buyer, discovery questions, scope, price and delivery assumptions.',ids:['commercial'],proof:'One-page offer and scoped proposal'},
+ delivery:{task:'Define acceptance tests, monitoring, handover and the support owner.',ids:['docs'],proof:'Acceptance test and handover plan'},
+ security:{task:'Map data flow, credential boundaries, redaction and escalation.',ids:['docs'],proof:'Security checklist and redacted evidence'}
  };
- if(reseller){definitions.commercial={task:'Build a regional opportunity pipeline, offer positioning and a deal referral route.',ids:['partner'],proof:'Regional opportunity map + referral and handoff rules'};definitions.delivery={task:'Rehearse a sales-to-delivery handoff and train a second local seller using the same materials.',ids:['partner','docs'],proof:'Train-the-trainer recording + support ownership map'};}
- if(enterprise){definitions.technical.task+=' Include architecture, environments and integration tests.';definitions.security.task+=' Include identity, access reviews, residency and change control.';definitions.delivery.task+=' Include train-the-trainer and incident ownership.';}
- const milestones=order.map((d,i)=>{
-   const def=definitions[d],day=[7,14,21,30][i],due=new Date(Date.parse(start)+day*86400000).toISOString();
-   const done=review[d]?.result==='pass',failed=review[d]?.result==='fail',submitted=!!p.evidence[d];
-   const state=done?'verified':failed?'rework':submitted?'submitted — review required':'not started';
-   const mode=done?'skip verified':failed?'targeted rework':submitted?'review transferable evidence':'learn and demonstrate';
-   return {id:d,day,due,task:done?'Already verified — no repeat training.':def.task,proof:def.proof,resources:done?[]:def.ids.map(x=>CATALOGUE[x]),state,mode,overdue:!done&&Date.parse(now)>Date.parse(due)};
- });
- const status=p.errors.length?'invalid':ready?(reseller?'reseller-ready candidate':'delivery-ready candidate'):'development';
- const next=milestones.find(m=>m.state!=='verified');
- const nextAction=p.errors.length?'Correct intake before starting':p.warnings.length&&!reconciliation?'Human review: reconcile claims':ready?'Human decision: eligibility, references and partner approval':milestones.some(m=>m.overdue)?'Escalate overdue milestone to enablement owner':milestones.some(m=>m.state.includes('review')||m.state==='rework')?'Reviewer: inspect evidence or rework':'Partner: complete next unverified milestone';
- return {rubric:'0.2',pathway,role:p.role,goal:p.goal,status,score:diagnosticSignal,diagnosticSignal,verifiedReadiness,points,blockers,gaps,milestones,nextAction,nextMilestone:next?.id||'complete',humanReview:ready||p.errors.length>0||(p.warnings.length>0&&!reconciliation)||milestones.some(m=>m.overdue||m.state==='rework'||m.state.includes('review')),courseCompletion:clean(trusted.courseCompletion)||'not recorded',ai:'not used'};
+ if(p.goal===GOALS[1])defs.delivery.task='Deliver a first scoped workflow; agree acceptance tests and handover.';
+ if(p.goal===GOALS[2])defs.delivery.task='Standardise repeatable delivery, monitoring and incident ownership across projects.';
+ 
+ if(p.goal===GOALS[3])defs.commercial.task='Map regional buyers, referral criteria and handoff ownership.';
+ if(reseller){defs.technical={task:'Record a local-language product demo and explain implementation boundaries.',ids:['academy'],proof:'Demo recording and implementation referral'};defs.commercial.task='Build a regional opportunity map and referral route.';defs.delivery.task='Train a second local seller using the same materials; rehearse a handoff.';defs.security.task='Identify customer-data boundaries and route technical security questions to delivery partners.';}
+ if(enterprise){defs.delivery.task+=' Define train-the-trainer ownership and operational acceptance.';defs.security.task+=' Include identity, access reviews, residency and change control.';}
+ if(tech){defs.technical.task='Build a joint integration example and document node/API behaviour and limitations.';defs.commercial.task='Define joint solution positioning, customer fit and co-marketing ownership.';defs.delivery.task='Publish a reference workflow and maintain a support escalation route.';defs.security.task='Document integration auth scopes and data boundaries.';}
+ if(!solo&&(founder||sales)&&!reseller)defs.technical.task='Agree the use case and invite a technical teammate to demonstrate implementation; you own discovery and scope.';
+ if(sales&&!reseller)defs.technical.task='Demonstrate the use case and explain technical boundaries; escalate implementation to a builder.';
+ if(p.goal===GOALS[4])defs.technical.task+=' Once foundations are complete, explore AI201 and test an agent with a human fallback.';
+ for(const d of DIMS)if(p.behaviours[d]==='yes')defs[d].task+=' Reuse your existing work rather than starting from scratch; submit evidence when ready.';
+ const used=new Set(),reconciled=verifiedRecord(trusted.claimsReconciled)?.result==='pass';
+ const conflict=p.warnings.length>0&&!reconciled,blockers=[...p.errors,...(conflict?p.warnings:[])],reviewQueue=[];
+ const milestones=order.map((d,i)=>{const def=defs[d],review=verifiedRecord(trusted[d]),ev=evidence[d],day=[7,14,21,30][i],due=new Date(Date.parse(start)+day*86400000).toISOString(),delegated=!owned.includes(d);
+ let state=review?.result==='pass'?'verified':review?.result==='fail'?'rework':ev?.pass?'submitted — review required':ev?'rework':delegated?'team-owned':'not started';
+ if(state==='submitted — review required'&&!conflict&&!p.errors.length)reviewQueue.push({dimension:d,owner:enterprise&&['technical','security'].includes(d)?'Solutions Engineering':'Partner Enablement'});
+ const resources=state==='verified'?[]:def.ids.filter(id=>!used.has(id)&&(used.add(id),true)).map(id=>CATALOGUE[id]);
+ return {id:d,day,due,task:state==='verified'?'Already verified — no repeat training.':delegated?'Assign to the appropriate teammate. '+def.task:def.task,proof:def.proof,state,delegated,resources,overdue:state!=='verified'&&Date.parse(now)>Date.parse(due),issues:ev?.issues||[]};});
+ const done=milestones.filter(m=>m.state==='verified').length,personal=milestones.filter(m=>!m.delegated),personalDone=personal.filter(m=>m.state==='verified').length;
+ const ready=done===DIMS.length&&!blockers.length;
+ const next=milestones.find(m=>!m.delegated&&m.state!=='verified')||milestones.find(m=>m.state!=='verified');
+ const nextAction=p.errors.length?'Correct intake before starting':conflict?'Partner: clarify inconsistent answers':ready?'Human decision: eligibility and partner approval':next?.state==='rework'?'Partner: correct evidence and resubmit':reviewQueue.length?'Reviewer: inspect pre-checked evidence':next?.delegated?'Invite the responsible teammate':next?.overdue?'Partner: resume overdue milestone':'Partner: complete '+(next?.id||'next milestone');
+ return {rubric:'0.3',pathway:path,role:p.role,goal:p.goal,status:p.errors.length?'invalid':ready?'ready candidate':done?'in progress':'development',verifiedReadiness:done*25,verifiedCount:done,personalDone,personalTotal:personal.length,milestones,blockers,nextAction,reviewQueue,humanReview:ready||reviewQueue.length>0,courseCompletion:'not integrated'};
 }
-function row(caseId,p,review,start,now,previous={}){
- const r=assess(p,review,start,now),ready=r.status.endsWith('ready candidate');
- const readyAt=ready?(finiteDate(previous.readyAt)?previous.readyAt:now):'';
- return {caseId,profileJson:JSON.stringify(p),reviewJson:JSON.stringify(review),resultJson:JSON.stringify(r),status:r.status,pathway:r.pathway,role:p.role,nextAction:r.nextAction,startedAt:start,checkedAt:now,readyAt,diagnosticSignal:r.diagnosticSignal,verifiedReadiness:r.verifiedReadiness,reviewNeeded:r.humanReview};
-}
-function metrics(rows){
- const valid=rows.filter(x=>x.status!=='invalid'&&x.status!=='review-data-error');
- const ready=valid.filter(x=>x.status.endsWith('ready candidate'));
- const times=ready.filter(x=>finiteDate(x.readyAt)&&finiteDate(x.startedAt)).map(x=>(Date.parse(x.readyAt)-Date.parse(x.startedAt))/86400000);
- const byPathway={};
- for(const x of valid){const g=byPathway[x.pathway]??={cases:0,readyCandidates:0,reviewQueue:0,verifiedTotal:0};g.cases++;g.readyCandidates+=Number(x.status.endsWith('ready candidate'));g.reviewQueue+=Number(x.reviewNeeded===true);g.verifiedTotal+=Number(x.verifiedReadiness||0);}
- return {cases:rows.length,validCases:valid.length,invalidCases:rows.filter(x=>x.status==='invalid').length,reviewDataErrors:rows.filter(x=>x.status==='review-data-error').length,readyCandidates:ready.length,reviewQueue:rows.filter(x=>x.reviewNeeded===true).length,meanVerifiedReadiness:valid.length?Math.round(valid.reduce((s,x)=>s+Number(x.verifiedReadiness||0),0)/valid.length):null,meanDaysToCurrentReadiness:times.length?Math.round(times.reduce((s,x)=>s+x,0)/times.length*10)/10:null,byPathway,certificationCompletions:'not integrated; use LMS records'};
-}
-function renderPlan(r){
- const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
- if(r.status==='invalid')return '<h1>Intake correction required</h1><p>Please correct your intake before starting.</p>';
- const cards=r.milestones.map(m=>'<section><h2>Day '+m.day+' · '+esc(m.id)+'</h2><p><strong>'+esc(m.mode)+'</strong></p><p>'+esc(m.task)+'</p><p>Evidence: '+esc(m.proof)+'</p><ul>'+m.resources.map(x=>'<li><a href="'+esc(x.url)+'" target="_blank" rel="noopener noreferrer">'+esc(x.title)+'</a></li>').join('')+'</ul></section>').join('');
- return '<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Your activation sprint</title><style>body{font:16px system-ui;max-width:760px;margin:36px auto;padding:0 20px;color:#242028}h1{font-size:32px}section{border:1px solid #ddd;border-radius:10px;padding:12px 20px;margin:14px 0}a{color:#a73552}small{color:#666}</style><h1>Your 30-day activation sprint</h1><p>'+esc(r.pathway)+' · '+esc(r.role)+'</p><p><strong>'+r.verifiedReadiness+'% verified readiness</strong> · '+r.diagnosticSignal+'% indicative diagnostic signal</p><p>'+esc(r.nextAction)+'</p>'+cards+'<small>Prototype: recommendations are not certification or partner approval. Existing course links are public; commercial evidence tasks are proposed, not official n8n certifications.</small></html>';
+function fixtureReview(f){const r={};for(const d of DIMS)if(f.reviewAll||(f.reviewExceptSecurity&&d!=='security'))r[d]={result:'pass',ref:'synthetic reference '+d,reviewer:'synthetic reviewer'};if(f.reconciled)r.claimsReconciled={result:'pass',ref:'synthetic clarification',reviewer:'synthetic reviewer'};return r;}
+function renderPlan(r,caseId=''){return '<h1>Your 30-day activation sprint</h1><p>Case: '+esc(caseId||'browser simulation')+'</p><p>'+esc(r.pathway)+' · '+esc(r.role)+'</p><p>'+r.verifiedCount+'/4 organisation milestones verified. '+esc(r.nextAction)+'</p>'+r.blockers.map(b=>'<p>'+esc(b)+'</p>').join('')+r.milestones.map(m=>'<section><h2>Day '+m.day+' · '+esc(m.id)+'</h2><p>'+esc(m.state)+' — '+esc(m.task)+'</p><p>Evidence: '+esc(m.proof)+'</p>'+m.resources.map(x=>'<p><a href="'+esc(x.url.startsWith('http')?x.url:'https://kitti.borissza.com/n8n/'+x.url)+'">'+esc(x.title)+'</a></p>').join('')+'</section>').join('')+'<p>Fictional prototype. Not partner approval or certification.</p>';}
+// The same fixture harness is executed by Node and the n8n scoring sub-workflow.
+function runTests(fixtures){
+ const results=[],check=(id,fn)=>{try{if(!fn())throw Error('assertion false');results.push({id,pass:true})}catch(e){results.push({id,pass:false,error:e.message})}};
+ const get=id=>fixtures.find(f=>f.id===id),evalF=(id,review=false,ev={})=>{const f=get(id);return assess(normalise(f),review?fixtureReview(f):{},ev,'2026-12-22T00:00:00Z',f.overdue?'2027-02-01T00:00:00Z':'2026-12-22T00:00:00Z')};
+ for(const f of fixtures)check('profile:'+f.id,()=>{const r=evalF(f.id,!!(f.reviewAll||f.reviewExceptSecurity));return (!f.expected||r.pathway===f.expected)&&(!f.expectedReady||r.status==='ready candidate')&&r.milestones.length===4});
+ for(const f of fixtures)check('day0:no-review:'+f.id,()=>!evalF(f.id).humanReview);
+ check('junk rejected',()=>['N/A','TBD','.','none yet'].every(v=>!validateEvidence('technical','reference',v).pass));
+ check('founder role',()=>evalF('founder').milestones[0].id==='commercial'&&evalF('founder').milestones.find(m=>m.id==='technical').delegated);
+ check('veteran no conflict',()=>!evalF('veteran').blockers.length);
+ check('builder no conflict',()=>!evalF('n8n-builder').blockers.length);
+ check('genuine conflict',()=>evalF('contradiction').blockers.length===1&&!evalF('contradiction').humanReview);
+ check('reconciliation parity',()=>evalF('reconciled',true).status==='ready candidate');
+ check('no untrusted approvals',()=>evalF('injection').verifiedCount===0);
+ check('enterprise trainer starts delivery',()=>evalF('enterprise-trainer').milestones[0].id==='delivery');
+ check('tech partner distinct',()=>evalF('tech-partner').milestones[0].task.includes('joint integration'));
+ check('reseller trainer',()=>evalF('reseller').milestones.find(x=>x.id==='delivery').task.includes('Train a second'));
+ check('no repeated resources',()=>fixtures.every(f=>{const ids=evalF(f.id).milestones.flatMap(m=>m.resources.map(x=>x.url));return ids.length===new Set(ids).size}));
+ check('goal changes content',()=>GOALS.every(g=>JSON.stringify(assess(normalise({...get('founder'),goal:g})).milestones)!==JSON.stringify(assess(normalise({...get('founder'),goal:g===GOALS[0]?GOALS[1]:GOALS[0]})).milestones)));
+ check('customer count affects production plan',()=>[0,5].map(customers=>assess(normalise({...get('established'),customers,role:ROLES[1]})).milestones[0].task).reduce((a,b)=>a!==b));
+ const good=JSON.stringify({nodes:[{name:'Start',type:'n8n-nodes-base.manualTrigger'},{name:'API',type:'n8n-nodes-base.httpRequest',retryOnFail:true}],connections:{Start:{main:[[{node:'API',type:'main',index:0}]]}}});
+ check('valid workflow static precheck',()=>lintWorkflow(good).pass);
+ check('malformed workflow rejected',()=>!lintWorkflow('{bad').pass);
+ check('missing trigger rejected',()=>!lintWorkflow(JSON.stringify({nodes:[{name:'API',type:'n8n-nodes-base.httpRequest',retryOnFail:true}],connections:{}})).pass);
+ check('plaintext secret rejected',()=>!lintWorkflow(good.replace('"retryOnFail":true','"retryOnFail":true,"parameters":{"apiKey":"secret12345"}')).pass);
+ check('workflow rework self service',()=>{const r=evalF('n8n-builder',false,{technical:lintWorkflow('bad')});return !r.humanReview&&r.milestones[0].state==='rework'});
+ check('validated submission queued not verified',()=>{const r=evalF('n8n-builder',false,{technical:lintWorkflow(good)});return r.humanReview&&r.verifiedCount===0&&r.reviewQueue[0].owner==='Partner Enablement'});
+ check('enterprise technical goes to SE',()=>evalF('enterprise-trainer',false,{technical:lintWorkflow(good)}).reviewQueue[0].owner==='Solutions Engineering');
+ check('review fail not queued again',()=>{const p=normalise(get('n8n-builder')),r=assess(p,{technical:{result:'fail',ref:'x',reviewer:'test'}},{technical:lintWorkflow(good)});return !r.humanReview&&r.milestones[0].state==='rework'});
+ check('render safely',()=>!renderPlan(assess(normalise(get('xss'))),'<script>').includes('<script>'));
+ return {version:'0.3',total:results.length,passed:results.filter(x=>x.pass).length,results};
 }

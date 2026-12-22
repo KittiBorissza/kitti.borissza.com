@@ -1,47 +1,53 @@
-# Partner Activation Engine — v0.2
-**Application prototype for n8n Partner Enablement Manager | Kitti Borissza**
+# Partner Activation Engine — v0.3
 
-A credential-free, native n8n prototype for a five-minute partner diagnostic, personalised 30-day activation sprint and a human-reviewed readiness queue. Not an official n8n programme or certification.
+Independent candidate prototype by Kitti Borissza, December 2026. **Not a production partner qualification system.** The GitHub Pages demo runs locally; no inputs are transmitted, no external APIs or paid models are required.
 
-## What's new
-- Five business segments, four role profiles, five target outcomes.
-- The diagnostic recognises transferable experience. Existing evidence is reviewed for n8n-specific applicability instead of automatically assigning generic lessons.
-- Public Academy resources are mapped to gaps: QS101, N8N101, N8N102, N8N103 and AI201, alongside templates and documentation. No duplicate LMS.
-- Two distinct measures: **diagnostic signal** (self-reported experience and unverified evidence) and **verified readiness** (human-approved competency dimensions only). A 100% verified score is not partner approval; contradictory claims must also be reconciled.
-- Role-specific task order; reseller commercial/local enablement and train-the-trainer exercise; SI governance and enterprise delivery.
-- A partner-facing native form ending, with a plan, resource links, evidence requirements and next action.
-- Daily review of protected cases and aggregate activation metrics. Course completion is explicitly not integrated.
-- The qualification rubric is deterministic and auditable. This version **does not call an LLM**. An optional AI copywriting enhancement is described below.
+## Why this iteration
 
-## Import
-Tested target: n8n 2.50.16, local or Cloud with Data Tables. No paid API or credentials required.
-1. Import `partner-activation.workflow.json` into n8n. Keep it inactive while testing.
-2. Execute **Initialise once** to create the private v02 Data Table (repeat-safe).
-3. Open **Partner diagnostic**, run the test workflow from its Form Trigger and submit a fictional or redacted profile.
-4. The Form Ending shows the personal sprint. Open the protected v02 case table to inspect the result.
-5. For a synthetic demonstration only, a reviewer can update `reviewJson` in the private table. The expected format for a dimension is `{"technical":{"result":"pass","ref":"redacted workflow run","reviewer":"Demo reviewer"}}`. Review fields are internal, never supplied from the public form.
-6. Run **Daily progress check**, which reads cases, recalculates readiness, updates the queue and emits aggregate metrics in the execution result. Activate only on an authorised private/test instance if a recurring schedule is needed.
-7. Import `partner-activation.test.workflow.json` separately and run its manual trigger. It uses a different, isolated v02 table.
+The v0.2 product audit found that free text generated Day 0 manual review for all eight realistic test profiles, and that role, organisation and evidence were conflated. The design audit found that the candidate's enablement experience was underrepresented. v0.3 changes both.
 
-## Expected examples
-- Marketing agency / founder with service evidence and no verified n8n customer deployments: Platform bridge, commercial evidence review, no blanket sales course, first practical workflow milestone, 0% verified until review.
-- Experienced automation agency with all four review approvals: fast-track evidence review; verified tasks are skipped; a human still approves partner eligibility.
-- Systems integrator missing security evidence: enterprise delivery path; 75% verified coverage; not a ready candidate.
-- International reseller: commercial-first path, local demo and train-the-trainer/handoff exercise.
-- Invalid, contradictory or injection-like input: no automatic approval; submitted text is treated as data, and no user-supplied HTML is rendered.
+| Finding | v0.3 change |
+| --- | --- |
+| Placeholder evidence inflates score | Numeric self-rating removed; evidence pre-check rejects placeholders; self-reported outcomes do not verify milestones. |
+| Day 0 review overload | No review on intake; only a separate, pre-checked submission enters the queue. Contradictions ask the partner to clarify rather than immediately queueing. |
+| Experienced builders falsely flagged | Non-n8n experience routes to Platform bridge without an artificial technical contradiction. Paying n8n customers remain a distinct fact. |
+| Different roles treated identically | Individual responsibilities separated from organisation milestones; founder, builder, presales, trainer and reseller tasks differ. |
+| Technology partner absent | Technology integration path added, with joint solution, reference workflow, scopes and support ownership. |
+| Eight embedded engines | One canonical engine.js; build.py generates a single scoring sub-workflow, called by diagnostic and regression workflows. |
+| Duplicated and brittle resources | Stable Academy landing page with course names in tasks; deduplicated resources; candidate-authored practice kit explicitly labelled, not official material. |
+| Reviewer edits raw JSON | Removed from this prototype; browser offers explicitly synthetic review of a pre-checked milestone. Authenticated persistent review is deferred. |
+| Post-intake submission missing | Browser supports a separate synthetic submission and rework/sign-off; native n8n manual branch exercises the evidence path. Persistent partner submissions are deferred. |
 
-## Metrics
-Current verified coverage, current readiness candidate counts, review queue, cases per pathway and mean days to current readiness. This is execution output, not a fully instrumented production dashboard. Official course completions, certification and feedback require LMS/PRM integration and baseline measurement. The schema preserves current-ready timestamps while a case remains ready; it is not a full historical event ledger.
+## Run in n8n
 
-## Optional AI enhancement (not connected or tested)
-After deterministic gap mapping, pass **only** the role, goal, task IDs and approved catalogue resource IDs to a structured LLM node. Ask it to write a short welcoming explanation, not to evaluate or approve competence. Do not send customer names, evidence text or commercial secrets. Validate its output against the allowlisted resources and task IDs. Fall back to the deterministic plan on any error or missing credential.
+Import the three JSON files into the same project in this order:
 
-## Production prerequisites
-Partner Manager + SE validation of the rubric, existing internal asset ownership and authoritative LMS IDs; permissions and authenticated reviewer action; access controls, retention and deletion policy; audit/event history; form abuse protection; telemetry, review capacity and escalation SLA. A Data Table editor is a prototype review interface, not a granular enterprise reviewer portal. No applicant data is published to GitHub Pages.
+1. partner-activation.scoring.workflow.json — shared core
+2. partner-activation.workflow.json — native diagnostic form and manual synthetic evidence lifecycle
+3. partner-activation.test.workflow.json — regression harness
 
-The Academy links were checked against the public catalogue on 22 December 2026. Commercial deliverables are proposed practice tasks, not official courses or certifications.
+If importing through the UI assigns a new ID, reselect the imported core in every Execute Sub-workflow node. Publish the **internal core** if your n8n version requires it for calls. Do not publish the diagnostic form or test workflow: use manual test mode and fictional data. The core accepts all data from internal workflows only.
 
-## Cloud validation — 22 December 2026
-All three manual test executions succeeded on n8n Cloud: setup (0.627s), native form-to-plan (5.972s), daily progress check (1.724s). A fictional agency returned a Platform bridge plan with 38% indicative diagnostic signal and 0% verified readiness. The local native regression suite passed 16/16 assertions. See evidence.json and the two genuine Cloud screenshots. The workflow was not activated; scheduled timing and production readiness were not validated.
+Run **Run synthetic test suite** in the regression workflow, then inspect Assert all results. Run **Try synthetic evidence lifecycle** in the diagnostic workflow to see the before/after state and queue. The form itself returns a role-specific plan. There is no durable case store or authenticated partner submission workflow in v0.3; that is an intentional boundary for this application artefact.
 
-The static microsite uses the same deterministic engine.js rubric, runs entirely in-browser, and requires no Cloud subscription or personal data. It does not expose the private Cloud instance or case table.
+## Verification
+
+74/74 assertions passed both in Node and in a real local n8n 2.50.16 execution (execution 3, 22 December 2026). Native report: native-regression-v03.json. The three historical Cloud runs are v0.2 only.
+
+## Reproduce
+
+Run `node test.cjs` to execute the same fixture harness used by the browser and the native test workflow. Run `python build.py` from this directory after changing engine.js or fixtures.js to regenerate exports. The test verifies legacy profile routes and fresh regression checks, including junk evidence, no Day 0 queue, conflict, technology partner, role-specific milestones, invalid inputs, static workflow pre-check and review status. Actual v0.2 Cloud screenshots and logs are retained as historical evidence, not v0.3 claims.
+
+## Security and pilot boundary
+
+Workflow JSON pre-checks inspect structure, trigger, integration, connection references, error/retry indicator and common plaintext secret patterns; they never execute or retrieve external evidence and cannot prove security, successful delivery or certification. HTTPS references pass format validation only. A human must still assess substantive evidence. The browser has no backend and no persistence. Use no real partner or customer data. No production-ready claims.
+
+Before a real pilot: integrate existing CRM/PRM and LMS credentials/telemetry, authenticated case and reviewer actions, append-only event history, evidence submission ownership, privacy and deletion policy, abuse protection, error/retry and idempotency, and real commercial assets. Calibrate role requirements and SE review effort with actual internal stakeholders before interpreting savings. Establish baseline review minutes, then compare intake completion, routing overrides, review minutes and time to readiness in a controlled cohort.
+
+## Artefacts
+
+- index.html, style.css, app.js, engine.js, fixtures.js: static demonstration
+- playbooks.html: example commercial practice kit
+- regression-v03.json: local deterministic test results
+- partner-activation*.workflow.json: native n8n workflow exports
+- evidence.json, native-test-evidence.json and both Cloud screenshots: historical v0.2 results
