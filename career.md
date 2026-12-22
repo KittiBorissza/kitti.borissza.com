@@ -1,10 +1,10 @@
 # Kitti Borissza — Career Profile
 
-**Technology adoption, ecosystem enablement, marketing operations and programme design**
+**Technology adoption · Marketing & distribution · Events & ecosystem programmes · Communications**
 
 [LinkedIn](https://www.linkedin.com/in/kittiborissza) · [Let’s talk](https://calendly.com/borisszakitti/30min) · Hungary, CET/CEST · English and Hungarian · Open to full-time roles and selected contracts
 
-Kitti helps emerging technologies find their audiences and reach adoption. Since 2007, she has worked with 50+ brands, organisations and startups across early social platforms, agricultural IoT, data science, Bitcoin, developer ecosystems and applied AI. She combines marketing, community programmes and commercial judgement with AI-augmented execution, building working prototypes and workflows teams can own.
+Kitti helps emerging technologies find their audiences and reach adoption. Since 2007, she has worked with 50+ brands, organisations and startups across early social platforms, agricultural IoT, data science, Bitcoin, developer ecosystems and applied AI. Her work spans marketing and distribution campaigns, event and ecosystem programmes, and communications that make technical subjects clear. She combines commercial judgement with AI-augmented execution, building working prototypes and workflows teams can own.
 
 Updated 22 December 2026.
 
