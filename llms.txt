@@ -1,6 +1,6 @@
 # Kitti Borissza
 
-> Kitti Borissza leads marketing campaigns and designs and hosts live programmes for tech teams, founders and agencies. Based in Hungary; works in English and Hungarian.
+> I speak tech. Since 2007, Kitti Borissza has helped emerging technologies—from social listening, early social platforms and agricultural IoT to data science, Bitcoin, developer ecosystems and applied AI—find their audiences and achieve adoption. She combines nearly two decades of marketing, education, community design and commercial judgement with AI-augmented solo execution. Based in Hungary; works in English and Hungarian.
 
 ## Portfolio
 
@@ -8,7 +8,7 @@
 - [Case studies](https://kitti.borissza.com/work/): Marketing, live programmes, community and product work.
 - [Career](https://kitti.borissza.com/career/): Professional experience.
 - [Career record (Markdown)](https://kitti.borissza.com/career.md): Detailed professional record.
-- [How I work with AI](https://kitti.borissza.com/ai/): AI-assisted research, design and development, with demos.
+- [How I work with AI](https://kitti.borissza.com/ai/): AI-augmented research, prototyping and operations, with demos.
 - [Website services (Hungarian)](https://kitti.borissza.com/digital/): Offer development and owner-controlled websites.
 - [Website services (English)](https://kitti.borissza.com/digital/en/): English-language service page.
 - [Website handover (Hungarian)](https://kitti.borissza.com/weboldal-atadas/): Editing and ownership documentation.

@@ -4,7 +4,7 @@
 
 [LinkedIn](https://www.linkedin.com/in/kittiborissza) · [Let’s talk](https://calendly.com/borisszakitti/30min) · Hungary, CET/CEST · English and Hungarian · Open to full-time roles and selected contracts
 
-Kitti runs marketing operations, social media and community programmes for consumer brands and technology teams. Since 2007, she has worked with 50+ brands, organisations and startups. She has managed multiple brand accounts in parallel, led developer events and created peer-learning formats. Recent work includes the Elefánt Étterem reopening, where she combines market research, sales analysis and hands-on content production while building a system the owners can use to publish routine updates themselves.
+Kitti helps emerging technologies find their audiences and reach adoption. Since 2007, she has worked with 50+ brands, organisations and startups across early social platforms, agricultural IoT, data science, Bitcoin, developer ecosystems and applied AI. She combines marketing, community programmes and commercial judgement with AI-augmented execution, building working prototypes and workflows teams can own.
 
 Updated 22 December 2026.
 
@@ -33,7 +33,7 @@ The consistent capabilities are technology evangelism, translation between techn
 | Social media | [Karmamedia](#karmamedia--social-media-manager-then-senior-community-manager--through-2014), [priSMa](#prisma--prisma-digital--digital-strategist--may-2014jun-2015) and [TomorrowPeople](#tomorrowpeople--co-founder-digital-strategist--growth-consultant--jun-2015jan-2022) | Ran Libero, Pedigree and Whiskas social accounts in parallel, then worked across startup social, B2B LinkedIn campaigns, client reporting and competitor monitoring. |
 | Community and ecosystem | [TZ Connect / Tezos](#tz-connect--tezos--adoption--community-lead--nov-2021mar-2023--berlin-and-international-programmes) and [We Are Museums](#we-are-museums--wac-call-host--workshop-facilitator--20222024) · 2021–2024 | Built and moderated a developer Discord, ran adoption programmes, helped route hackathon winners to further support and coached museum teams. |
 | Events and facilitation | [Data Café](#data-café--data-café-live--initiator--host--2026) and [EasyA × Tezos](#easya--tezos-hackathon--london-united-kingdom--2627-nov-2022) | Created Data Café and ran four online sessions and one in-person edition in Budapest. Led the Tezos side of a 36-hour London hackathon, from challenge design and onboarding to judging, prizes and follow-up. |
-| Product and campaign delivery | [Climate Game On](#climate-game-on--co-founder--product-owner--jan-2018may-2021) · 2018–2021 | Hired and managed a product team, led the first iOS release and directed campaign creative across eight countries. The app passed 3,000 downloads. |
+| Product and campaign delivery | [Climate Game On](#climate-game-on--co-founder--product-owner--jan-2018may-2021) · 2018–2021 | Hired and managed a product team, led the first iOS release in April 2021 and directed campaign creative across eight European countries. |
 
 ### International facilitation and sustainability research
 
@@ -67,9 +67,7 @@ Kitti supports a family-run restaurant in Veszprém that reopened in December 20
 
 ### Compass AI & Tech Summit — Host of the Data Stage | Budapest, Hungary | 1–2 Oct 2026
 
-- English-language MC and host of the Data Stage at a two-day AI and tech summit, credited as Community & Program Strategist. The conference as a whole drew around 1,300 attendees.
-- Wrote the speaker introductions and briefed speakers so that each went on stage knowing exactly what to do and say.
-- Speaker preparation, introductions, transitions and on-stage moderation for a technical audience.
+- English-language MC and host of the Data Stage—the summit’s second-biggest stage (about 200 seats)—at a two-day AI and tech summit, credited as Community & Program Strategist. Wrote all speaker introductions, briefed speakers backstage and moderated live sessions across both days.
 
 ### Data Science Klub — Facilitator | February 2025–present
 
@@ -81,14 +79,20 @@ Kitti supports a family-run restaurant in Veszprém that reopened in December 20
 
 - Created a peer-learning format for data professionals and technically curious people. Concept development began around June 2026. Data Science Klub hosts the community.
 - Designed the session flow: participant-generated topics, advance voting, a short panel to introduce questions, small-table discussions, and a check-in and check-out.
-- Ran two online pilots in the summer, followed by two more online sessions and one in-person edition in the winter programme. Data Café LIVE took place in Budapest on 25 November 2026. One online session drew about 18 participants. Participants said they felt they were both learning and contributing.
+- Ran two online pilots in the summer, followed by two more online sessions and one in-person edition in the winter programme. Data Café LIVE took place in Budapest on 25 November 2026. Participants said they felt they were both learning and contributing.
 - Improved the format after delivery, moving topic voting ahead of the session to protect discussion time.
 
 ### AI-augmented marketing and operations
 
-- Uses AI to structure research, turn notes into briefs, compare versions of copy and prototype interactive materials. She sets the brief, edits the material and reviews the final output.
+- Works with AI as a team of junior specialists: sets the brief, questions assumptions, tests against evidence and owns the quality of research, prototypes and workflows.
 - Has built lead-management, email and automation workflows in startup engagements.
 - Public work sample: [The Patient Funnel](https://kittiborissza.github.io/the-patient-funnel/), an interactive marketing proposal with a paid-social test planner and budget scenarios.
+- **Stagefit:** built an [open-source CFP coach](https://github.com/KittiBorissza/Stagefit) MVP with event criteria, evidence interviews, draft comparison and separate human rubric ratings. Logic tests are in place; live model quality and speaker outcomes still need testing.
+- **CFP/Jev model benchmarks:** compared a TF-IDF baseline, a fast model (Jev) and LLM judges on historical CFP data; explored routing uncertain cases to stronger models or human review. Historical benchmarks are not production results.
+- **Partner activation:** built native n8n workflows and a browser demo with deterministic rules and human approval. Four subsequent local server executions succeeded after an initial CLI failure; this remains a tested local prototype, not a production service.
+- **Client-owned static websites:** moved suitable sites to version-controlled static hosting, created [owner handover guides](/weboldal-atadas/) and tested a phone-based edit with Copilot Free.
+- **Elefánt:** built the [market dashboard and sales BI workbook](/work/elefant/) and is developing voice-to-post automation for routine owner updates.
+- More examples and limitations: [How I work with AI](/ai/).
 
 ## Developer education and technology ecosystems
 
@@ -130,7 +134,7 @@ Kitti led developer-adoption programmes across hackathons, education, incubation
 
 - Led go-to-market marketing and community for a zero-knowledge technology project, explaining complex technology to business audiences.
 - Developed positioning and messaging; worked on the pitch deck, website, social content and partner communication; coordinated partnerships and events with developer relations.
-- Represented Entropy at **Prague Blockchain Week**, where she captured 100+ leads and handled CRM tracking and follow-up.
+- Represented Entropy at **Prague Blockchain Week**, where in 2023 she captured 100+ event leads and handled CRM tracking and follow-up.
 - Public introduction, "Introducing Circles Entropy", Berlin, 13 Sep 2023.
 
 ### Circles Coop — marketing supervisor and mentor | 2021
@@ -373,7 +377,7 @@ Public references: [Startup Safary Budapest profile](https://startupsafarybudape
 - Coordinated multilingual agricultural trade-press research and outreach, press copy, localisation and follow-up.
 - Worked with German-language agricultural media across **Germany, Austria and Switzerland (DACH)**.
 - Timed outreach around **EuroTier** in Hannover.
-- Communications supported outreach to **150+ resellers** and approximately **3,000 pre-registrations**.
+- Across channels, the wider 2018 campaign for the specialist livestock app reached **150+ reseller contacts** and drew approximately **3,000 pre-registrations**; her work focused on German-speaking agricultural trade media.
 
 ### Liber8 Technology / Tago arc — crowdfunding and investor communications
 
@@ -469,14 +473,14 @@ An international climate education and behaviour-change app, connected to an EU-
 - Iterated the concept with a co-founder through **My Impact.earth** to the Climate Game mobile app: a changing island where the air clears and endangered species, one per NGO partner, appear.
 - Hired and managed a team of three to six across product, data, design and development, and the marketing agency.
 - Led product development through the first iOS release in April 2021 and worked with local NGO partners on the multilingual rollout.
-- The app passed **3,000+ downloads**, with Firebase, UTM-tagged campaign links and agency install reports used to track acquisition.
+- Tracked app acquisition during the multilingual rollout using Firebase, UTM-tagged campaign links and agency install reports.
 
 #### Campaign strategy and creative direction
 
 - Led campaign strategy and creative concepts, keeping strategic decisions in-house. The agency **PersonaR** handled day-to-day production, multilingual adaptation and channel-specific assets.
 - Created **#ClimateGameOn**, led production of two campaign videos and facilitated three workshops for young ambassadors.
 - Conceived a distributed carbon-footprint quiz video: chose the questions, wrote the brief, prototyped the hand-raise format on camera and equipped creators in eight countries to film their parts locally with translated instructions.
-- Consortium-wide campaign results across the project's channels: **22.48 million hashtag reach** and **3 million+ video views**.
+- Across consortium campaign channels, the eight-country 2018–2021 project recorded **22.48 million hashtag reach** and **3 million+ video views**; these are consortium-wide results.
 
 Public references:
 
@@ -496,12 +500,11 @@ Kitti has run communications, paid social and fundraising campaigns for nonprofi
 - Freelance marketing supplier for the Tiszta Adriát petition campaign.
 - Ran paid Facebook petition promotion, optimised the existing AdWords activity after securing access through MCC, and coordinated with Greenpeace's communications and digital staff.
 - Prepared English campaign reporting and took part in client review.
-- Her promotion period recorded **1,002 Facebook signatures**, within a wider campaign that reached the client's milestone of **10,000 signatures**. Greenpeace Hungary lists the 2016 Adriatic outcome among its successes ([Greenpeace Hungary — our story and successes](https://www.greenpeace.org/hungary/rolunk/tortenetunk-es-sikereink/)).
+- In August–September 2015 her Hungarian promotion period recorded **1,002 Facebook signatures**, contributing to the wider petition’s **10,000-signature** milestone. Greenpeace Hungary lists the 2016 Adriatic outcome among its successes ([Greenpeace Hungary — our story and successes](https://www.greenpeace.org/hungary/rolunk/tortenetunk-es-sikereink/)).
 
 ### Greenpeace Hungary — 1% tax-designation campaign | May 2016
 
 - Paid Facebook campaign optimisation, creative and audience coordination, and English-language reporting.
-- The campaign recorded **143,307 reach, 926,303 impressions and 9,980 clicks**.
 
 ### Artemisszió — fundraising, communications and digital adoption | 2015–2016
 
@@ -514,7 +517,6 @@ Kitti has run communications, paid social and fundraising campaigns for nonprofi
 ### Tilos Rádió — Facebook 1% fundraising campaign | May 2014
 
 - Owned the campaign alongside the board: mobilised members for creative contributions, wrote donation copy, tested ads, adjusted audiences and creative, and delivered the final report.
-- The campaign recorded **2,546 clicks and 328,859 impressions**.
 - Invited in 2017 to the radio's Ad Grants working group.
 
 ### Tilos Rádió — 7teritő | live Monday morning show
@@ -526,7 +528,6 @@ Kitti has run communications, paid social and fundraising campaigns for nonprofi
 
 - Authored an early online community strategy for the shelter, as part of the Karmamedia and Insomnia team.
 - The concept covered Facebook, blog, social sharing, volunteers, prospective adopters, sponsor visibility, 1% tax designation and virtual adoption pathways.
-- The shelter's Facebook page reached 8,777 likes, with weekly growth of 1,773.
 
 ### DemNet — fundraising academy adaptation | 2015
 
@@ -576,7 +577,8 @@ Kitti has run communications, paid social and fundraising campaigns for nonprofi
 - KÜRT Academy Data Science training, 2016.
 - University of Nicosia, Mastering Web3 (Introductory Track), certificate issued 15 April 2026 (score 96.5).
 - Unit University, Unit Masters, Cohort 6, certificate of completion with distinction, 2021.
-- BlueDot Impact, AGI Strategy, in progress.
+- BlueDot Impact, AI safety basics.
+- BlueDot Impact, AGI Strategy.
 - !gen social-enterprise founding course.
 - Art of Hosting training in Bulgaria, followed by Hungarian local events.
 - Languages: Hungarian (native), English (fluent). Understands German and Spanish.
