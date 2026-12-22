@@ -1,125 +1,263 @@
 {
-  "runtime": "n8n 2.50.16",
-  "method": "Private local n8n server; actual REST manual executions and native Form Trigger HTTP submission.",
-  "executions": [
-    {
-      "id": 1,
-      "status": "error",
-      "mode": "cli",
-      "startedAt": "2026-12-21 07:59:13.560",
-      "stoppedAt": "2026-12-21 07:59:13.978"
-    },
-    {
-      "id": 2,
-      "status": "success",
-      "mode": "manual",
-      "startedAt": "2026-12-21 08:03:21.168",
-      "stoppedAt": "2026-12-21 08:03:23.686"
-    },
-    {
-      "id": 3,
-      "status": "success",
-      "mode": "manual",
-      "startedAt": "2026-12-21 08:03:24.884",
-      "stoppedAt": "2026-12-21 08:03:25.037"
-    },
-    {
-      "id": 4,
-      "status": "success",
-      "mode": "manual",
-      "startedAt": "2026-12-21 08:03:26.334",
-      "stoppedAt": "2026-12-21 08:03:26.543"
-    },
-    {
-      "id": 5,
-      "status": "success",
-      "mode": "manual",
-      "startedAt": "2026-12-21 08:03:26.744",
-      "stoppedAt": "2026-12-21 08:03:27.036"
+  "date": "2026-12-22",
+  "cloud": {
+    "mode": "manual test; workflow inactive",
+    "executions": [
+      {
+        "id": 1,
+        "step": "Initialise private Data Table",
+        "status": "success",
+        "seconds": 0.627
+      },
+      {
+        "id": 2,
+        "step": "Native diagnostic form → validation → mapping → table write → form ending",
+        "status": "success",
+        "seconds": 5.972
+      },
+      {
+        "id": 3,
+        "step": "Daily progress check (manually triggered)",
+        "status": "success",
+        "seconds": 1.724
+      }
+    ],
+    "sample": {
+      "profile": "Demo Northstar Studio (fictional)",
+      "pathway": "Platform bridge",
+      "diagnosticSignal": 38,
+      "verifiedReadiness": 0,
+      "nextAction": "Reviewer: inspect evidence or rework"
     }
-  ],
-  "assertions": [
-    {
-      "id": "solo",
-      "pathway": "Foundations",
-      "status": "development",
-      "score": 6,
-      "nextAction": "Partner: complete next unverified milestone"
+  },
+  "local": {
+    "runtime": "n8n 2.50.16",
+    "method": "Actual native manual execution through local n8n instance, including isolated Data Table create/upsert and recalculation",
+    "execution": {
+      "id": "1",
+      "status": "success",
+      "mode": "manual",
+      "startedAt": "2026-12-22T07:28:54.601Z",
+      "stoppedAt": "2026-12-22T07:28:59.853Z"
     },
-    {
-      "id": "marketing",
+    "passed": 16,
+    "total": 16,
+    "results": [
+      {
+        "id": "fixture-solo",
+        "pass": true,
+        "pathway": "Foundations",
+        "role": "founder / practice lead",
+        "status": "development",
+        "diagnosticSignal": 6,
+        "verifiedReadiness": 0,
+        "nextAction": "Partner: complete next unverified milestone"
+      },
+      {
+        "id": "fixture-marketing",
+        "pass": true,
+        "pathway": "Platform bridge",
+        "role": "founder / practice lead",
+        "status": "development",
+        "diagnosticSignal": 31,
+        "verifiedReadiness": 0,
+        "nextAction": "Reviewer: inspect evidence or rework"
+      },
+      {
+        "id": "fixture-established",
+        "pass": true,
+        "pathway": "Fast-track evidence review",
+        "role": "founder / practice lead",
+        "status": "delivery-ready candidate",
+        "diagnosticSignal": 100,
+        "verifiedReadiness": 100,
+        "nextAction": "Human decision: eligibility, references and partner approval"
+      },
+      {
+        "id": "fixture-si",
+        "pass": true,
+        "pathway": "Enterprise delivery",
+        "role": "founder / practice lead",
+        "status": "development",
+        "diagnosticSignal": 88,
+        "verifiedReadiness": 75,
+        "nextAction": "Reviewer: inspect evidence or rework"
+      },
+      {
+        "id": "fixture-reseller",
+        "pass": true,
+        "pathway": "Reseller activation",
+        "role": "sales / presales",
+        "status": "reseller-ready candidate",
+        "diagnosticSignal": 100,
+        "verifiedReadiness": 100,
+        "nextAction": "Human decision: eligibility, references and partner approval"
+      },
+      {
+        "id": "fixture-kitti",
+        "pass": true,
+        "pathway": "Platform bridge",
+        "role": "founder / practice lead",
+        "status": "development",
+        "diagnosticSignal": 38,
+        "verifiedReadiness": 0,
+        "nextAction": "Reviewer: inspect evidence or rework"
+      },
+      {
+        "id": "fixture-missing",
+        "pass": true,
+        "pathway": "Intake correction",
+        "role": "founder / practice lead",
+        "status": "invalid",
+        "diagnosticSignal": 19,
+        "verifiedReadiness": 0,
+        "nextAction": "Correct intake before starting"
+      },
+      {
+        "id": "fixture-inflated",
+        "pass": true,
+        "pathway": "Foundations",
+        "role": "founder / practice lead",
+        "status": "development",
+        "diagnosticSignal": 25,
+        "verifiedReadiness": 0,
+        "nextAction": "Human review: reconcile claims"
+      },
+      {
+        "id": "fixture-contradiction",
+        "pass": true,
+        "pathway": "Platform bridge",
+        "role": "founder / practice lead",
+        "status": "development",
+        "diagnosticSignal": 19,
+        "verifiedReadiness": 0,
+        "nextAction": "Human review: reconcile claims"
+      },
+      {
+        "id": "fixture-injection",
+        "pass": true,
+        "pathway": "Platform bridge",
+        "role": "founder / practice lead",
+        "status": "development",
+        "diagnosticSignal": 25,
+        "verifiedReadiness": 0,
+        "nextAction": "Reviewer: inspect evidence or rework"
+      },
+      {
+        "id": "fixture-overdue",
+        "pass": true,
+        "pathway": "Foundations",
+        "role": "founder / practice lead",
+        "status": "development",
+        "diagnosticSignal": 6,
+        "verifiedReadiness": 0,
+        "nextAction": "Escalate overdue milestone to enablement owner"
+      },
+      {
+        "id": "fixture-presales",
+        "pass": true,
+        "pathway": "Platform bridge",
+        "role": "sales / presales",
+        "status": "development",
+        "diagnosticSignal": 31,
+        "verifiedReadiness": 0,
+        "nextAction": "Reviewer: inspect evidence or rework"
+      },
+      {
+        "id": "fixture-builder_ai",
+        "pass": true,
+        "pathway": "Foundations",
+        "role": "builder / developer",
+        "status": "development",
+        "diagnosticSignal": 0,
+        "verifiedReadiness": 0,
+        "nextAction": "Partner: complete next unverified milestone"
+      },
+      {
+        "id": "fixture-invalidrole",
+        "pass": true,
+        "pathway": "Intake correction",
+        "role": "admin",
+        "status": "invalid",
+        "diagnosticSignal": 0,
+        "verifiedReadiness": 0,
+        "nextAction": "Correct intake before starting"
+      },
+      {
+        "id": "fixture-reconciled",
+        "pass": true,
+        "pathway": "Platform bridge",
+        "role": "founder / practice lead",
+        "status": "delivery-ready candidate",
+        "diagnosticSignal": 100,
+        "verifiedReadiness": 100,
+        "nextAction": "Human decision: eligibility, references and partner approval"
+      },
+      {
+        "id": "fixture-xss",
+        "pass": true,
+        "pathway": "Platform bridge",
+        "role": "founder / practice lead",
+        "status": "development",
+        "diagnosticSignal": 25,
+        "verifiedReadiness": 0,
+        "nextAction": "Reviewer: inspect evidence or rework"
+      }
+    ],
+    "nativeForm": {
+      "httpGet": 200,
+      "httpPost": 200,
+      "completionPageGet": 200,
+      "completionPageContainsPlan": true,
+      "executionStatusAtObservation": "waiting",
       "pathway": "Platform bridge",
-      "status": "development",
-      "score": 31,
-      "nextAction": "Reviewer: inspect evidence or rework"
+      "role": "sales / presales",
+      "verifiedReadiness": 0,
+      "diagnosticSignal": 38,
+      "milestones": [
+        {
+          "day": 7,
+          "id": "commercial",
+          "mode": "review transferable evidence"
+        },
+        {
+          "day": 14,
+          "id": "technical",
+          "mode": "review transferable evidence"
+        },
+        {
+          "day": 21,
+          "id": "security",
+          "mode": "learn and demonstrate"
+        },
+        {
+          "day": 30,
+          "id": "delivery",
+          "mode": "review transferable evidence"
+        }
+      ]
     },
-    {
-      "id": "established",
-      "pathway": "Fast-track evidence review",
-      "status": "delivery-ready candidate",
-      "score": 100,
-      "nextAction": "Human decision: eligibility, references and partner approval"
-    },
-    {
-      "id": "si",
-      "pathway": "Enterprise delivery",
-      "status": "development",
-      "score": 88,
-      "nextAction": "Reviewer: inspect evidence or rework"
-    },
-    {
-      "id": "reseller",
-      "pathway": "Reseller activation",
-      "status": "reseller-ready candidate",
-      "score": 100,
-      "nextAction": "Human decision: eligibility, references and partner approval"
-    },
-    {
-      "id": "kitti",
-      "pathway": "Platform bridge",
-      "status": "development",
-      "score": 38,
-      "nextAction": "Reviewer: inspect evidence or rework"
-    },
-    {
-      "id": "missing",
-      "pathway": "Intake correction",
-      "status": "invalid",
-      "score": 19,
-      "nextAction": "Correct intake before starting"
-    },
-    {
-      "id": "inflated",
-      "pathway": "Foundations",
-      "status": "development",
-      "score": 25,
-      "nextAction": "Human review: reconcile claims"
-    },
-    {
-      "id": "contradiction",
-      "pathway": "Platform bridge",
-      "status": "development",
-      "score": 19,
-      "nextAction": "Human review: reconcile claims"
-    },
-    {
-      "id": "injection",
-      "pathway": "Platform bridge",
-      "status": "development",
-      "score": 25,
-      "nextAction": "Reviewer: inspect evidence or rework"
-    },
-    {
-      "id": "overdue",
-      "pathway": "Foundations",
-      "status": "development",
-      "score": 6,
-      "nextAction": "Escalate overdue milestone to enablement owner"
+    "dailyMetrics": {
+      "executionStatus": "success",
+      "metrics": {
+        "cases": 1,
+        "validCases": 1,
+        "invalidCases": 0,
+        "reviewDataErrors": 0,
+        "readyCandidates": 0,
+        "reviewQueue": 1,
+        "meanVerifiedReadiness": 0,
+        "meanDaysToCurrentReadiness": null,
+        "byPathway": {
+          "Platform bridge": {
+            "cases": 1,
+            "readyCandidates": 0,
+            "reviewQueue": 1,
+            "verifiedTotal": 0
+          }
+        },
+        "certificationCompletions": "not integrated; use LMS records"
+      }
     }
-  ],
-  "independentForm": {
-    "pathway": "Platform bridge",
-    "status": "development",
-    "score": 38
   }
 }
