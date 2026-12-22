@@ -14,3 +14,14 @@ header{background:var(--plum);color:white;border-color:var(--ink)}.head{padding:
 /* v0.3: editorial portfolio identity, restrained accents, semantic states */
 .application{font:500 .78rem/1.3 system-ui,sans-serif;color:#f5dce5}.hero-main{box-shadow:5px 5px var(--ink)}.hero-note{background:white}.hero-note p{font-size:1.04rem}.hero-main h1{max-width:13ch;font-size:clamp(2.9rem,6.1vw,5.5rem)}.metrics>div:nth-child(n){background:white}.metrics>div:first-child{background:#ffedf1}.flow>div:nth-of-type(n){background:white}.flow>span{color:var(--coral)}.score-grid>div:nth-child(n){background:var(--paper)}.score-grid>div[data-state=ready]{background:var(--green)}.score-grid>div[data-state=partial]{background:#fff8ce}.status.pending{background:#faf6f0}.panel input,.panel select,.panel textarea,.panel label,.panel p,.panel table,.panel summary,.hint{font-family:system-ui,sans-serif}.panel summary{cursor:pointer;font-weight:700;margin:12px 0}.career-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.proof-images{grid-template-columns:1fr}.proof-images figure:nth-child(2) img{max-height:none}.hero-note a{display:inline}.review-control h3{margin-top:8px}.milestone .tag{margin-bottom:5px}.actions{align-items:center}.score-grid .score{letter-spacing:-.03em}.panel .hint{overflow-wrap:anywhere}
 @media(max-width:850px){.hero-main h1{font-size:clamp(2.7rem,9vw,4.4rem)}.career-grid{grid-template-columns:1fr}.demo{display:flex;flex-direction:column}.input-panel,.output-panel{width:100%}.input-panel{display:contents}.input-panel>.panel-top,.input-panel>label,.input-panel>select,.input-panel>.hint,.input-panel>details{width:100%}.input-panel>.panel-top{margin:0}.input-panel>details{padding:10px 14px;border:var(--border);background:white}.input-panel>.review-control{order:2;width:100%;border:var(--border);background:white;padding:16px;margin:0}.output-panel{order:1}.demo{gap:10px}.head{gap:8px}.application{font-size:.72rem}.hero-note{padding:16px}.section{margin-top:25px}}
+
+/* v0.3.1: keep the highlighted word and contact links intact. */
+.hero-main h1 mark{display:inline-block;white-space:nowrap;max-width:100%}
+.hero-main h1{font-size:clamp(2.4rem,5.6vw,5.2rem);max-width:100%}
+.hero-links{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin-top:.35rem}
+.hero-links a{white-space:nowrap}
+.native-proof{margin-top:24px}
+.native-proof figure{margin:12px 0 0}
+.native-proof img{display:block;width:100%;height:auto;border:var(--border)}
+.native-proof figcaption{font-size:.85rem;margin-top:8px}
+@media(max-width:850px){.hero-main h1{font-size:clamp(2.25rem,8vw,4.4rem)}}

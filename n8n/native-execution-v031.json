@@ -1,0 +1,23 @@
+{
+  "version": "0.3.1",
+  "runtime": "local n8n 2.50.16",
+  "regression": {
+    "id": "5",
+    "workflowId": "PAE031Regression",
+    "status": "success",
+    "startedAt": "2026-12-22T14:48:31.803Z",
+    "stoppedAt": "2026-12-22T14:48:32.763Z",
+    "passed": 90,
+    "total": 90
+  },
+  "diagnostic": {
+    "id": "7",
+    "workflowId": "PAE031Diagnostic",
+    "status": "success",
+    "startedAt": "2026-12-22T14:48:34.117Z",
+    "stoppedAt": "2026-12-22T14:48:34.373Z",
+    "day0HumanReview": false,
+    "afterEvidenceHumanReview": true,
+    "verifiedCount": 0
+  }
+}

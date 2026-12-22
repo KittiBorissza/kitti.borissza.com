@@ -1,0 +1,67 @@
+{
+  "method": "jsdom DOM interaction; no visual renderer",
+  "total": 15,
+  "passed": 15,
+  "results": [
+    {
+      "id": "founder defaults to owned commercial",
+      "pass": true
+    },
+    {
+      "id": "security link",
+      "pass": true
+    },
+    {
+      "id": "no Day 0 queue",
+      "pass": true
+    },
+    {
+      "id": "test count",
+      "pass": true
+    },
+    {
+      "id": "neutral scores",
+      "pass": true
+    },
+    {
+      "id": "builder defaults technical",
+      "pass": true
+    },
+    {
+      "id": "builder reuse",
+      "pass": true
+    },
+    {
+      "id": "junk self service",
+      "pass": true
+    },
+    {
+      "id": "valid submission queued",
+      "pass": true
+    },
+    {
+      "id": "synthetic review verified",
+      "pass": true
+    },
+    {
+      "id": "tech partner",
+      "pass": true
+    },
+    {
+      "id": "reset cleared",
+      "pass": true
+    },
+    {
+      "id": "reset founder owned",
+      "pass": true
+    },
+    {
+      "id": "private reference rejected",
+      "pass": true
+    },
+    {
+      "id": "no review for private reference",
+      "pass": true
+    }
+  ]
+}

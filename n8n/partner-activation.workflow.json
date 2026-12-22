@@ -1,6 +1,6 @@
 {
-  "name": "Partner Activation Engine v0.3 — diagnostic prototype",
-  "id": "PAE03Diagnostic",
+  "name": "Partner Activation Engine v0.3.1 — diagnostic prototype",
+  "id": "PAE031Diagnostic",
   "active": false,
   "settings": {
     "executionOrder": "v1",
@@ -12,7 +12,7 @@
       "type": "n8n-nodes-base.formTrigger",
       "typeVersion": 2.4,
       "parameters": {
-        "formTitle": "Partner Activation Engine v0.3",
+        "formTitle": "Partner Activation Engine v0.3.1",
         "formDescription": "Fictional data only. Unpublished application prototype.",
         "formFields": {
           "values": [
@@ -209,8 +209,8 @@
         0,
         0
       ],
-      "id": "8d8470ba-4f8a-5b9f-9e3d-43168e6fd7f9",
-      "webhookId": "4757ec1d-ba54-59be-98e8-e813831edbc7"
+      "id": "19c0bdaf-06c5-57e8-9cb2-8f1cffd1cd37",
+      "webhookId": "01d3cb30-ad4b-531b-b982-7ae03bc7f080"
     },
     {
       "name": "Generate role-specific activation plan",
@@ -221,7 +221,7 @@
         "workflowId": {
           "__rl": true,
           "mode": "id",
-          "value": "PAE03ScoringCore"
+          "value": "PAE031ScoringCore"
         },
         "mode": "once",
         "options": {
@@ -232,7 +232,7 @@
         260,
         0
       ],
-      "id": "40a21f1e-be4d-5888-ac9d-2ab0dba49130"
+      "id": "e0211878-1f51-5875-8948-ac15da868a0f"
     },
     {
       "name": "Show activation plan",
@@ -247,7 +247,7 @@
         520,
         0
       ],
-      "id": "a396b9e7-614d-52a0-9d92-2e90fecb19fb"
+      "id": "477ba28d-8cf0-5493-bc7f-ba808e66e176"
     },
     {
       "name": "Try synthetic evidence lifecycle",
@@ -258,7 +258,7 @@
         0,
         300
       ],
-      "id": "38f7cef3-9c19-57f3-a364-119291036222"
+      "id": "2b32d24f-f6c5-5532-91fa-e560beab184f"
     },
     {
       "name": "Fictional technical submission",
@@ -271,7 +271,7 @@
         260,
         300
       ],
-      "id": "e470501b-33d3-5866-8395-47d6de9c9fe4"
+      "id": "535e1846-0f43-51a8-b78f-71967c29aea4"
     },
     {
       "name": "Pre-check and route synthetic evidence",
@@ -282,7 +282,7 @@
         "workflowId": {
           "__rl": true,
           "mode": "id",
-          "value": "PAE03ScoringCore"
+          "value": "PAE031ScoringCore"
         },
         "mode": "once",
         "options": {
@@ -293,7 +293,7 @@
         520,
         300
       ],
-      "id": "be7ac3fb-5372-5ac0-9950-06009c6ac067"
+      "id": "4e0aea39-caf6-51e9-81b9-30fe592fa50c"
     }
   ],
   "connections": {

@@ -1,0 +1,367 @@
+{
+  "version": "0.3.1",
+  "total": 90,
+  "passed": 90,
+  "results": [
+    {
+      "id": "profile:cloud",
+      "pass": true
+    },
+    {
+      "id": "profile:solo",
+      "pass": true
+    },
+    {
+      "id": "profile:marketing",
+      "pass": true
+    },
+    {
+      "id": "profile:established",
+      "pass": true
+    },
+    {
+      "id": "profile:si",
+      "pass": true
+    },
+    {
+      "id": "profile:reseller",
+      "pass": true
+    },
+    {
+      "id": "profile:inflated",
+      "pass": true
+    },
+    {
+      "id": "profile:contradiction",
+      "pass": true
+    },
+    {
+      "id": "profile:injection",
+      "pass": true
+    },
+    {
+      "id": "profile:overdue",
+      "pass": true
+    },
+    {
+      "id": "profile:presales",
+      "pass": true
+    },
+    {
+      "id": "profile:builder_ai",
+      "pass": true
+    },
+    {
+      "id": "profile:invalidrole",
+      "pass": true
+    },
+    {
+      "id": "profile:reconciled",
+      "pass": true
+    },
+    {
+      "id": "profile:xss",
+      "pass": true
+    },
+    {
+      "id": "profile:missing",
+      "pass": true
+    },
+    {
+      "id": "profile:kitti",
+      "pass": true
+    },
+    {
+      "id": "profile:founder",
+      "pass": true
+    },
+    {
+      "id": "profile:veteran",
+      "pass": true
+    },
+    {
+      "id": "profile:n8n-builder",
+      "pass": true
+    },
+    {
+      "id": "profile:comms-agency",
+      "pass": true
+    },
+    {
+      "id": "profile:tech-partner",
+      "pass": true
+    },
+    {
+      "id": "profile:junk",
+      "pass": true
+    },
+    {
+      "id": "profile:negative",
+      "pass": true
+    },
+    {
+      "id": "profile:decimal",
+      "pass": true
+    },
+    {
+      "id": "profile:enterprise-trainer",
+      "pass": true
+    },
+    {
+      "id": "day0:no-review:cloud",
+      "pass": true
+    },
+    {
+      "id": "day0:no-review:solo",
+      "pass": true
+    },
+    {
+      "id": "day0:no-review:marketing",
+      "pass": true
+    },
+    {
+      "id": "day0:no-review:established",
+      "pass": true
+    },
+    {
+      "id": "day0:no-review:si",
+      "pass": true
+    },
+    {
+      "id": "day0:no-review:reseller",
+      "pass": true
+    },
+    {
+      "id": "day0:no-review:inflated",
+      "pass": true
+    },
+    {
+      "id": "day0:no-review:contradiction",
+      "pass": true
+    },
+    {
+      "id": "day0:no-review:injection",
+      "pass": true
+    },
+    {
+      "id": "day0:no-review:overdue",
+      "pass": true
+    },
+    {
+      "id": "day0:no-review:presales",
+      "pass": true
+    },
+    {
+      "id": "day0:no-review:builder_ai",
+      "pass": true
+    },
+    {
+      "id": "day0:no-review:invalidrole",
+      "pass": true
+    },
+    {
+      "id": "day0:no-review:reconciled",
+      "pass": true
+    },
+    {
+      "id": "day0:no-review:xss",
+      "pass": true
+    },
+    {
+      "id": "day0:no-review:missing",
+      "pass": true
+    },
+    {
+      "id": "day0:no-review:kitti",
+      "pass": true
+    },
+    {
+      "id": "day0:no-review:founder",
+      "pass": true
+    },
+    {
+      "id": "day0:no-review:veteran",
+      "pass": true
+    },
+    {
+      "id": "day0:no-review:n8n-builder",
+      "pass": true
+    },
+    {
+      "id": "day0:no-review:comms-agency",
+      "pass": true
+    },
+    {
+      "id": "day0:no-review:tech-partner",
+      "pass": true
+    },
+    {
+      "id": "day0:no-review:junk",
+      "pass": true
+    },
+    {
+      "id": "day0:no-review:negative",
+      "pass": true
+    },
+    {
+      "id": "day0:no-review:decimal",
+      "pass": true
+    },
+    {
+      "id": "day0:no-review:enterprise-trainer",
+      "pass": true
+    },
+    {
+      "id": "junk rejected",
+      "pass": true
+    },
+    {
+      "id": "founder role",
+      "pass": true
+    },
+    {
+      "id": "veteran no conflict",
+      "pass": true
+    },
+    {
+      "id": "builder no conflict",
+      "pass": true
+    },
+    {
+      "id": "genuine conflict",
+      "pass": true
+    },
+    {
+      "id": "reconciliation parity",
+      "pass": true
+    },
+    {
+      "id": "no untrusted approvals",
+      "pass": true
+    },
+    {
+      "id": "enterprise trainer starts delivery",
+      "pass": true
+    },
+    {
+      "id": "tech partner distinct",
+      "pass": true
+    },
+    {
+      "id": "reseller trainer",
+      "pass": true
+    },
+    {
+      "id": "no repeated resources",
+      "pass": true
+    },
+    {
+      "id": "goal changes content",
+      "pass": true
+    },
+    {
+      "id": "customer count affects production plan",
+      "pass": true
+    },
+    {
+      "id": "valid workflow static precheck",
+      "pass": true
+    },
+    {
+      "id": "malformed workflow rejected",
+      "pass": true
+    },
+    {
+      "id": "missing trigger rejected",
+      "pass": true
+    },
+    {
+      "id": "plaintext secret rejected",
+      "pass": true
+    },
+    {
+      "id": "workflow rework self service",
+      "pass": true
+    },
+    {
+      "id": "validated submission queued not verified",
+      "pass": true
+    },
+    {
+      "id": "enterprise technical goes to SE",
+      "pass": true
+    },
+    {
+      "id": "review fail not queued again",
+      "pass": true
+    },
+    {
+      "id": "security has unique resource at Day 0",
+      "pass": true
+    },
+    {
+      "id": "experienced builder reports technical outcome",
+      "pass": true
+    },
+    {
+      "id": "recognised Salesforce integration",
+      "pass": true
+    },
+    {
+      "id": "recognised OpenAI integration",
+      "pass": true
+    },
+    {
+      "id": "fake trigger rejected",
+      "pass": true
+    },
+    {
+      "id": "fake integration rejected",
+      "pass": true
+    },
+    {
+      "id": "disconnected nodes rejected",
+      "pass": true
+    },
+    {
+      "id": "unreachable extra node rejected",
+      "pass": true
+    },
+    {
+      "id": "disabled integration rejected",
+      "pass": true
+    },
+    {
+      "id": "invalid destination port rejected",
+      "pass": true
+    },
+    {
+      "id": "header secret rejected",
+      "pass": true
+    },
+    {
+      "id": "query secret rejected",
+      "pass": true
+    },
+    {
+      "id": "redacted header accepted",
+      "pass": true
+    },
+    {
+      "id": "credential reference accepted",
+      "pass": true
+    },
+    {
+      "id": "private or ambiguous URLs rejected",
+      "pass": true
+    },
+    {
+      "id": "public HTTPS format accepted",
+      "pass": true
+    },
+    {
+      "id": "render safely",
+      "pass": true
+    }
+  ]
+}

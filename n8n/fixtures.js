@@ -368,7 +368,7 @@ const FIXTURES = [
     "goal": "launch first offer",
     "customers": 0,
     "prior": "n8n prototype",
-    "technicalOutcome": "no",
+    "technicalOutcome": "yes",
     "commercialOutcome": "yes",
     "deliveryOutcome": "yes",
     "securityOutcome": "no",
