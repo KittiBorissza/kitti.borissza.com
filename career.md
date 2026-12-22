@@ -1,12 +1,29 @@
 # Kitti Borissza — Career Profile
 
-**Marketing operations, social media, community, ecosystem programmes and events**
+**Technology adoption, ecosystem enablement, marketing operations and programme design**
 
 [LinkedIn](https://www.linkedin.com/in/kittiborissza) · [Let’s talk](https://calendly.com/borisszakitti/30min) · Hungary, CET/CEST · English and Hungarian · Open to full-time roles and selected contracts
 
 Kitti runs marketing operations, social media and community programmes for consumer brands and technology teams. Since 2007, she has worked with 50+ brands, organisations and startups. She has managed multiple brand accounts in parallel, led developer events and created peer-learning formats. Recent work includes the Elefánt Étterem reopening, where she combines market research, sales analysis and hands-on content production while building a system the owners can use to publish routine updates themselves.
 
-Updated 17 December 2026.
+Updated 22 December 2026.
+
+## Emerging technology in historical context
+
+A recurring thread since 2007 is helping people understand and adopt unfamiliar technology before it becomes routine. The job titles reflect their time; the work is better understood in the context of the technology and the market at that moment.
+
+| Period | Technology and adoption context | Kitti’s contribution |
+|---|---|---|
+| 2007–2011 | Social listening before it became a standard marketing capability | Pitched social listening in 2007; later worked on manual sentiment research and contributed market and user feedback to Replise software v2. |
+| 2009–2014 | Early social platforms as a programmable commercial channel | Pitched social media to Vodafone Hungary in 2009, when Hungarian Facebook adoption was still small (around 200,000 users at the time, a market figure, not campaign reach); coordinated custom Facebook applications and developer requirements. |
+| 2014–2015 | Digital service delivery | Founded and built priSMa as one agency within HGmedia, coordinating multidisciplinary digital work. |
+| 2015–2018 | Agricultural IoT | Helped communicate connected agricultural technology to cattle farmers from 2015 and worked on international commercial outreach in 2018. |
+| 2016 | Self-service analytics and applied data science | Completed data science training, used Tableau and designed recruitment marketing for a data science education programme. |
+| 2018–2021 | Digital products and distributed creator enablement | Co-founded a climate education app; developed asynchronous materials enabling creators and NGO partners across eight countries to contribute independently. |
+| 2021–2023 | Smart-contract platforms and developer ecosystems | Co-designed technical challenges with developers, initiated beginner and no-code tracks, and repurposed existing learning resources for hackathon participants. |
+| 2025–2026 | Applied AI and workflow automation | Facilitates expert learning in data science and AI; uses AI tools to accelerate research, content, web prototyping and commercial operations. |
+
+The consistent capabilities are technology evangelism, translation between technical and commercial audiences, practical onboarding, experimentation and multidisciplinary execution. The claim is not that Kitti was a software engineer or that every technology was globally new; it is that the work addressed adoption challenges in its contemporary market.
 
 ## Selected evidence
 
@@ -82,6 +99,7 @@ Kitti has run developer programmes, helped new audiences learn technical topics 
 Kitti led developer-adoption programmes across hackathons, education, incubation, community and events, working with engineers, participants, event partners, mentors and judges. Kitti ran 8 hackathons: 7 online and the EasyA × Tezos hackathon in London. TZ Connect delivered a portfolio of developer education programmes and hackathons with partners including Encode Club and Gitcoin.
 
 - Programme concepts, briefs and promotion, participant screening and onboarding, challenge design with the technical team, technical participant resources, mentorship, judging, prizes, follow-up and CRM workflows.
+- Initiated beginner and no-code challenge tracks, co-designed technical challenges with developers and curated existing technical learning resources for participant self-service.
 - Built and moderated the Tezos hackathon Discord community.
 - Coached approximately **30–40 participants** on research, positioning and pitching.
 - Worked on grants, education and incubation programmes, including Gitcoin-related initiatives.
@@ -169,11 +187,13 @@ Kitti started in event production and online communications in 2007 and grew int
 - Built awareness of social-listening software through online and offline activity.
 - Ran client research, including manual sentiment analysis and social listening.
 - Contributed to the development of software version 2.0 from the marketing and research side.
-- The origin of Kitti's specialist social-listening and audience-research skills.
+- An early step in Kitti’s social-listening and audience-research work, which began with pitching social listening in 2007.
 
 ### Karmamedia — Social Media Manager, then Senior Community Manager | through 2014
 
 Kitti progressed from social media manager to senior community manager and team lead at Karmamedia. She ran Libero, Pedigree and Whiskas social accounts in parallel and worked across a wider portfolio that included Snickers, Libresse and GAP. She managed day-to-day content and community work, client communication, reporting, paid media coordination and campaign handoffs. She trained junior colleagues and interns, delegated work and established team workflows. The team's Snickers work, "Ki vagy, ha éhes vagy?", won an EFFIE 2013 Bronze award in the snack category, together with DDB ([EFFIE 2013 winners list](https://effie.hu/2026/downloads/EFFIE2013-gyoztesek-20131024.pdf)).
+
+The role involved more than managing social accounts: in the early platform era, Kitti coordinated custom Facebook application and webshop requirements with developers.
 
 #### Libero / SCA
 
@@ -294,7 +314,7 @@ This project focused on recruitment for KÜRT Academy’s data science course.
 - Prepared an autumn campaign analysis of paid social and search by course, covering spend, CTR and conversion.
 - Ran the team model: regular status meetings, standups, cross-partner alignment and allocation of work across strategy, production, project management and email specialists.
 - Event activity: academy opening, instructor and alumni events, NET-WORKS and Data Science meetups, workshop-style meetup concepts and a professional open day with **Starschema**.
-- Stepped in to cover marketing during a staffing transition. Completed the KÜRT Academy Data Science training in 2016, so she knows the subject and the learner's perspective first-hand.
+- Stepped in to cover marketing during a staffing transition. Completed the KÜRT Academy Data Science training in 2016 and used Tableau for self-service analytics; she knows the subject and the learner’s perspective first-hand.
 
 ### Stokkin / Fathom Minds — B2B go-to-market strategy (2018)
 
@@ -346,7 +366,9 @@ Public references: [Startup Safary Budapest profile](https://startupsafarybudape
 - The project also featured in **V4 Innovations Israel** programme materials.
 - Maintained Servo Movement's online presence and created its LinkedIn company page.
 
-### AgroNinja — agricultural technology, international PR and market communications (2018)
+### AgroNinja — agricultural IoT, adoption and international market communications (2015–2018)
+
+- Began working on communicating agricultural IoT technology to cattle farmers in 2015; continued with international market communications in 2018.
 
 - Coordinated multilingual agricultural trade-press research and outreach, press copy, localisation and follow-up.
 - Worked with German-language agricultural media across **Germany, Austria and Switzerland (DACH)**.
