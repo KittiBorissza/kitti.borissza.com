@@ -1,4 +1,4 @@
-/* Public project token for consent-gated portfolio analytics only. */
+/* Public project token for consent-gated portfolio and explicitly listed application analytics. */
 window.PublicAnalyticsConfig = {
   "enabled": true,
   "projectToken": "phc_Akui2DaQXM7ULsPcEkpP6LCv6fwP86giqgbjpuwrgPuz",
@@ -90,6 +90,88 @@ window.PublicAnalyticsConfig = {
     "ai_fit_opened",
     "ai_fit_prompt_generated",
     "ai_fit_prompt_copied",
-    "ai_fit_provider_clicked"
-  ]
+    "ai_fit_provider_clicked",
+    "application_page_view"
+  ],
+  "apiHost": "https://eu.i.posthog.com",
+  "privacyPath": "/analytics/privacy.html",
+  "privacyAnchors": true,
+  "applicationPages": {
+    "/RedStone/index.html": {
+      "application": "redstone",
+      "page": "redstone/overview"
+    },
+    "/RedStone/": {
+      "application": "redstone",
+      "page": "redstone/overview"
+    },
+    "/RedStone": {
+      "application": "redstone",
+      "page": "redstone/overview"
+    },
+    "/adroit/index.html": {
+      "application": "adroit",
+      "page": "adroit/overview"
+    },
+    "/adroit/": {
+      "application": "adroit",
+      "page": "adroit/overview"
+    },
+    "/adroit": {
+      "application": "adroit",
+      "page": "adroit/overview"
+    },
+    "/adroit/02-AI-Value-Calculator.html": {
+      "application": "adroit",
+      "page": "adroit/ai-value-calculator"
+    },
+    "/adroit/03-Decision-Desk-Demo.html": {
+      "application": "adroit",
+      "page": "adroit/decision-desk-demo"
+    },
+    "/adroit/case-study.html": {
+      "application": "adroit",
+      "page": "adroit/case-study"
+    },
+    "/adroit/linkedin-posts.html": {
+      "application": "adroit",
+      "page": "adroit/linkedin-posts"
+    },
+    "/adroit/pr-research.html": {
+      "application": "adroit",
+      "page": "adroit/pr-research"
+    },
+    "/adroit/workshop-plan.html": {
+      "application": "adroit",
+      "page": "adroit/workshop-plan"
+    },
+    "/n8n/index.html": {
+      "application": "n8n",
+      "page": "n8n/overview"
+    },
+    "/n8n/": {
+      "application": "n8n",
+      "page": "n8n/overview"
+    },
+    "/n8n": {
+      "application": "n8n",
+      "page": "n8n/overview"
+    },
+    "/n8n/playbooks.html": {
+      "application": "n8n",
+      "page": "n8n/playbooks"
+    },
+    "/apex-lab/index.html": {
+      "application": "apex-lab",
+      "page": "apex-lab/overview"
+    },
+    "/apex-lab/": {
+      "application": "apex-lab",
+      "page": "apex-lab/overview"
+    },
+    "/apex-lab": {
+      "application": "apex-lab",
+      "page": "apex-lab/overview"
+    }
+  }
 };

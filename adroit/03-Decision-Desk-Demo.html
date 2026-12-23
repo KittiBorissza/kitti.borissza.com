@@ -118,6 +118,10 @@ header nav .back-link{display:inline-flex;align-items:center;min-height:44px;pad
 <meta name="twitter:title" content="Decision Desk: Don’t automate this. Yet. | Adroit work sample">
 <meta name="twitter:description" content="520 held-out IT tickets: the trained baseline beat zero-shot Jev and Claude. Explore the measured replay.">
 <meta name="twitter:image" content="https://kitti.borissza.com/adroit/og-work-sample.png">
+
+<link rel="stylesheet" href="/analytics/consent.css">
+<script defer src="/analytics/portfolio-config.js"></script>
+<script defer src="/analytics/posthog.js"></script>
 </head><body><header><div><nav aria-label="Work sample navigation"><a class="back-link" href="case-study.html">Back to case study</a><a class="back-link" href="index.html">Work sample home</a><strong>Decision Desk</strong></nav><h1>Don't automate this. <mark>Yet.</mark></h1><p class="hero-verdict">Under the frozen ≤10% misroute risk target on 520 held-out enterprise IT tickets, a trained TF-IDF + logistic regression baseline (77.88%) beat zero-shot Jev (66.35%) and Claude (65.00%). Neither zero-shot model qualified for autonomous routing.</p><p class="muted">Risk thresholds selected on development data, then frozen before test. System One decision layer · Kitti Borissza</p></div></header><main><div id="finding" class="panel"><span class="verdict-badge">VERDICT: DO NOT AUTOMATE</span><h2>Agreement with historical queues</h2><div class="verdict-bars">
 <div class="vbar"><span>Trained baseline</span><div class="track"><span style="width:77.88%;background:#a5e78f"></span></div><strong>77.9%</strong></div><div class="vbar"><span>Jev</span><div class="track"><span style="width:66.35%;background:#fff66d"></span></div><strong>66.3%</strong></div><div class="vbar"><span>Claude</span><div class="track"><span style="width:65%;background:#ddd2fa"></span></div><strong>65.0%</strong></div></div>
 <p class="takeaway-verdict">Cost isn't the case for Jev here — speed (15.9× faster median) and control over routing decisions are. Do not automate under the frozen risk target; consider a human-reviewed pilot instead.</p>
