@@ -82,13 +82,13 @@
     description: 'A PostHog EU segítségével a nyilvános oldalak megtekintését és néhány gombnyomást mérjük. Nem küldünk beírt szöveget, teljes URL-t vagy tartós látogatóazonosítót. A hálózati kérés során az IP-cím technikailag látható. A döntésed később módosíthatod.',
     allow: 'Engedélyezem', deny: 'Nem kérem', settings: 'Mérési beállítások',
     on: 'A mérés engedélyezve.', off: 'A mérés kikapcsolva.', error: 'A beállítást nem sikerült menteni; ezen az oldalon a mérés kikapcsolva.',
-    privacy: 'A PostHog adatkezelése'
+    privacy: 'Részletes adatkezelési tájékoztató'
   } : {
     title: 'Optional website analytics',
     description: 'PostHog EU counts views of public pages and selected actions. No entered text, full URLs or persistent visitor IDs are sent. The network request necessarily exposes an IP address. You can change your choice later.',
     allow: 'Allow', deny: 'No thanks', settings: 'Analytics settings',
     on: 'Analytics allowed.', off: 'Analytics off.', error: 'Preference could not be saved; analytics remains off on this page.',
-    privacy: 'PostHog privacy policy'
+    privacy: 'Analytics privacy notice'
   };
   function element(tag, text, className) {
     const node = document.createElement(tag);
@@ -102,7 +102,7 @@
   const title = element('strong', copy.title);
   const description = element('p', copy.description);
   const privacy = element('a', copy.privacy);
-  privacy.href = 'https://posthog.com/privacy';
+  privacy.href = '/analytics/privacy.html' + (hu ? '#hu' : '#en');
   privacy.target = '_blank';
   privacy.rel = 'noopener noreferrer';
   const actions = element('div', '', 'pa-actions');
@@ -119,7 +119,11 @@
   const settings = element('button', copy.settings);
   settings.type = 'button';
   settings.setAttribute('aria-controls', panel.id);
-  controls.append(settings, status);
+  const notice = element('a', copy.privacy);
+  notice.href = privacy.href;
+  notice.target = '_blank';
+  notice.rel = 'noopener noreferrer';
+  controls.append(settings, status, notice);
   document.body.append(controls, panel);
 
   function show(visible) {

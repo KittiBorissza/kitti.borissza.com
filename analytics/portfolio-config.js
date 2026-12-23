@@ -1,7 +1,7 @@
-/* Off until project settings, consent notice and ingestion tests are approved. */
+/* Public project token for consent-gated portfolio analytics only. */
 window.PublicAnalyticsConfig = {
-  "enabled": false,
-  "projectToken": "REPLACE_WITH_EU_PROJECT_TOKEN",
+  "enabled": true,
+  "projectToken": "phc_Akui2DaQXM7ULsPcEkpP6LCv6fwP86giqgbjpuwrgPuz",
   "productionHost": "kitti.borissza.com",
   "site": "kitti-portfolio",
   "pages": {
