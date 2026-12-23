@@ -21,6 +21,10 @@
   <link rel="stylesheet" href="../case-studies.css?v=work12">
   <link rel="stylesheet" href="../../editorial.css">
 <style>@media(max-width:44rem){.masthead nav:has(a[href="/ai/"]){grid-template-columns:repeat(2,minmax(0,1fr))}.masthead nav:has(a[href="/ai/"]) a{min-width:0;white-space:normal;text-align:center}}</style>
+
+  <link rel="stylesheet" href="/analytics/consent.css">
+  <script defer src="/analytics/portfolio-config.js"></script>
+  <script defer src="/analytics/posthog.js"></script>
 </head>
 <body class="digital">
   <a class="skip" href="#main">Skip to content</a>
@@ -30,9 +34,9 @@
       <a href="/work/">Work</a>
       <a href="/ai/">How I work with AI</a>
       <a href="/career/">Career record</a>
-      <a href="/assets/Kitti_Borissza_CV.pdf" download="Kitti_Borissza_CV.pdf">CV</a>
+      <a href="/assets/Kitti_Borissza_CV.pdf" download="Kitti_Borissza_CV.pdf" data-analytics-event="cv_download_clicked">CV</a>
       <a class="assess" href="/#role-fit">Check my fit for your role</a>
-      <a class="talk" href="https://calendly.com/borisszakitti/30min" target="_blank" rel="noopener noreferrer">Let’s talk</a>
+      <a class="talk" href="https://calendly.com/borisszakitti/30min" target="_blank" rel="noopener noreferrer" data-analytics-event="calendly_clicked">Let’s talk</a>
     </nav>
   </header>
   <main id="main" class="studies wrap">
@@ -81,14 +85,14 @@
     </article>
     <nav class="study-nav" aria-label="Case study navigation">
       <a class="button assess" href="../../#role-fit">Check my fit for your role</a>
-          <a class="button talk" href="https://calendly.com/borisszakitti/30min" target="_blank" rel="noopener noreferrer">Let’s talk</a>
+          <a class="button talk" href="https://calendly.com/borisszakitti/30min" target="_blank" rel="noopener noreferrer" data-analytics-event="calendly_clicked">Let’s talk</a>
       <a class="text-link" href="../we-are-museums/">Next · We Are Museums</a>
     </nav>
   </main>
   <footer class="wrap footer">
     <a class="wordmark" href="../../">Kitti Borissza</a>
     <nav aria-label="Contact and profile links">
-      <a class="talk" href="https://calendly.com/borisszakitti/30min" target="_blank" rel="noopener noreferrer">Let’s talk</a>
+      <a class="talk" href="https://calendly.com/borisszakitti/30min" target="_blank" rel="noopener noreferrer" data-analytics-event="calendly_clicked">Let’s talk</a>
       <a href="https://www.linkedin.com/in/kittiborissza/">LinkedIn</a>
       <a href="../../career.md">Career.md</a>
     </nav>

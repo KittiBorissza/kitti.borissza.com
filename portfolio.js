@@ -43,6 +43,10 @@
     if (location.hash === '#role-fit') fit.open = true;
   }
 
+  fit.addEventListener('toggle', () => {
+    if (fit.open) window.PublicAnalytics?.capture('ai_fit_opened');
+  });
+
   openLinkedPrompt();
   window.addEventListener('hashchange', openLinkedPrompt);
 
@@ -189,6 +193,7 @@
     result.hidden = false;
     setStep(2);
     status.textContent = 'Your prompt is ready';
+    window.PublicAnalytics?.capture('ai_fit_prompt_generated');
     copy.focus();
     result.scrollIntoView({block: 'nearest'});
   });
@@ -233,6 +238,7 @@
     }
     if (version !== draftVersion) return;
     copy.dataset.state = 'copied';
+    window.PublicAnalytics?.capture('ai_fit_prompt_copied');
     setStep(3);
     copy.textContent = 'Copied ✓';
     resetTimer = setTimeout(resetCopyButton, 2000);

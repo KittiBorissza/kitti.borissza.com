@@ -25,7 +25,10 @@
   <link rel="stylesheet" href="./work/case-studies.css?v=work13">
   <script defer src="./work/logo-carousel.js"></script>
   <script defer src="./toolset.js"></script>
-  <script defer src="./portfolio.js?v=role-pathways-1"></script>
+  <link rel="stylesheet" href="/analytics/consent.css">
+  <script defer src="/analytics/portfolio-config.js"></script>
+  <script defer src="/analytics/posthog.js"></script>
+  <script defer src="./portfolio.js?v=role-pathways-2"></script>
   <style>
     /* Homepage editorial archive: preserve the existing palette and typography. */
     .home-page a, .home-page a:is(:hover, :focus-visible, :active) { text-decoration: none; }
@@ -80,9 +83,9 @@
       <a href="/work/">Work</a>
       <a href="/ai/">How I work with AI</a>
       <a href="/career/">Career record</a>
-      <a href="/assets/Kitti_Borissza_CV.pdf" download="Kitti_Borissza_CV.pdf">CV</a>
+      <a href="/assets/Kitti_Borissza_CV.pdf" download="Kitti_Borissza_CV.pdf" data-analytics-event="cv_download_clicked">CV</a>
       <a class="assess" href="#role-fit" data-open-fit>Check my fit for your role</a>
-      <a class="talk" href="https://calendly.com/borisszakitti/30min" target="_blank" rel="noopener noreferrer">Let’s talk</a>
+      <a class="talk" href="https://calendly.com/borisszakitti/30min" target="_blank" rel="noopener noreferrer" data-analytics-event="calendly_clicked">Let’s talk</a>
     </nav>
   </header>
 
@@ -96,7 +99,7 @@
         <div class="hero-actions">
           <a class="button assess" aria-describedby="fit-note" href="#role-fit" data-open-fit>Check my fit with AI</a>
           <small id="fit-note">Paste your job ad, get an honest match in 1 minute.</small>
-          <a class="button talk" href="https://calendly.com/borisszakitti/30min" target="_blank" rel="noopener noreferrer">Let’s talk <svg aria-hidden="true" width="17" height="17" viewBox="0 0 18 18"><path d="M2 16L16 2M3 2H16V15" stroke="currentColor" fill="none" stroke-width="2.5"/></svg></a>
+          <a class="button talk" href="https://calendly.com/borisszakitti/30min" target="_blank" rel="noopener noreferrer" data-analytics-event="calendly_clicked">Let’s talk <svg aria-hidden="true" width="17" height="17" viewBox="0 0 18 18"><path d="M2 16L16 2M3 2H16V15" stroke="currentColor" fill="none" stroke-width="2.5"/></svg></a>
         </div>
       </div>
       <figure class="hero-portrait">
@@ -150,8 +153,8 @@
           <div class="form-actions">
             <button type="button" class="button" id="copy-prompt" aria-live="polite" aria-atomic="true">Copy prompt</button>
             <div class="ai-links">
-              <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">Open ChatGPT</a>
-              <a href="https://claude.ai/" target="_blank" rel="noopener noreferrer">Open Claude</a>
+              <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer" data-analytics-event="ai_fit_provider_clicked">Open ChatGPT</a>
+              <a href="https://claude.ai/" target="_blank" rel="noopener noreferrer" data-analytics-event="ai_fit_provider_clicked">Open Claude</a>
             </div>
           </div>
           <p id="fit-tip">Paste it into ChatGPT, Claude or Gemini and hit send. You’ll get a fit assessment, matching experience and questions worth asking me.</p>
@@ -673,7 +676,7 @@
   <footer class="wrap footer">
     <a class="wordmark" href="./">Kitti Borissza</a>
     <nav aria-label="Contact and career links">
-      <a class="talk" href="https://calendly.com/borisszakitti/30min" target="_blank" rel="noopener noreferrer">Let’s talk</a>
+      <a class="talk" href="https://calendly.com/borisszakitti/30min" target="_blank" rel="noopener noreferrer" data-analytics-event="calendly_clicked">Let’s talk</a>
       <a href="./career/">Career record</a>
       <a href="#role-fit" data-open-fit>Check my fit for your role</a>
     </nav>
