@@ -106,6 +106,10 @@ body {
 .sr { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
 </style>
 <style>@media(max-width:44rem){.masthead nav:has(a[href="/ai/"]){grid-template-columns:repeat(2,minmax(0,1fr))}.masthead nav:has(a[href="/ai/"]) a{min-width:0;white-space:normal;text-align:center}}</style>
+
+  <link rel="stylesheet" href="/analytics/consent.css">
+  <script defer src="/analytics/portfolio-config.js"></script>
+  <script defer src="/analytics/posthog.js"></script>
 </head>
 <body>
 <a class="skip" href="#record">Skip to the record</a>
@@ -115,22 +119,22 @@ body {
       <a href="/work/">Work</a>
       <a href="/ai/">How I work with AI</a>
       <a href="/career/">Career record</a>
-      <a href="/assets/Kitti_Borissza_CV.pdf" download="Kitti_Borissza_CV.pdf">CV</a>
+      <a href="/assets/Kitti_Borissza_CV.pdf" download="Kitti_Borissza_CV.pdf" data-analytics-event="cv_download_clicked">CV</a>
       <a class="assess" href="/#role-fit">Check my fit for your role</a>
-      <a class="talk" href="https://calendly.com/borisszakitti/30min" target="_blank" rel="noopener noreferrer">Let’s talk</a>
+      <a class="talk" href="https://calendly.com/borisszakitti/30min" target="_blank" rel="noopener noreferrer" data-analytics-event="calendly_clicked">Let’s talk</a>
     </nav>
   </header>
 <div id="top">
   <div class="mast">
     <div>
       <h1>Kitti Borissza</h1>
-      <p class="contact"><a href="https://www.linkedin.com/in/kittiborissza/">LinkedIn</a> · <a class="talk" href="https://calendly.com/borisszakitti/30min" target="_blank" rel="noopener noreferrer">Let’s talk</a></p>
+      <p class="contact"><a href="https://www.linkedin.com/in/kittiborissza/">LinkedIn</a> · <a class="talk" href="https://calendly.com/borisszakitti/30min" target="_blank" rel="noopener noreferrer" data-analytics-event="calendly_clicked">Let’s talk</a></p>
     </div>
     <div class="tools">
       <button type="button" id="copy" class="button">Copy for AI</button>
       <a class="button" href="../">Portfolio</a>
       <a class="button" href="../work/">Case studies</a>
-      <a class="button" href="../assets/Kitti_Borissza_CV.pdf" download="Kitti_Borissza_CV.pdf">Download CV (PDF)</a>
+      <a class="button" href="../assets/Kitti_Borissza_CV.pdf" download="Kitti_Borissza_CV.pdf" data-analytics-event="cv_download_clicked">Download CV (PDF)</a>
       <a class="button" href="../career.md" download="kitti-borissza-career.md">Download Markdown</a>
     </div>
   </div>
@@ -140,7 +144,7 @@ body {
   </details>
   <article id="record" class="md">
 <p><strong>Technology adoption · Marketing &amp; distribution · Events &amp; ecosystem programmes · Communications</strong></p>
-<p><a href="https://www.linkedin.com/in/kittiborissza">LinkedIn</a> · <a href="https://calendly.com/borisszakitti/30min">Let’s talk</a> · Hungary, CET/CEST · English and Hungarian · Open to full-time roles and selected contracts</p>
+<p><a href="https://www.linkedin.com/in/kittiborissza">LinkedIn</a> · <a href="https://calendly.com/borisszakitti/30min" data-analytics-event="calendly_clicked">Let’s talk</a> · Hungary, CET/CEST · English and Hungarian · Open to full-time roles and selected contracts</p>
 <p>Kitti helps emerging technologies find their audiences and reach adoption. Since 2007, she has worked with 50+ brands, organisations and startups across early social platforms, agricultural IoT, data science, Bitcoin, developer ecosystems and applied AI. Her work spans marketing and distribution campaigns, event and ecosystem programmes, and communications that make technical subjects clear. She combines commercial judgement with AI-augmented execution, building working prototypes and workflows teams can own.</p>
 <p>Updated 22 December 2026.</p>
 <h2 id="emerging-technology-in-historical-context">Emerging technology in historical context</h2><p>A recurring thread since 2007 is helping people understand and adopt unfamiliar technology before it becomes routine. The job titles reflect their time; the work is better understood in the context of the technology and the market at that moment.</p>
