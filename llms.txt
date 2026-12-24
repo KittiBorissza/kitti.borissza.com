@@ -17,7 +17,7 @@ Kitti’s work spans marketing and distribution, event and ecosystem programmes,
 
 ## Public case studies
 
-- [climate game on](https://kitti.borissza.com/work/climate-game-on/)
+- [Climate Game On](https://kitti.borissza.com/work/climate-game-on/): Co-founder and product owner; international app launch and marketing. Historical app analytics recorded 18,317 app users and 671,160 events; consortium-wide campaign hashtag reach was 22.48 million. See the case study for reporting scope and metric definitions.
 - [compass](https://kitti.borissza.com/work/compass/)
 - [data cafe](https://kitti.borissza.com/work/data-cafe/)
 - [dmlab](https://kitti.borissza.com/work/dmlab/)

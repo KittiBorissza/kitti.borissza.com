@@ -33,7 +33,7 @@ The consistent capabilities are technology evangelism, translation between techn
 | Social media | [Karmamedia](#karmamedia--social-media-manager-then-senior-community-manager--through-2014), [priSMa](#prisma--prisma-digital--digital-strategist--may-2014jun-2015) and [TomorrowPeople](#tomorrowpeople--co-founder-digital-strategist--growth-consultant--jun-2015jan-2022) | Ran Libero, Pedigree and Whiskas social accounts in parallel, then worked across startup social, B2B LinkedIn campaigns, client reporting and competitor monitoring. |
 | Community and ecosystem | [TZ Connect / Tezos](#tz-connect--tezos--adoption--community-lead--nov-2021mar-2023--berlin-and-international-programmes) and [We Are Museums](#we-are-museums--wac-call-host--workshop-facilitator--20222024) · 2021–2024 | Built and moderated a developer Discord, ran adoption programmes, helped route hackathon winners to further support and coached museum teams. |
 | Events and facilitation | [Data Café](#data-café--data-café-live--initiator--host--2026) and [EasyA × Tezos](#easya--tezos-hackathon--london-united-kingdom--2627-nov-2022) | Created Data Café and ran four online sessions and one in-person edition in Budapest. Led the Tezos side of a 36-hour London hackathon, from challenge design and onboarding to judging, prizes and follow-up. |
-| Product and campaign delivery | [Climate Game On](#climate-game-on--co-founder--product-owner--jan-2018may-2021) · 2018–2021 | Hired and managed a product team, led the first iOS release in April 2021 and directed campaign creative across eight European countries. |
+| Product and campaign delivery | [Climate Game On](#climate-game-on--co-founder--product-owner--jan-2018may-2021) · 2018–2021 | Hired and managed a multidisciplinary product team, led the first iOS release in April 2021, coordinated app marketing across eight countries and tracked acquisition using Firebase, UTM-tagged links and agency reports. |
 
 ### International facilitation and sustainability research
 
@@ -472,7 +472,7 @@ An international climate education and behaviour-change app, connected to an EU-
 - Plan@ won **Startup Live Pannonia** in Eisenstadt, Austria, in November 2018.
 - Iterated the concept with a co-founder through **My Impact.earth** to the Climate Game mobile app: a changing island where the air clears and endangered species, one per NGO partner, appear.
 - Hired and managed a team of three to six across product, data, design and development, and the marketing agency.
-- Led product development through the first iOS release in April 2021 and worked with local NGO partners on the multilingual rollout.
+- Led product development through the first iOS release in April 2021 and worked with local NGO partners on the multilingual rollout. The app supported nine languages and 39 questions on mobility, food and household consumption, with 12 monthly climate challenges. Its engagement mechanisms included game-world feedback, in-game items and badges.
 - Tracked app acquisition during the multilingual rollout using Firebase, UTM-tagged campaign links and agency install reports.
 
 #### Campaign strategy and creative direction
@@ -482,7 +482,18 @@ An international climate education and behaviour-change app, connected to an EU-
 - Conceived a distributed carbon-footprint quiz video: chose the questions, wrote the brief, prototyped the hand-raise format on camera and equipped creators in eight countries to film their parts locally with translated instructions.
 - Across consortium campaign channels, the eight-country 2018–2021 project recorded **22.48 million hashtag reach** and **3 million+ video views**; these are consortium-wide results.
 
+#### Historical app engagement and impact measurement
+
+The historical app analytics reporting period (January 2020–December 2026) extends beyond Kitti's product ownership (January 2018–May 2021). The metrics describe the app, not outcomes attributable solely to Kitti or to her involvement period.
+
+- **18,317 app users** recorded by analytics; **8,766 registered Firebase accounts**; **3 minutes 23 seconds** of average session engagement.
+- **671,160 recorded analytics events**, including **35,510 session-start events** and **312,583 screen views**.
+- **27,429 questionnaire opens** across **3,047 app users**; **2,195 in-game item placement events** and **1,536 badge acquisition events**.
+- These are distinct measures: analytics user identities are not necessarily unique people, registrations are not active users, opens are not completed questionnaires, and recorded interactions do not establish emissions reductions or a conversion funnel.
+
 Public references:
+
+- [Portfolio case study and metric definitions](https://kitti.borissza.com/work/climate-game-on/)
 
 - [European Commission — Game on! Don't let climate change end the game](https://international-partnerships.ec.europa.eu/policies/programming/projects/game-dont-let-climate-change-end-game_en)
 - [CEEweb campaign results](https://www.ceeweb.org/climategame/index.php)
