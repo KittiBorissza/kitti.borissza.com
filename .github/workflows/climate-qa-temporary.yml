@@ -1,0 +1,61 @@
+name: Climate case study visual QA
+on:
+  push:
+    branches: [qa/climate-case-study-20261224]
+    paths: ['work/climate-game-on/index.html']
+permissions:
+  contents: read
+jobs:
+  visual-qa:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock playwright@1.51.1
+      - run: npx playwright install --with-deps chromium
+      - name: Test responsive case study
+        run: |
+          python3 -m http.server 8765 & 
+          mkdir -p /tmp/climate-qa
+          node <<'JS'
+          const { chromium } = require('playwright');
+          const assert = require('node:assert/strict');
+          (async () => {
+            const browser = await chromium.launch();
+            for (const viewport of [{width:360,height:800},{width:390,height:844},{width:768,height:1024},{width:1440,height:900}]) {
+              const page = await browser.newPage({ viewport, deviceScaleFactor: 1 });
+              const errors = [];
+              page.on('pageerror', e => errors.push(e.message));
+              await page.goto('http://127.0.0.1:8765/work/climate-game-on/', {waitUntil:'networkidle'});
+              await page.evaluate(() => document.fonts.ready);
+              const result = await page.evaluate(() => ({
+                width: document.documentElement.scrollWidth,
+                viewport: innerWidth,
+                images: Array.from(document.images).map(i => ({ok:i.complete && i.naturalWidth>0,alt:i.alt})),
+                heading: document.querySelector('h1')?.textContent,
+                overflowing: [...document.querySelectorAll('main *')].filter(el=>el.getBoundingClientRect().right>innerWidth+2 && el.clientWidth>0).map(e=>e.className).slice(0,20),
+                buttons: [...document.querySelectorAll('.kitti-button')].map(e=>({label:e.textContent,height:e.getBoundingClientRect().height,href:e.getAttribute('href')}))
+              }));
+              console.log(JSON.stringify({viewport,result,errors}));
+              await page.screenshot({path:'/tmp/climate-qa/climate-'+viewport.width+'.png',fullPage:true});
+              assert.ok(result.width<=viewport.width+1, 'Horizontal overflow');
+              assert.ok(!result.overflowing.length,'Off-screen elements');
+              assert.ok(result.images.every(i=>i.ok),'Broken artwork');
+              assert.ok(result.heading.includes('An island'));
+              assert.ok(result.buttons.every(b=>b.height>=44 && b.href),'Bad button');
+              assert.ok(errors.length===0,'Page JS errors');
+              await page.locator('a[href="#methodology"]').click();
+              assert.ok(await page.locator('#methodology').evaluate(d=>d.open));
+              await page.close();
+            }
+            await browser.close();
+          })().catch(e=>{console.error(e);process.exit(1)});
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: climate-qa
+          path: /tmp/climate-qa/
+          retention-days: 1
