@@ -2,12 +2,12 @@ name: Climate case study visual QA
 on:
   push:
     branches: [qa/climate-case-study-20261224]
-    paths: ['work/climate-game-on/index.html']
+    paths: ['work/climate-game-on/index.html', '.github/workflows/climate-qa-temporary.yml']
 permissions:
   contents: read
 jobs:
   visual-qa:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
