@@ -1,0 +1,110 @@
+{
+  "name": "Regulatory Radar — public source monitor (manual, draft)",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "23bb81f1-8936-49df-8efc-194265bd6cf4",
+      "name": "Run manually",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Edit baselineFingerprint after a specialist approves the corresponding snapshot.\n// This is a fixed-page monitor, not a discovery crawler. No private data.\nreturn [\n{country:'HU',sourceId:'NAV-HU-VAT',url:'https://nav.gov.hu/print/ado/afa/2027-tol_emelkedik_az_alanyi_adomentesseg_ertekhatara',baselineFingerprint:null},\n{country:'DE',sourceId:'BMF-DE-INVOICE',url:'https://www.bundesfinanzministerium.de/Content/DE/FAQ/e-rechnung.html',baselineFingerprint:null},\n{country:'PL',sourceId:'ELI-PL-1745',url:'https://api.sejm.gov.pl/eli/acts/DU/2026/1745',baselineFingerprint:null}\n].map(json=>({json}));"
+      },
+      "id": "5d3e6902-3580-43e9-ad75-5ebbd0bb3dfa",
+      "name": "Source queue",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        220,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "url": "={{ $json.url }}",
+        "options": {
+          "timeout": 15000,
+          "response": {
+            "response": {
+              "fullResponse": true,
+              "neverError": true,
+              "responseFormat": "text"
+            }
+          }
+        }
+      },
+      "id": "d6092b65-21bb-4ec1-9b30-419959ae93f6",
+      "name": "Fetch official page",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        450,
+        0
+      ],
+      "retryOnFail": true,
+      "maxTries": 2,
+      "waitBetweenTries": 1000,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "jsCode": "// FNV-1a is a change detector, NOT security/integrity verification.\nfunction fingerprint(s){let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return (h>>>0).toString(16).padStart(8,'0')}\nfunction assess(source,response){\n const status=Number(response.statusCode??0);\n const body=typeof response.body==='string'?response.body:response.body&&typeof response.body==='object'?JSON.stringify(response.body):'';\n if(!source || status<200 || status>=300 || !body.trim())return {sourceId:source?.sourceId??'unresolved',country:source?.country??null,sourceUrl:source?.url??null,fetchStatus:'ERROR',httpStatus:status||null,reviewRequired:true,publishAllowed:false,reason:'Missing source, unsuccessful HTTP response or empty body'};\n if(/<title>[^<]*(access denied|human verification|captcha)/i.test(body))return {sourceId:source.sourceId,country:source.country,sourceUrl:source.url,fetchStatus:'BLOCKED',reviewRequired:true,publishAllowed:false};\n const normalized=body.replace(/\\s+/g,' ').trim(), hash=fingerprint(normalized);\n return {country:source.country,sourceId:source.sourceId,sourceUrl:source.url,httpStatus:status,fetchStatus:!source.baselineFingerprint?'BASELINE_REVIEW':hash===source.baselineFingerprint?'UNCHANGED':'CHANGE_REVIEW',fingerprint:hash,contentLength:body.length,checkedAt:new Date().toISOString(),reviewRequired:!source.baselineFingerprint||hash!==source.baselineFingerprint,publishAllowed:false,note:'Fingerprint of full response, may flag layout noise. Compare source text; do not infer a legal change.'};\n}\n\nconst src=$('Source queue').all();return $input.all().map((item,i)=>{const linked=item.pairedItem;const idx=Array.isArray(linked)?linked[0]?.item:linked?.item;const s=src[idx]?.json;return {json:assess(s,item.json),pairedItem:{item:i}}});"
+      },
+      "id": "5c4c6eb6-cf03-45f2-8d6c-ee54efec7c4d",
+      "name": "Fingerprint & review queue",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        690,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Run manually": {
+      "main": [
+        [
+          {
+            "node": "Source queue",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Source queue": {
+      "main": [
+        [
+          {
+            "node": "Fetch official page",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Fetch official page": {
+      "main": [
+        [
+          {
+            "node": "Fingerprint & review queue",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Europe/Budapest"
+  },
+  "pinData": {}
+}

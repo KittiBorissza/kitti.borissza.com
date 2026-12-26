@@ -1,0 +1,72 @@
+{
+  "name": "Regulatory Radar — lifecycle routing (synthetic only)",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "23bb81f1-8936-49df-8efc-194265bd6cf4",
+      "name": "Run manually",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "return [\n{id:'test-1',country:'HU',signal:'lead',email:true,ads:false,withdraw:false},\n{id:'test-2',country:'PL',signal:'warm',email:true,ads:true,withdraw:false},\n{id:'test-3',country:'DE',signal:'paid',email:true,ads:true,withdraw:false},\n{id:'test-4',country:'DE',signal:'warm',email:true,ads:true,withdraw:true},\n{id:'test-5',country:'HU',signal:'demo',email:false,ads:false,withdraw:false},\n{id:'test-6',country:'XX',signal:'warm',email:true,ads:true,withdraw:false},\n{id:'test-2',country:'PL',signal:'warm',email:true,ads:true,withdraw:false}\n].map(json=>({json}));"
+      },
+      "id": "9c4f40ec-279d-433a-9c68-a61fa9a3cd43",
+      "name": "Synthetic consent events",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        220,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "function route(e){\n const countries=['HU','DE','PL'],signals=['lead','warm','activated','paid','demo'];\n if(!e.id||!countries.includes(e.country)||!signals.includes(e.signal)||typeof e.email!=='boolean'||typeof e.ads!=='boolean'||typeof e.withdraw!=='boolean') return {id:e.id??null,status:'INVALID',actions:[],dispatchAllowed:false};\n if(e.withdraw)return {id:e.id,country:e.country,status:'SUPPRESS',actions:['SUPPRESS_EMAIL','REMOVE_AD_AUDIENCE'],dispatchAllowed:false};\n let actions=[];\n if(e.email&&['lead','warm','activated','paid'].includes(e.signal))actions.push(e.signal==='paid'?'CUSTOMER_EDUCATION':e.signal==='activated'?'PRODUCT_EDUCATION':e.signal==='warm'?'RELEVANT_RESEARCH_CTA':'COUNTRY_DIGEST');\n if(e.ads&&['lead','warm'].includes(e.signal))actions.push('AD_AUDIENCE_CANDIDATE_PENDING_MINIMUM_AND_REVIEW');else actions.push('EXCLUDE_ACQUISITION_ADS');\n if(e.signal==='demo')actions.push('SALES_HANDOFF_EXPLICIT_REQUEST');\n return {id:e.id,country:e.country,status:'REVIEW',actions,dispatchAllowed:false};\n}\nconst seen=new Set();return $input.all().map(item=>{const e=item.json;if(seen.has(e.id))return {json:{id:e.id,status:'DUPLICATE',actions:[],dispatchAllowed:false}};seen.add(e.id);return {json:route(e)}});"
+      },
+      "id": "a421111f-92f4-4ee3-a4db-83a26b5b87ab",
+      "name": "Validate, deduplicate & propose",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        450,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Run manually": {
+      "main": [
+        [
+          {
+            "node": "Synthetic consent events",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Synthetic consent events": {
+      "main": [
+        [
+          {
+            "node": "Validate, deduplicate & propose",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Europe/Budapest"
+  },
+  "pinData": {}
+}

@@ -1,0 +1,320 @@
+{
+  "early": {
+    "ads": [
+      {
+        "id": "HU-ACC-SRC",
+        "cohort": "synthetic-early",
+        "market": "HU",
+        "concept": "Evidence",
+        "persona": "Accountant",
+        "currency": "EUR",
+        "spend": 30,
+        "impressions": 1800,
+        "clicks": 31
+      },
+      {
+        "id": "HU-ADV-FLOW",
+        "cohort": "synthetic-early",
+        "market": "HU",
+        "concept": "Workflow",
+        "persona": "Tax / legal adviser",
+        "currency": "EUR",
+        "spend": 25,
+        "impressions": 1500,
+        "clicks": 19
+      },
+      {
+        "id": "DE-FIN-READY",
+        "cohort": "synthetic-early",
+        "market": "DE",
+        "concept": "Readiness",
+        "persona": "In-house finance",
+        "currency": "EUR",
+        "spend": 25,
+        "impressions": 1100,
+        "clicks": 12
+      },
+      {
+        "id": "DE-ADV-SRC",
+        "cohort": "synthetic-early",
+        "market": "DE",
+        "concept": "Evidence",
+        "persona": "Tax / legal adviser",
+        "currency": "EUR",
+        "spend": 25,
+        "impressions": 1200,
+        "clicks": 22
+      },
+      {
+        "id": "PL-ACC-READY",
+        "cohort": "synthetic-early",
+        "market": "PL",
+        "concept": "Readiness",
+        "persona": "Accountant",
+        "currency": "EUR",
+        "spend": 25,
+        "impressions": 1650,
+        "clicks": 25
+      },
+      {
+        "id": "PL-ADV-FLOW",
+        "cohort": "synthetic-early",
+        "market": "PL",
+        "concept": "Workflow",
+        "persona": "Tax / legal adviser",
+        "currency": "EUR",
+        "spend": 20,
+        "impressions": 1300,
+        "clicks": 18
+      }
+    ],
+    "product": [
+      {
+        "id": "HU-ACC-SRC",
+        "cohort": "synthetic-early",
+        "signups": 3,
+        "activated": 1
+      },
+      {
+        "id": "HU-ADV-FLOW",
+        "cohort": "synthetic-early",
+        "signups": 2,
+        "activated": 1
+      },
+      {
+        "id": "DE-FIN-READY",
+        "cohort": "synthetic-early",
+        "signups": 0,
+        "activated": 0
+      },
+      {
+        "id": "DE-ADV-SRC",
+        "cohort": "synthetic-early",
+        "signups": 2,
+        "activated": 1
+      },
+      {
+        "id": "PL-ACC-READY",
+        "cohort": "synthetic-early",
+        "signups": 3,
+        "activated": 1
+      },
+      {
+        "id": "PL-ADV-FLOW",
+        "cohort": "synthetic-early",
+        "signups": 1,
+        "activated": 0
+      }
+    ],
+    "billing": [
+      {
+        "id": "HU-ACC-SRC",
+        "cohort": "synthetic-early",
+        "currency": "EUR",
+        "paid": 0,
+        "netRevenue": 0,
+        "mature": false
+      },
+      {
+        "id": "HU-ADV-FLOW",
+        "cohort": "synthetic-early",
+        "currency": "EUR",
+        "paid": 0,
+        "netRevenue": 0,
+        "mature": false
+      },
+      {
+        "id": "DE-FIN-READY",
+        "cohort": "synthetic-early",
+        "currency": "EUR",
+        "paid": 0,
+        "netRevenue": 0,
+        "mature": false
+      },
+      {
+        "id": "DE-ADV-SRC",
+        "cohort": "synthetic-early",
+        "currency": "EUR",
+        "paid": 0,
+        "netRevenue": 0,
+        "mature": false
+      },
+      {
+        "id": "PL-ACC-READY",
+        "cohort": "synthetic-early",
+        "currency": "EUR",
+        "paid": 0,
+        "netRevenue": 0,
+        "mature": false
+      },
+      {
+        "id": "PL-ADV-FLOW",
+        "cohort": "synthetic-early",
+        "currency": "EUR",
+        "paid": 0,
+        "netRevenue": 0,
+        "mature": false
+      }
+    ],
+    "mode": "synthetic"
+  },
+  "expanded": {
+    "ads": [
+      {
+        "id": "HU-ACC-SRC",
+        "cohort": "synthetic-mature",
+        "market": "HU",
+        "concept": "Evidence",
+        "persona": "Accountant",
+        "currency": "EUR",
+        "spend": 128,
+        "impressions": 9000,
+        "clicks": 154
+      },
+      {
+        "id": "HU-ADV-FLOW",
+        "cohort": "synthetic-mature",
+        "market": "HU",
+        "concept": "Workflow",
+        "persona": "Tax / legal adviser",
+        "currency": "EUR",
+        "spend": 110,
+        "impressions": 7600,
+        "clicks": 115
+      },
+      {
+        "id": "DE-FIN-READY",
+        "cohort": "synthetic-mature",
+        "market": "DE",
+        "concept": "Readiness",
+        "persona": "In-house finance",
+        "currency": "EUR",
+        "spend": 145,
+        "impressions": 6400,
+        "clicks": 66
+      },
+      {
+        "id": "DE-ADV-SRC",
+        "cohort": "synthetic-mature",
+        "market": "DE",
+        "concept": "Evidence",
+        "persona": "Tax / legal adviser",
+        "currency": "EUR",
+        "spend": 90,
+        "impressions": 2100,
+        "clicks": 17
+      },
+      {
+        "id": "PL-ACC-READY",
+        "cohort": "synthetic-mature",
+        "market": "PL",
+        "concept": "Readiness",
+        "persona": "Accountant",
+        "currency": "EUR",
+        "spend": 95,
+        "impressions": 7300,
+        "clicks": 112
+      },
+      {
+        "id": "PL-ADV-FLOW",
+        "cohort": "synthetic-mature",
+        "market": "PL",
+        "concept": "Workflow",
+        "persona": "Tax / legal adviser",
+        "currency": "EUR",
+        "spend": 85,
+        "impressions": 5100,
+        "clicks": 57
+      }
+    ],
+    "product": [
+      {
+        "id": "HU-ACC-SRC",
+        "cohort": "synthetic-mature",
+        "signups": 38,
+        "activated": 19
+      },
+      {
+        "id": "HU-ADV-FLOW",
+        "cohort": "synthetic-mature",
+        "signups": 10,
+        "activated": 3
+      },
+      {
+        "id": "DE-FIN-READY",
+        "cohort": "synthetic-mature",
+        "signups": 8,
+        "activated": 5
+      },
+      {
+        "id": "DE-ADV-SRC",
+        "cohort": "synthetic-mature",
+        "signups": 1,
+        "activated": 0
+      },
+      {
+        "id": "PL-ACC-READY",
+        "cohort": "synthetic-mature",
+        "signups": 25,
+        "activated": 10
+      },
+      {
+        "id": "PL-ADV-FLOW",
+        "cohort": "synthetic-mature",
+        "signups": 4,
+        "activated": 0
+      }
+    ],
+    "billing": [
+      {
+        "id": "HU-ACC-SRC",
+        "cohort": "synthetic-mature",
+        "currency": "EUR",
+        "paid": 7,
+        "netRevenue": 130.3,
+        "mature": true
+      },
+      {
+        "id": "HU-ADV-FLOW",
+        "cohort": "synthetic-mature",
+        "currency": "EUR",
+        "paid": 1,
+        "netRevenue": 27,
+        "mature": true
+      },
+      {
+        "id": "DE-FIN-READY",
+        "cohort": "synthetic-mature",
+        "currency": "EUR",
+        "paid": 0,
+        "netRevenue": 0,
+        "mature": true
+      },
+      {
+        "id": "DE-ADV-SRC",
+        "cohort": "synthetic-mature",
+        "currency": "EUR",
+        "paid": 0,
+        "netRevenue": 0,
+        "mature": true
+      },
+      {
+        "id": "PL-ACC-READY",
+        "cohort": "synthetic-mature",
+        "currency": "EUR",
+        "paid": 2,
+        "netRevenue": 36.9,
+        "mature": true
+      },
+      {
+        "id": "PL-ADV-FLOW",
+        "cohort": "synthetic-mature",
+        "currency": "EUR",
+        "paid": 0,
+        "netRevenue": 0,
+        "mature": true
+      }
+    ],
+    "mode": "synthetic"
+  }
+}
