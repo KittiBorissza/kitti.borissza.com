@@ -86,7 +86,6 @@ Kitti supports a family-run restaurant in Veszprém that reopened in December 20
 
 - Works with AI as a team of junior specialists: sets the brief, questions assumptions, tests against evidence and owns the quality of research, prototypes and workflows.
 - Has built lead-management, email and automation workflows in startup engagements.
-- Public work sample: [The Patient Funnel](https://kittiborissza.github.io/the-patient-funnel/), an interactive marketing proposal with a paid-social test planner and budget scenarios.
 - **Stagefit:** built an [open-source CFP coach](https://github.com/KittiBorissza/Stagefit) MVP with event criteria, evidence interviews, draft comparison and separate human rubric ratings. Logic tests are in place; live model quality and speaker outcomes still need testing.
 - **CFP/Jev model benchmarks:** compared a TF-IDF baseline, a fast model (Jev) and LLM judges on historical CFP data; explored routing uncertain cases to stronger models or human review. Historical benchmarks are not production results.
 - **Partner activation:** built native n8n workflows and a browser demo with deterministic rules and human approval. Four subsequent local server executions succeeded after an initial CLI failure; this remains a tested local prototype, not a production service.
